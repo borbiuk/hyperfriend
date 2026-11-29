@@ -9,237 +9,229 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/45865526145": "run.html",
+		"/react/react/actions/runs/46268801442": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
 			{
-				"number": 38410,
-				"title": "Fix binaryToComparableString for large binary data",
-				"author": "adityajai119",
+				"number": 38455,
+				"title": "[Flight] Fix webpack plugin skipping chunks with a non-JS asset listed first",
+				"author": "lazerg",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38450,
+				"title": "[eslint-plugin-react-hooks] Ignore hooks in unreachable code in rules-of-hooks",
+				"author": "Krrishkumar125",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38449,
+				"title": "[eslint-plugin-react-hooks] Ignore unreachable hooks in rules-of-hooks",
+				"author": "lazerg",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38448,
+				"title": "[eslint-plugin-react-hooks] Remove the comma along with an Effect Event dependency",
+				"author": "pdobrowolski99",
 				"state": "open"
 			},
 			{
-				"number": 38409,
-				"title": "Fix vendor prefixing for transitionrun, transitionstart, and transitioncancel",
-				"author": "adityajai119",
+				"number": 38447,
+				"title": "[react-dom] Preserve controlled <select> value on automatic form reset",
+				"author": "SandeepDirishala",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38446,
+				"title": "Call async action listeners that are attached after the action settles",
+				"author": "CinchBlue",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38445,
+				"title": "Fix Activity hide detaching live siblings after an interrupted render",
+				"author": "CinchBlue",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38443,
+				"title": "Fix grammar errors in error-codes and react-server READMEs",
+				"author": "Vaskoor",
 				"state": "open"
 			},
 			{
-				"number": 38407,
-				"title": "Reject null-prototype objects in encodeReply when temporaryReferences is set",
-				"author": "Allen5288",
+				"number": 38439,
+				"title": "[eprh] Fix LRUCache.get() overwriting entries when promoting a hit",
+				"author": "lazerg",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38406,
-				"title": "Treat deps arrays of different length as changed in areHookInputsEqual",
-				"author": "Allen5288",
+				"number": 38436,
+				"title": "Preserve shared references when copying DevTools values",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38405,
-				"title": "suspense retry 38396",
-				"author": "ietuday",
+				"number": 38435,
+				"title": "Restore default labels for mixed-case submit and reset inputs",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38404,
-				"title": "[compiler] Update Babel bundled with the React Compiler plugin",
-				"author": "pwnjoshi",
+				"number": 38434,
+				"title": "Scope do-while Hook checks to the render function",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38401,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
-				"author": "acdlite",
-				"state": "draft",
-				"labels": [
-					"CLA Signed",
-					"React Core Team"
-				]
-			},
-			{
-				"number": 38399,
-				"title": "[Fiber] Propagate context into a dehydrated boundary on an early bailout",
-				"author": "LouisCuvelier",
+				"number": 38433,
+				"title": "Warn about unused Effect Events in dependency arrays",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38397,
-				"title": "[Flight] Add integrity to preinitialized client reference chunks during SSR",
-				"author": "AdzerKI",
+				"number": 38432,
+				"title": "Preserve frozen lazy loader thenables",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38395,
-				"title": "[Fizz] Don't hydrate head scripts against the importMap script",
-				"author": "mattcosta7",
+				"number": 38429,
+				"title": "Fix false \"Maximum update depth exceeded\" across unrelated updates",
+				"author": "phibr0",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38393,
-				"title": "Keep server fallback when dehydrated fallback boundary suspends during client hydration",
-				"author": "z99wE",
+				"number": 38427,
+				"title": "Handle circular keys in DevTools Map previews",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38391,
-				"title": "[Reconciler] Preserve the portal container when replaying a mount",
-				"author": "omerfarukgurbuz",
+				"number": 38426,
+				"title": "[DevTools] Inspect typed array subclasses",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38390,
-				"title": "[Flight] Reject null-prototype objects in encodeReply with temporary references",
-				"author": "TIMMLOPK",
+				"number": 38425,
+				"title": "[React Server] Distinguish signed zeros in cache keys",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38388,
-				"title": "[compiler] Only treat directly called functions as invoked during render",
-				"author": "tshmieldev",
+				"number": 38424,
+				"title": "[React Server] Keep memoized cache wrappers independent",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38386,
-				"title": "[rust-compiler] Cache hoistable binding references across statements in lowering",
-				"author": "g4lb",
+				"number": 38423,
+				"title": "[eslint-plugin-react-hooks] Check dependencies through TypeScript sat…",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38385,
-				"title": "Fix Suspense fallback remount on hydration when a transition changes only primary children",
-				"author": "ZyeL13",
+				"number": 38422,
+				"title": "Normalize textarea line endings before hydration change detection",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38384,
-				"title": "[react-is] Restore Activity in isValidElementType",
-				"author": "ayuubhagi",
+				"number": 38421,
+				"title": "[eslint-plugin-react-hooks] Disallow Hooks in memo comparators",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38383,
-				"title": "[Fiber] Skip the lazy context propagation walk when no parent provider changed",
-				"author": "nnnnoel",
+				"number": 38420,
+				"title": "Skip disabled optgroups when choosing a select fallback",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
 					"CLA Signed"
 				]
 			},
 			{
-				"number": 38378,
-				"title": "[Legacy Mode] always use ConcurrentRoot in react-test-renderer",
-				"author": "rickhanlonii",
-				"state": "draft",
+				"number": 38419,
+				"title": "Resolve Hooks callbacks declared outside a nested block",
+				"author": "cvasingh",
+				"state": "open",
 				"labels": [
-					"CLA Signed",
-					"React Core Team"
+					"CLA Signed"
 				]
 			},
 			{
-				"number": 38377,
-				"title": "[Legacy Mode] stop calling batchedUpdates internally",
-				"author": "rickhanlonii",
+				"number": 38418,
+				"title": "Hydrate hidden inputs with case-insensitive types",
+				"author": "cvasingh",
 				"state": "open",
 				"labels": [
-					"CLA Signed",
-					"React Core Team"
-				]
-			},
-			{
-				"number": 38376,
-				"title": "[Legacy Mode] remove ConcurrentMode",
-				"author": "rickhanlonii",
-				"state": "open",
-				"labels": [
-					"CLA Signed",
-					"React Core Team"
-				]
-			},
-			{
-				"number": 38375,
-				"title": "[Legacy Mode] remove root.tag",
-				"author": "rickhanlonii",
-				"state": "open",
-				"labels": [
-					"CLA Signed",
-					"React Core Team"
-				]
-			},
-			{
-				"number": 38374,
-				"title": "[Legacy Mode] remove the ReactDOM.render() warning from createRoot",
-				"author": "rickhanlonii",
-				"state": "open",
-				"labels": [
-					"CLA Signed",
-					"React Core Team"
-				]
-			},
-			{
-				"number": 38373,
-				"title": "[Legacy Mode] remove createLegacyRoot and renderLegacySyncRoot from ReactNoop",
-				"author": "rickhanlonii",
-				"state": "open",
-				"labels": [
-					"CLA Signed",
-					"React Core Team"
-				]
-			},
-			{
-				"number": 38372,
-				"title": "[Legacy Mode] remove Incomplete*Component handling and ForceUpdateForLegacySuspense",
-				"author": "rickhanlonii",
-				"state": "open",
-				"labels": [
-					"CLA Signed",
-					"React Core Team"
+					"CLA Signed"
 				]
 			}
 		],
@@ -277,6 +269,107 @@
 			}
 		],
 		"/react/react/issues": [
+			{
+				"number": 38454,
+				"title": "[Flight] describeObjectForErrorMessage overflows call stack in production on circular objects or arrays",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38453,
+				"title": "[react-server-dom-webpack] Flight client manifest lists empty chunks when a non-JavaScript asset appears first in a chunk",
+				"author": "Tortleya",
+				"state": "open"
+			},
+			{
+				"number": 38452,
+				"title": "[react-dom] ViewTransition permanently leaks inline display: block and negative margins after finishing on inline elements wrapping a block child",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38451,
+				"title": "[Flight] decodeReplyFromBusboy hangs after early Busboy close and resolves fileSize-truncated uploads",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38444,
+				"title": "Bug: <ViewTransition> on a list of a few hundred items blocks the main thread for seconds on every transition",
+				"author": "pszmurlo"
+			},
+			{
+				"number": 38442,
+				"title": "[eslint-plugin-react-hooks] exhaustive-deps leaves sparse array holes when removing an Effect Event from a dependency list",
+				"author": "Tortleya",
+				"state": "open"
+			},
+			{
+				"number": 38441,
+				"title": "[reconciler] SimpleMemoComponent behind a new lazy wrapper remounts and loses state when lazy identity changes",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38440,
+				"title": "[react-native-renderer] Fabric FragmentInstance throws when mounting or operating on a Fragment with direct HostText children",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38438,
+				"title": "[eslint-plugin-react-hooks] rules-of-hooks crashes on top-level unreachable hooks and misreports unreachable hooks inside components",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38437,
+				"title": "[eslint-plugin-react-hooks] LRUCache.get() overwrites cached entries when promoting a non-head hit",
+				"author": "Tortleya",
+				"state": "open"
+			},
+			{
+				"number": 38431,
+				"title": "Bug: Suspense fallback stays forever when an async action settles before the fallback commits",
+				"author": "CinchBlue",
+				"state": "open"
+			},
+			{
+				"number": 38430,
+				"title": "Bug: hiding an <Activity> after an interrupted render leaves deleted DOM nodes behind",
+				"author": "CinchBlue",
+				"state": "open"
+			},
+			{
+				"number": 38428,
+				"title": "Bug: \"Maximum update depth exceeded\" when unrelated updates arrive in separate tasks",
+				"author": "phibr0",
+				"state": "open",
+				"labels": [
+					"Status: Unconfirmed"
+				]
+			},
+			{
+				"number": 38415,
+				"title": "[Compiler Bug]:",
+				"author": "hasannahied073-tech",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
+			{
+				"number": 38414,
+				"title": "[Compiler Bug]:",
+				"author": "hasannahied073-tech",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
+			{
+				"number": 38413,
+				"title": "[Compiler Bug]:",
+				"author": "hasannahied073-tech",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
 			{
 				"number": 38408,
 				"title": "Bug: A queued no-op useState update can roll back a guarded render-phase update.",
@@ -335,132 +428,6 @@
 				"title": "[Compiler Bug]: Property reads inside event handlers run during render",
 				"author": "tshmieldev",
 				"state": "open"
-			},
-			{
-				"number": 38367,
-				"title": "Bug:",
-				"author": "KRU-OFFY",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38359,
-				"title": "Bug: unmounting a hoistable that a third-party script removed from <head> throws \"Cannot read properties of null (reading 'removeChild')\"",
-				"author": "yani-explee",
-				"state": "open"
-			},
-			{
-				"number": 38351,
-				"title": "[DOM] Numeric hyphenateLimitLines gets px appended, so the browser drops the declaration",
-				"author": "swastiktawate",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38345,
-				"title": "Bug: stupid empty garbage issues",
-				"author": "tj-commits",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38335,
-				"title": "Bug: When I try to use [memo] wrap a form, the UI crash or dom mount/unmount",
-				"author": "liuyiqi123",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38331,
-				"title": "RangeError when serializing a large Blob with readAsDataURL on Edge runtimes (no Buffer)",
-				"author": "swastiktawate",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38330,
-				"title": "Bug: credentialless=\"\" is dropped",
-				"author": "mccabe-ant",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38322,
-				"title": "[Fizz] renderToPipeableStream throws error 390 (\"Aborted, errored or already flushed boundaries should not be flushed again\") when a child errors while its boundary's completed segment waits on backpressure",
-				"author": "swinoy",
-				"state": "open"
-			},
-			{
-				"number": 38306,
-				"title": "gitGost open proxy test",
-				"author": "gitgost-anonymous",
-				"state": "open"
-			},
-			{
-				"number": 38264,
-				"title": "[Compiler Bug]: Hook called inside an object literal is memoized with it and skipped on later renders",
-				"author": "dkarlovi",
-				"state": "open"
-			},
-			{
-				"number": 38261,
-				"title": "[Compiler Bug]: Render counters unregister after the first update",
-				"author": "chengchuu",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38253,
-				"title": "Bug: Fragment ref listeners, observers and reactFragments handles never reach children hydrated after the ref attached (a Suspense or Activity boundary directly inside the Fragment)",
-				"author": "shareapparent",
-				"state": "open"
-			},
-			{
-				"number": 38252,
-				"title": "Bug: FragmentInstance methods read a work-in-progress fiber after a commit that leaves the Fragment untouched (TypeError after a suspended transition and in getSnapshotBeforeUpdate)",
-				"author": "shareapparent",
-				"state": "open"
-			},
-			{
-				"number": 38232,
-				"title": "Perf: Inserting many siblings in one commit is quadratic in getHostSibling",
-				"author": "CatIsApple",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38229,
-				"title": "Bug: Fast Refresh remounts inline memo()/forwardRef() components that call an imported custom Hook",
-				"author": "Elehiggle",
-				"state": "open"
-			},
-			{
-				"number": 38194,
-				"title": "[DevTools Bug]:",
-				"author": "duhas1993",
-				"state": "open",
-				"labels": [
-					"Component: Developer Tools",
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
 			}
 		],
 		"/react/react/issues/10": [
@@ -485,16 +452,106 @@
 				"category": "Feedback"
 			},
 			{
+				"number": 102551,
+				"title": "Turbopack Error: Failed to write app endpoint /_not-found/page",
+				"author": "thatmaxplayle",
+				"category": "Turbopack Error Report"
+			},
+			{
+				"number": 102543,
+				"title": "Vibe Security Guard: 20ms Pre-Launch Security Linter for AI-Generated Next.js / Full-Stack Apps (Zero-Dep MIT)",
+				"author": "Tomsabay",
+				"category": "Show and tell"
+			},
+			{
+				"number": 73056,
+				"title": "Custom \"500: Internal Server Error\" page (to handle middleware exceptions.)",
+				"author": "robcaldecott",
+				"category": "Help"
+			},
+			{
+				"number": 102316,
+				"title": "next-federation: runtime micro-frontends for the App Router, built on public Next.js APIs only",
+				"author": "tariqule",
+				"category": "Show and tell"
+			},
+			{
+				"number": 102531,
+				"title": "Turbopack Error: path length for file C:\\Users\\Ishak Gauri\\Downloads\\wowdash-tailwind-nextjs-admin-dashboard-shadcn-2026-11-14-12-46-56-utc\\wowdash-project\\wowdash-next-shadcn-typescript\\.next\\dev\\static\\chunks\\b6ff0_-2026-11-14-12-46-56-utc_wowdash-project_wowdash-next-shadcn-typescript_eaee33e6._.js exceeds max length of filesystem",
+				"author": "Ishak-Gauri",
+				"category": "Turbopack Error Report"
+			},
+			{
+				"number": 102326,
+				"title": "A self-hosted CAPTCHA example for a Next.js App Router contact form",
+				"author": "cport1",
+				"category": "Show and tell"
+			},
+			{
 				"number": 37636,
 				"title": "Vercel preview deployment domain error with Firebase auth",
 				"author": "pulkitvyas08",
 				"category": "Help"
 			},
 			{
+				"number": 80095,
+				"title": "Redirect Multiple Slashes (//) to a Single Slash (/) Using 301 Redirect in Next.js",
+				"author": "alvinindra",
+				"category": "Help"
+			},
+			{
+				"number": 86218,
+				"title": "Turbopack keep function name",
+				"author": "khuezy",
+				"category": "Help"
+			},
+			{
+				"number": 102036,
+				"title": "Show and tell: a Next.js migration guide that keeps license exports on the merchant’s machine",
+				"author": "JiangZhihao123",
+				"category": "Show and tell"
+			},
+			{
+				"number": 102191,
+				"title": "HazardWatch: real-time natural hazard monitoring with Next.js (open source)",
+				"author": "HIRATRA",
+				"category": "Show and tell"
+			},
+			{
+				"number": 102296,
+				"title": "next-coverage: which Next.js APIs your app uses, and which ones would apply",
+				"author": "xabierlameiro",
+				"category": "Show and tell"
+			},
+			{
+				"number": 102458,
+				"title": "Next.js 16 & TypeScript 5 interactive study flashcard runner (App Router caching, RSC & Server Actions)",
+				"author": "tolga571",
+				"category": "Show and tell"
+			},
+			{
 				"number": 102481,
 				"title": "Several Next.js apps on one origin, without them overwriting each other's session",
 				"author": "Erzhan0011",
 				"category": "Show and tell"
+			},
+			{
+				"number": 93468,
+				"title": "GraphQL and caching slowing down components that are data rich",
+				"author": "AllThingsSmitty",
+				"category": "Help"
+			},
+			{
+				"number": 80182,
+				"title": "Public Group, Auth Group, and Protected Group",
+				"author": "fahmiidris",
+				"category": "App Router"
+			},
+			{
+				"number": 85755,
+				"title": "metadata should support custom meta tags names like property",
+				"author": "philipheinser",
+				"category": "App Router"
 			},
 			{
 				"number": 100787,
@@ -521,12 +578,6 @@
 				"category": "Help"
 			},
 			{
-				"number": 73069,
-				"title": "Generate dynamic .env during build time.",
-				"author": "ArthurWosniaki",
-				"category": "Help"
-			},
-			{
 				"number": 79579,
 				"title": "Best Practices for Combining Next.js Middleware and API Rate Limiting in Production",
 				"author": "sathviksr2001",
@@ -539,12 +590,6 @@
 				"category": "Help"
 			},
 			{
-				"number": 102458,
-				"title": "Next.js 16 & TypeScript 5 interactive study flashcard runner (App Router caching, RSC & Server Actions)",
-				"author": "tolga571",
-				"category": "Show and tell"
-			},
-			{
 				"number": 102455,
 				"title": "Turbopack Error: Failed to write app endpoint /catalog/tops/tees/page",
 				"author": "hatimhunaid241",
@@ -555,84 +600,6 @@
 				"title": "Add ability to increase fetch cache size",
 				"author": "simonknittel",
 				"category": "Ideas"
-			},
-			{
-				"number": 102445,
-				"title": "Remove Cache Components' dependency on Node.js internals to support more runtimes",
-				"author": "vicb",
-				"category": "Ideas"
-			},
-			{
-				"number": 92465,
-				"title": "Support of resolve.conditionNames for Turbopack",
-				"author": "Will956",
-				"category": "Help"
-			},
-			{
-				"number": 93468,
-				"title": "GraphQL and caching slowing down components that are data rich",
-				"author": "AllThingsSmitty",
-				"category": "Help"
-			},
-			{
-				"number": 102365,
-				"title": "Turbopack Error: Failed to write app endpoint /page",
-				"author": "Mitali1417",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 74442,
-				"title": "Support for zstandard",
-				"author": "jefer94",
-				"category": "Ideas"
-			},
-			{
-				"number": 10640,
-				"title": "Companies / Sites using Next.js",
-				"author": "timneutkens",
-				"category": "Show and tell"
-			},
-			{
-				"number": 102326,
-				"title": "A self-hosted CAPTCHA example for a Next.js App Router contact form",
-				"author": "cport1",
-				"category": "Show and tell"
-			},
-			{
-				"number": 102367,
-				"title": "Turbopack Error: failed to create junction point to ../../../node_modules/firebase-admin",
-				"author": "trigadsdigitalsolutions",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 102358,
-				"title": "Support 103 Early Hints informational repsonses",
-				"author": "kirkobyte",
-				"category": "Ideas"
-			},
-			{
-				"number": 102351,
-				"title": "Partial Prefetching with open-telemetry",
-				"author": "Sion-Coop",
-				"category": "Help"
-			},
-			{
-				"number": 101170,
-				"title": "Turbopack Error: task TaskId 2768225 (task, MustExist): task is missing in memory or persistent storage — a stale reference to an already-collected or never-created task",
-				"author": "Tekitool",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 101394,
-				"title": "Turbopack Error: Failed to write app endpoint /page",
-				"author": "ktrfil3",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 102126,
-				"title": "Turbopack Error: [project]/src/app/globals.css [app-client] (css)",
-				"author": "cypherpheonix07-lang",
-				"category": "Turbopack Error Report"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -645,396 +612,205 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 20512,
-				"runId": 46022064489,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23133,
-				"runId": 46013447432,
+				"number": 23181,
+				"runId": 46271221584,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 20511,
-				"runId": 46013154073,
+				"number": 20559,
+				"runId": 46271049246,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 5247,
-				"runId": 46005059166,
+				"number": 5295,
+				"runId": 46269101834,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 23132,
-				"runId": 46004680191,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 5246,
-				"runId": 46004661825,
+				"number": 5294,
+				"runId": 46268805083,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 9230,
-				"runId": 46004651993,
-				"title": "[compiler] Skip memoization passes in lint mode for functions without manual memoization",
-				"workflow": "(Compiler) Playground",
-				"status": "requires action with the application",
-				"branch": "mohamadgarmabi:compiler-lint-fast-path"
-			},
-			{
-				"number": 12355,
-				"runId": 46004651919,
-				"title": "[compiler] Skip memoization passes in lint mode for functions without manual memoization",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "requires action with the application",
-				"branch": "mohamadgarmabi:compiler-lint-fast-path"
-			},
-			{
-				"number": 9235,
-				"runId": 46004651893,
-				"title": "[compiler] Skip memoization passes in lint mode for functions without manual memoization",
-				"workflow": "(Compiler) TypeScript",
-				"status": "requires action with the application",
-				"branch": "mohamadgarmabi:compiler-lint-fast-path"
-			},
-			{
-				"number": 15987,
-				"runId": 46004651820,
-				"title": "[compiler] Skip memoization passes in lint mode for functions without manual memoization",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "mohamadgarmabi:compiler-lint-fast-path"
-			},
-			{
-				"number": 22200,
-				"runId": 46004651807,
-				"title": "[compiler] Skip memoization passes in lint mode for functions without manual memoization",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "mohamadgarmabi:compiler-lint-fast-path"
-			},
-			{
-				"number": 1493,
-				"runId": 46004651737,
-				"title": "[compiler] Skip memoization passes in lint mode for functions without manual memoization",
-				"workflow": "React Compiler (Rust)",
-				"status": "requires action with the application",
-				"branch": "mohamadgarmabi:compiler-lint-fast-path"
-			},
-			{
-				"number": 20510,
-				"runId": 46004425091,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 5245,
-				"runId": 46002240299,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 5244,
-				"runId": 46001500108,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 5243,
-				"runId": 45999587360,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 22199,
-				"runId": 45999578684,
-				"title": "Fix binaryToComparableString for large binary data",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "adityajai119:fix/w20-bug"
-			},
-			{
-				"number": 15986,
-				"runId": 45999578337,
-				"title": "Fix binaryToComparableString for large binary data",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "adityajai119:fix/w20-bug"
-			},
-			{
-				"number": 12354,
-				"runId": 45999578329,
-				"title": "Fix binaryToComparableString for large binary data",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "requires action with the application",
-				"branch": "adityajai119:fix/w20-bug"
-			},
-			{
-				"number": 5663,
-				"runId": 45999577933,
-				"title": "Fix binaryToComparableString for large binary data",
+				"number": 5692,
+				"runId": 46268801624,
+				"title": "[Flight] Fix webpack plugin skipping chunks with a non-JS asset listed first",
 				"workflow": "(Shared) Label Core Team PRs",
 				"status": "completed successfully"
 			},
 			{
-				"number": 3415,
-				"runId": 45999577883,
-				"title": "Fix binaryToComparableString for large binary data",
+				"number": 3441,
+				"runId": 46268801596,
+				"title": "[Flight] Fix webpack plugin skipping chunks with a non-JS asset listed first",
 				"workflow": "(Runtime) Discord Notify",
 				"status": "completed successfully"
 			},
 			{
-				"number": 23131,
-				"runId": 45997114096,
+				"number": 12386,
+				"runId": 46268801442,
+				"title": "[Flight] Fix webpack plugin skipping chunks with a non-JS asset listed first",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "lazerg:fix/issue-38453-flight-webpack-chunks"
+			},
+			{
+				"number": 16018,
+				"runId": 46268801394,
+				"title": "[Flight] Fix webpack plugin skipping chunks with a non-JS asset listed first",
+				"workflow": "(Runtime) Build and Test",
+				"status": "completed successfully",
+				"branch": "lazerg:fix/issue-38453-flight-webpack-chunks"
+			},
+			{
+				"number": 22231,
+				"runId": 46268801374,
+				"title": "[Flight] Fix webpack plugin skipping chunks with a non-JS asset listed first",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "lazerg:fix/issue-38453-flight-webpack-chunks"
+			},
+			{
+				"number": 23180,
+				"runId": 46265860426,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 20509,
-				"runId": 45996623824,
+				"number": 20558,
+				"runId": 46265703542,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 2436,
-				"runId": 45995014448,
+				"number": 23179,
+				"runId": 46261105314,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 20557,
+				"runId": 46260914612,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 2444,
+				"runId": 46259993789,
 				"title": "(Shared) Cleanup Stale Branch Caches",
 				"workflow": "(Shared) Cleanup Stale Branch Caches",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 5242,
-				"runId": 45994027095,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			}
-		],
-		"/react/react/actions?page=5": [
-			{
-				"number": 20492,
-				"runId": 45881096256,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23113,
-				"runId": 45873909358,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20491,
-				"runId": 45873592799,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 2433,
-				"runId": 45872381478,
-				"title": "(Shared) Cleanup Stale Branch Caches",
-				"workflow": "(Shared) Cleanup Stale Branch Caches",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 5231,
-				"runId": 45867864870,
+				"number": 5293,
+				"runId": 46258530954,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 5230,
-				"runId": 45865533489,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 12385,
+				"runId": 46258527379,
+				"title": "[eslint-plugin-react-hooks] Ignore hooks in unreachable code in rules-of-hooks",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "Krrishkumar125:fix/rules-of-hooks-unreachable"
 			},
 			{
-				"number": 3410,
-				"runId": 45865526148,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "skipped"
-			},
-			{
-				"number": 15980,
-				"runId": 45865526145,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
-				"workflow": "(Runtime) Build and Test",
-				"status": "completed successfully",
-				"branch": "flight-late-rows"
-			},
-			{
-				"number": 5657,
-				"runId": 45865525984,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
+				"number": 5691,
+				"runId": 46258527370,
+				"title": "[eslint-plugin-react-hooks] Ignore hooks in unreachable code in rules-of-hooks",
 				"workflow": "(Shared) Label Core Team PRs",
 				"status": "completed successfully"
 			},
 			{
-				"number": 12348,
-				"runId": 45865525902,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "completed successfully",
-				"branch": "flight-late-rows"
+				"number": 16017,
+				"runId": 46258527357,
+				"title": "[eslint-plugin-react-hooks] Ignore hooks in unreachable code in rules-of-hooks",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "Krrishkumar125:fix/rules-of-hooks-unreachable"
 			},
 			{
-				"number": 22192,
-				"runId": 45865525850,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
+				"number": 22230,
+				"runId": 46258527238,
+				"title": "[eslint-plugin-react-hooks] Ignore hooks in unreachable code in rules-of-hooks",
 				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "flight-late-rows"
+				"status": "requires action with the application",
+				"branch": "Krrishkumar125:fix/rules-of-hooks-unreachable"
 			},
 			{
-				"number": 23112,
-				"runId": 45865111308,
+				"number": 3440,
+				"runId": 46258527222,
+				"title": "[eslint-plugin-react-hooks] Ignore hooks in unreachable code in rules-of-hooks",
+				"workflow": "(Runtime) Discord Notify",
+				"status": "completed successfully"
+			},
+			{
+				"number": 23178,
+				"runId": 46255715643,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 20490,
-				"runId": 45864835048,
+				"number": 20556,
+				"runId": 46255569481,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 170,
-				"runId": 45857303816,
-				"title": "(Runtime) Release From CI",
-				"workflow": "(Runtime) Release From CI",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 602,
-				"runId": 45857299927,
-				"title": "(Compiler) Publish Prereleases Nightly",
-				"workflow": "(Compiler) Publish Prereleases Nightly",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 5229,
-				"runId": 45857181176,
+				"number": 5292,
+				"runId": 46253319313,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 5228,
-				"runId": 45857135417,
+				"number": 5291,
+				"runId": 46253069835,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 5227,
-				"runId": 45857106280,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 5226,
-				"runId": 45857031543,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 23111,
-				"runId": 45856324848,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20489,
-				"runId": 45855970204,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 5225,
-				"runId": 45855932609,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 5224,
-				"runId": 45855929969,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 5223,
-				"runId": 45855929950,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 5222,
-				"runId": 45855925868,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "cancelled"
-			}
-		],
-		"/react/react/actions/runs/45865526145": [
-			{
-				"runId": 45865526145,
-				"number": 15980,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
+				"number": 16016,
+				"runId": 46253062354,
+				"title": "[eslint-plugin-react-hooks] Ignore unreachable hooks in rules-of-hooks",
 				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
-				"branch": "flight-late-rows"
+				"branch": "lazerg:fix/issue-38438-unreachable-hooks"
+			}
+		],
+		"/react/react/actions/runs/46268801442": [
+			{
+				"runId": 46268801442,
+				"number": 12386,
+				"title": "[Flight] Fix webpack plugin skipping chunks with a non-JS asset listed first",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "lazerg:fix/issue-38453-flight-webpack-chunks"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -1122,6 +898,6 @@
 			}
 		]
 	},
-	"runListPage": "/react/react/actions?page=5",
-	"runPage": "/react/react/actions/runs/45865526145"
+	"runListPage": "/react/react/actions",
+	"runPage": "/react/react/actions/runs/46268801442"
 }
