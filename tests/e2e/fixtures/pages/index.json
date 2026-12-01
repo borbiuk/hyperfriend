@@ -9,12 +9,140 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/46451510860": "run.html",
+		"/react/react/actions/runs/46760539996": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
+			{
+				"number": 38494,
+				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
+				"author": "AYFG",
+				"state": "open"
+			},
+			{
+				"number": 38493,
+				"title": "[eslint-plugin-react-hooks] Recognize TypeScript module file extensions",
+				"author": "jipeng6036-del",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38492,
+				"title": "[DOM] Don't retain JSON-LD scripts when clearing the document",
+				"author": "aymericzip",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38489,
+				"title": "[Experimental] Add useOptimisticTransition",
+				"author": "acdlite",
+				"state": "draft",
+				"labels": [
+					"CLA Signed",
+					"React Core Team"
+				]
+			},
+			{
+				"number": 38488,
+				"title": "Bump websocket-driver from 0.7.4 to 0.8.2 in /fixtures/concurrent/time-slicing",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"CLA Signed",
+					"dependencies",
+					"javascript"
+				]
+			},
+			{
+				"number": 38484,
+				"title": "[Fiber] Fix stale context in React.memo inside suspended Suspense and hidden Activity",
+				"author": "hsiang086",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38475,
+				"title": "[RN] Add flushSync to the Fabric renderer",
+				"author": "rubennorte",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38473,
+				"title": "Avoid stack overflow on circular references in describeObjectForError…",
+				"author": "sonu1612-coder",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38472,
+				"title": "Fix LRU cache promotion for non-head hits",
+				"author": "senapati484",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38471,
+				"title": "[DevTools] Disable default transition indicator in standalone app",
+				"author": "lazerg",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38470,
+				"title": "Fix SimpleMemoComponent reconciliation behind distinct React.lazy wrappers",
+				"author": "harshkumar3117-svg",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38468,
+				"title": "[eslint-plugin-react-hooks] Detect HOC-wrapped components in the lint heuristic",
+				"author": "zhoubiao188",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38467,
+				"title": "Fix more grammar errors in error-codes and react-server READMEs",
+				"author": "Vaskoor",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38466,
+				"title": "Bump cross-spawn from 7.0.3 to 7.1.2 in /compiler",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"CLA Signed",
+					"dependencies",
+					"javascript"
+				]
+			},
 			{
 				"number": 38465,
 				"title": "Bug: useFormStatus() leaks React's internal fulfilled Thenable after an async form action resolves and a child state update causes <form> to bail out",
@@ -110,132 +238,6 @@
 				"labels": [
 					"CLA Signed"
 				]
-			},
-			{
-				"number": 38446,
-				"title": "Call async action listeners that are attached after the action settles",
-				"author": "CinchBlue",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38445,
-				"title": "Fix Activity hide detaching live siblings after an interrupted render",
-				"author": "CinchBlue",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38443,
-				"title": "Fix grammar errors in error-codes and react-server READMEs",
-				"author": "Vaskoor",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38439,
-				"title": "[eprh] Fix LRUCache.get() overwriting entries when promoting a hit",
-				"author": "lazerg",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38436,
-				"title": "Preserve shared references when copying DevTools values",
-				"author": "cvasingh",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38435,
-				"title": "Restore default labels for mixed-case submit and reset inputs",
-				"author": "cvasingh",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38434,
-				"title": "Scope do-while Hook checks to the render function",
-				"author": "cvasingh",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38433,
-				"title": "Warn about unused Effect Events in dependency arrays",
-				"author": "cvasingh",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38432,
-				"title": "Preserve frozen lazy loader thenables",
-				"author": "cvasingh",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38429,
-				"title": "Fix false \"Maximum update depth exceeded\" across unrelated updates",
-				"author": "phibr0",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38427,
-				"title": "Handle circular keys in DevTools Map previews",
-				"author": "cvasingh",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38426,
-				"title": "[DevTools] Inspect typed array subclasses",
-				"author": "cvasingh",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38425,
-				"title": "[React Server] Distinguish signed zeros in cache keys",
-				"author": "cvasingh",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38424,
-				"title": "[React Server] Keep memoized cache wrappers independent",
-				"author": "cvasingh",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
 			}
 		],
 		"/react/react/pull/9713": [
@@ -273,6 +275,94 @@
 		],
 		"/react/react/issues": [
 			{
+				"number": 38491,
+				"title": "Bug: JSON-LD <script> is duplicated when a hydration error client-renders the document",
+				"author": "aymericzip",
+				"state": "open",
+				"labels": [
+					"Status: Unconfirmed"
+				]
+			},
+			{
+				"number": 38490,
+				"title": "Bug: a failed <Activity> hydration claim leaves shellBoundary set, so later transitions show fallbacks for already-revealed Suspense boundaries",
+				"author": "CarterOgunsola"
+			},
+			{
+				"number": 38487,
+				"title": "[eslint-plugin-react-hooks] React Compiler lint rules silently skip .mts and .cts files containing TypeScript-only syntax",
+				"author": "Tortleya",
+				"state": "open"
+			},
+			{
+				"number": 38486,
+				"title": "[Flight] abort() calls cacheController.abort(reason) before normalizing reason, passing raw DOMException or raw Promise to onError for ReadableStream, AsyncIterable, and Blob",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38485,
+				"title": "[StrictMode] Update-time mount of a <StrictMode> subtree silently skips DEV effect replay when a non-strict ancestor is placed in the same commit",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38483,
+				"title": "[DevTools] Hook-name AST fallback selects Flow for TypeScript sources containing an incidental @flow substring",
+				"author": "Tortleya",
+				"state": "open"
+			},
+			{
+				"number": 38482,
+				"title": "[RSC] Empty byte ReadableStream (BYOB) in encodeReply emits a 0-byte Blob that throws an unhandled TypeError and hangs the decoded stream",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38481,
+				"title": "[reconciler] createPortal() silently drops falsy numeric children (0, 0n, NaN) on updates",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38480,
+				"title": "[DevTools] \"Copy to clipboard\" in Hooks/Props mutates live inspected objects in place (renders NaN badges, breaks hook editing, corrupts nested previews)",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38479,
+				"title": "[DevTools] Renaming an editable object key to its current name deletes it from live props or state",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38478,
+				"title": "Hydrated <Suspense> and <Activity> comment markers retain stale __reactFiber$ pointers, permanently swallowing React events on non-React child nodes",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38477,
+				"title": "[react-dom] <input type=\"submit\" formAction={boundAction} /> inside <div>/<fieldset> fails hydration due to trailing hidden action inputs",
+				"author": "Tortleya"
+			},
+			{
+				"number": 38476,
+				"title": "Bug: suspensey image commit leaves a 60 s timer that retains unmounted DOM after a normal commit",
+				"author": "joaoheusi"
+			},
+			{
+				"number": 38474,
+				"title": "Bug: Context consumers inside React.memo stay permanently stale after <Suspense> resolves or hidden <Activity> reveals",
+				"author": "Tortleya",
+				"state": "open"
+			},
+			{
+				"number": 38469,
+				"title": "[DevTools Bug]: Standalone DevTools crashes the renderer via React DOM's default transition indicator",
+				"author": "andywarduk",
+				"state": "open",
+				"labels": [
+					"Component: Developer Tools",
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
+			{
 				"number": 38463,
 				"title": "[DevTools Bug]: 8.0.0 — Components tree rebuilds, selection and Profiler session reset on any client-side navigation (React 19.3.1)",
 				"author": "r00bik"
@@ -288,7 +378,8 @@
 			{
 				"number": 38454,
 				"title": "[Flight] describeObjectForErrorMessage overflows call stack in production on circular objects or arrays",
-				"author": "Tortleya"
+				"author": "Tortleya",
+				"state": "open"
 			},
 			{
 				"number": 38453,
@@ -327,112 +418,6 @@
 				"title": "[react-native-renderer] Fabric FragmentInstance throws when mounting or operating on a Fragment with direct HostText children",
 				"author": "Tortleya",
 				"state": "open"
-			},
-			{
-				"number": 38438,
-				"title": "[eslint-plugin-react-hooks] rules-of-hooks crashes on top-level unreachable hooks and misreports unreachable hooks inside components",
-				"author": "Tortleya"
-			},
-			{
-				"number": 38437,
-				"title": "[eslint-plugin-react-hooks] LRUCache.get() overwrites cached entries when promoting a non-head hit",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 38431,
-				"title": "Bug: Suspense fallback stays forever when an async action settles before the fallback commits",
-				"author": "CinchBlue",
-				"state": "open"
-			},
-			{
-				"number": 38430,
-				"title": "Bug: hiding an <Activity> after an interrupted render leaves deleted DOM nodes behind",
-				"author": "CinchBlue",
-				"state": "open"
-			},
-			{
-				"number": 38428,
-				"title": "Bug: \"Maximum update depth exceeded\" when unrelated updates arrive in separate tasks",
-				"author": "phibr0",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38415,
-				"title": "[Compiler Bug]:",
-				"author": "hasannahied073-tech",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38414,
-				"title": "[Compiler Bug]:",
-				"author": "hasannahied073-tech",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38413,
-				"title": "[Compiler Bug]:",
-				"author": "hasannahied073-tech",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38408,
-				"title": "Bug: A queued no-op useState update can roll back a guarded render-phase update.",
-				"author": "RoBackman",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38403,
-				"title": "Bug: effect cleanup cannot distinguish hidden Activity from unmount",
-				"author": "xiaoxiyao",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38400,
-				"title": "Bug: i cant add rls",
-				"author": "MILOSOR",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38398,
-				"title": "Bug: a dehydrated Suspense boundary misses a context change when a sibling has work in the same lanes, then hydrates with the new value (#418)",
-				"author": "LouisCuvelier",
-				"state": "open"
-			},
-			{
-				"number": 38396,
-				"title": "Bug: Throttled Suspense retry commit can be scheduled twice and throw \"Cannot commit the same tree as before\"",
-				"author": "kellymmcgrath"
-			},
-			{
-				"number": 38394,
-				"title": "Bug: hydration claims the importMap script when <head> renders an inline <script>",
-				"author": "mattcosta7",
-				"state": "open"
-			},
-			{
-				"number": 38392,
-				"title": "[Compiler Bug]: babel-plugin-react-compiler bundles an outdated @babel/core and semver",
-				"author": "taxor03",
-				"state": "open"
 			}
 		],
 		"/react/react/issues/10": [
@@ -455,6 +440,48 @@
 				"title": "Upgrading from Next.js 15 to 16: what's blocking you?",
 				"author": "icyJoseph",
 				"category": "Feedback"
+			},
+			{
+				"number": 101772,
+				"title": "examples/auth: sign in without a GitHub OAuth app in development, and add an E2E test",
+				"author": "tianhuil",
+				"category": "Ideas"
+			},
+			{
+				"number": 102651,
+				"title": "ESLint warning for client-side APIs that return falsified data under browser fingerprint protection (phase 1: canvas/WebGL readback)",
+				"author": "aarush0101",
+				"category": "Ideas"
+			},
+			{
+				"number": 102631,
+				"title": "generateStaticParams behavior for multiple dynamic segments",
+				"author": "charshin",
+				"category": "Help"
+			},
+			{
+				"number": 102556,
+				"title": "Secure multi-tenant authorization and session revocation patterns in Next.js App Router",
+				"author": "muhammadrehanparacha",
+				"category": "Help"
+			},
+			{
+				"number": 45774,
+				"title": "How to have image fill width yet not be squished in height using next/image?",
+				"author": "lancejpollard",
+				"category": "Help"
+			},
+			{
+				"number": 73469,
+				"title": "assetPrefix not applied to all _next/static files in standalone mode",
+				"author": "kkanyingi",
+				"category": "Help"
+			},
+			{
+				"number": 72538,
+				"title": "How to perform normal page navigation with the Link tag",
+				"author": "fushihara",
+				"category": "Help"
 			},
 			{
 				"number": 102458,
@@ -541,12 +568,6 @@
 				"category": "Help"
 			},
 			{
-				"number": 102556,
-				"title": "Secure multi-tenant authorization and session revocation patterns in Next.js App Router",
-				"author": "muhammadrehanparacha",
-				"category": "Help"
-			},
-			{
 				"number": 99462,
 				"title": "Release-matched native notices and original marker-package source",
 				"author": "lgagamel",
@@ -569,42 +590,6 @@
 				"title": "A self-hosted CAPTCHA example for a Next.js App Router contact form",
 				"author": "cport1",
 				"category": "Show and tell"
-			},
-			{
-				"number": 80095,
-				"title": "Redirect Multiple Slashes (//) to a Single Slash (/) Using 301 Redirect in Next.js",
-				"author": "alvinindra",
-				"category": "Help"
-			},
-			{
-				"number": 86218,
-				"title": "Turbopack keep function name",
-				"author": "khuezy",
-				"category": "Help"
-			},
-			{
-				"number": 102036,
-				"title": "Show and tell: a Next.js migration guide that keeps license exports on the merchant’s machine",
-				"author": "JiangZhihao123",
-				"category": "Show and tell"
-			},
-			{
-				"number": 102191,
-				"title": "HazardWatch: real-time natural hazard monitoring with Next.js (open source)",
-				"author": "HIRATRA",
-				"category": "Show and tell"
-			},
-			{
-				"number": 102296,
-				"title": "next-coverage: which Next.js APIs your app uses, and which ones would apply",
-				"author": "xabierlameiro",
-				"category": "Show and tell"
-			},
-			{
-				"number": 102481,
-				"title": "Several Next.js apps on one origin, without them overwriting each other's session",
-				"author": "Erzhan0011",
-				"category": "Show and tell"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -617,208 +602,205 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 5317,
-				"runId": 46461697018,
+				"number": 5363,
+				"runId": 46773238483,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 12397,
-				"runId": 46461681285,
-				"title": "fix(react): defer freeze or tolerate frozen parent in fulfillReference",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "requires action with the application",
-				"branch": "shoemoney:fix/flight-freeze-fulfill"
+				"number": 5712,
+				"runId": 46773230173,
+				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "completed successfully"
 			},
 			{
-				"number": 16029,
-				"runId": 46461681088,
-				"title": "fix(react): defer freeze or tolerate frozen parent in fulfillReference",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "shoemoney:fix/flight-freeze-fulfill"
-			},
-			{
-				"number": 22243,
-				"runId": 46461680937,
-				"title": "fix(react): defer freeze or tolerate frozen parent in fulfillReference",
+				"number": 22275,
+				"runId": 46773230100,
+				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
 				"workflow": "(Shared) Lint",
 				"status": "requires action with the application",
-				"branch": "shoemoney:fix/flight-freeze-fulfill"
+				"branch": "AYFG:AYFG/devtools-flow-pragma-detection"
 			},
 			{
-				"number": 172,
-				"runId": 46460097601,
-				"title": "(Runtime) Release From CI",
-				"workflow": "(Runtime) Release From CI",
-				"status": "completed successfully",
-				"branch": "main"
+				"number": 16057,
+				"runId": 46773230043,
+				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "AYFG:AYFG/devtools-flow-pragma-detection"
 			},
 			{
-				"number": 604,
-				"runId": 46460072548,
-				"title": "(Compiler) Publish Prereleases Nightly",
-				"workflow": "(Compiler) Publish Prereleases Nightly",
-				"status": "completed successfully",
-				"branch": "main"
+				"number": 642,
+				"runId": 46773230039,
+				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
+				"workflow": "(DevTools) Discord Notify",
+				"status": "completed successfully"
 			},
 			{
-				"number": 23208,
-				"runId": 46458901552,
+				"number": 12425,
+				"runId": 46773230011,
+				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "AYFG:AYFG/devtools-flow-pragma-detection"
+			},
+			{
+				"number": 5362,
+				"runId": 46772204788,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 23241,
+				"runId": 46767286391,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 20585,
-				"runId": 46458448529,
+				"number": 20616,
+				"runId": 46766908806,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 5316,
-				"runId": 46452781706,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 5315,
-				"runId": 46452638367,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "skipped"
-			},
-			{
-				"number": 2814,
-				"runId": 46452638158,
+				"number": 2817,
+				"runId": 46761553603,
 				"title": "(Runtime) Commit Artifacts for Meta WWW and fbsource V2",
 				"workflow": "(Runtime) Commit Artifacts for Meta WWW and fbsource V2",
 				"status": "completed successfully"
 			},
 			{
-				"number": 5314,
-				"runId": 46451527650,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 12396,
-				"runId": 46451510860,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "completed successfully",
-				"branch": "flight-late-rows"
-			},
-			{
-				"number": 16028,
-				"runId": 46451510838,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
-				"workflow": "(Runtime) Build and Test",
-				"status": "completed successfully",
-				"branch": "flight-late-rows"
-			},
-			{
-				"number": 22242,
-				"runId": 46451510835,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
-				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "flight-late-rows"
-			},
-			{
-				"number": 5313,
-				"runId": 46451503184,
+				"number": 5361,
+				"runId": 46761553536,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "skipped"
 			},
 			{
-				"number": 23207,
-				"runId": 46451492294,
-				"title": "[Flight] Run scheduled work in the request's own async context (#38353)",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
+				"number": 5360,
+				"runId": 46760553228,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "skipped"
 			},
 			{
-				"number": 9232,
-				"runId": 46451492140,
-				"title": "[Flight] Run scheduled work in the request's own async context (#38353)",
-				"workflow": "(Compiler) Playground",
+				"number": 2581,
+				"runId": 46760539996,
+				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks",
+				"workflow": "(Shared) Cleanup Merged Branch Caches",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "zhoubiao188:fix-flight-lone-surrogates"
 			},
 			{
-				"number": 9237,
-				"runId": 46451492119,
-				"title": "[Flight] Run scheduled work in the request's own async context (#38353)",
-				"workflow": "(Compiler) TypeScript",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 22241,
-				"runId": 46451492096,
-				"title": "[Flight] Run scheduled work in the request's own async context (#38353)",
+				"number": 22274,
+				"runId": 46760536422,
+				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
 				"workflow": "(Shared) Lint",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 16027,
-				"runId": 46451492062,
-				"title": "[Flight] Run scheduled work in the request's own async context (#38353)",
+				"number": 16056,
+				"runId": 46760536330,
+				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
 				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 12395,
-				"runId": 46451492040,
-				"title": "[Flight] Run scheduled work in the request's own async context (#38353)",
+				"number": 12424,
+				"runId": 46760536205,
+				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
 				"workflow": "(Runtime) ESLint Plugin E2E",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 1495,
-				"runId": 46451492024,
-				"title": "[Flight] Run scheduled work in the request's own async context (#38353)",
+				"number": 1503,
+				"runId": 46760536172,
+				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
 				"workflow": "React Compiler (Rust)",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 2579,
-				"runId": 46451490800,
-				"title": "[Flight] Run scheduled work in the request's own async context",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
+				"number": 23240,
+				"runId": 46760536171,
+				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
+				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
-				"branch": "flight-server-ping-context"
+				"branch": "main"
 			},
 			{
-				"number": 2578,
-				"runId": 46451487112,
-				"title": "[Flight] Build a tee's model rows by value instead of parsing them",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
+				"number": 9245,
+				"runId": 46760536126,
+				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
+				"workflow": "(Compiler) TypeScript",
 				"status": "completed successfully",
-				"branch": "flight-value-path"
+				"branch": "main"
+			},
+			{
+				"number": 9240,
+				"runId": 46760536074,
+				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
+				"workflow": "(Compiler) Playground",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 23239,
+				"runId": 46757195019,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 20615,
+				"runId": 46756700855,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 5359,
+				"runId": 46754094322,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 3463,
+				"runId": 46754080993,
+				"title": "[eslint-plugin-react-hooks] Recognize TypeScript module file extensions",
+				"workflow": "(Runtime) Discord Notify",
+				"status": "completed successfully"
+			},
+			{
+				"number": 12423,
+				"runId": 46754080651,
+				"title": "[eslint-plugin-react-hooks] Recognize TypeScript module file extensions",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "jipeng6036-del:fix/react-compiler-typescript-module-extensions"
 			}
 		],
-		"/react/react/actions/runs/46451510860": [
+		"/react/react/actions/runs/46760539996": [
 			{
-				"runId": 46451510860,
-				"number": 12396,
-				"title": "[Flight] Stop adding rows once a render's last task completes",
-				"workflow": "(Runtime) ESLint Plugin E2E",
+				"runId": 46760539996,
+				"number": 2581,
+				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks",
+				"workflow": "(Shared) Cleanup Merged Branch Caches",
 				"status": "completed successfully",
-				"branch": "flight-late-rows"
+				"branch": "zhoubiao188:fix-flight-lone-surrogates"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -829,6 +811,10 @@
 			{
 				"number": 37932,
 				"title": "[Fiber] Fix useActionState dispatching a stale action after switching back to a previous action"
+			},
+			{
+				"number": 38489,
+				"title": "[Experimental] Add useOptimisticTransition"
 			},
 			{
 				"number": 38321,
@@ -857,10 +843,6 @@
 			{
 				"number": 37053,
 				"title": "[Flight] Let encodeFormAction reuse the default encoding"
-			},
-			{
-				"number": 36557,
-				"title": "test(types): update internal TypeScript stub for React 19.2 APIs"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": [
@@ -907,5 +889,5 @@
 		]
 	},
 	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/46451510860"
+	"runPage": "/react/react/actions/runs/46760539996"
 }
