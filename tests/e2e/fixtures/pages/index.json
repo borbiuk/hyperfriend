@@ -9,17 +9,194 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/46760539996": "run.html",
+		"/react/react/actions/runs/47027248319": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
 			{
+				"number": 38528,
+				"title": "[DOM] Restore display and margins after animating an inline ViewTransition with a block child",
+				"author": "zhoubiao188",
+				"state": "open"
+			},
+			{
+				"number": 38525,
+				"title": "[Flight] Encode empty byte streams without an empty chunk",
+				"author": "joyhsia",
+				"state": "open"
+			},
+			{
+				"number": 38524,
+				"title": "fix(react-dom): read navigator.connection once in estimateBandwidth",
+				"author": "Sakibpedia",
+				"state": "open"
+			},
+			{
+				"number": 38518,
+				"title": "[RN] Read view transition flag from React Native feature flags",
+				"author": "rubennorte",
+				"state": "open"
+			},
+			{
+				"number": 38517,
+				"title": "Fix update to a hidden tree dropped when a boundary suspends as the tree is revealed",
+				"author": "gaearon",
+				"state": "open",
+				"labels": [
+					"React Core Team"
+				]
+			},
+			{
+				"number": 38516,
+				"title": "Fix StrictMode effect replay for update-time mounts",
+				"author": "Nandni17",
+				"state": "open"
+			},
+			{
+				"number": 38514,
+				"title": "Fix boundary stuck on its fallback when a nested fallback suspends",
+				"author": "gaearon",
+				"state": "open",
+				"labels": [
+					"CLA Signed",
+					"React Core Team"
+				]
+			},
+			{
+				"number": 38513,
+				"title": "Fix Activity revealed without a committed transition",
+				"author": "gaearon",
+				"state": "open",
+				"labels": [
+					"CLA Signed",
+					"React Core Team"
+				]
+			},
+			{
+				"number": 38511,
+				"title": "Fix stale Suspense handler after Activity hydration failure",
+				"author": "himamshus06",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38509,
+				"title": "Preserve Fabric text instance identity across updates",
+				"author": "javache",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38508,
+				"title": "[Fizz] Drop a pending fallback once its boundary content flushes",
+				"author": "Krrishkumar125",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38507,
+				"title": "[Flight] Fix stack overflow in the error for a value that cannot be serialized",
+				"author": "gaearon",
+				"state": "open",
+				"labels": [
+					"CLA Signed",
+					"React Core Team"
+				]
+			},
+			{
+				"number": 38506,
+				"title": "[DOM] Allow trailing hidden inputs when hydrating an input with formAction",
+				"author": "mf9z",
+				"state": "open"
+			},
+			{
+				"number": 38505,
+				"title": "fix: pop the Activity suspense handler when its hydration claim fails",
+				"author": "AdityaxDeore",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38504,
+				"title": "fix: clear suspensey timers once a suspended commit goes through",
+				"author": "AdityaxDeore",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38503,
+				"title": "fix(react-dom): detach fiber pointer from hydrated Suspense/Activity markers",
+				"author": "AdityaxDeore",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38502,
+				"title": "[DevTools] Don't mutate inspected values when copying to clipboard",
+				"author": "sleitor",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38501,
+				"title": "[DevTools] Don't delete a key when renaming it to its current name",
+				"author": "sleitor",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38499,
+				"title": "fix(react-server): normalize abort reason before aborting Flight cacheController (#38486)",
+				"author": "Techsynx",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38498,
+				"title": "[Fiber] Preserve falsy numeric portal children on updates",
+				"author": "zhoubiao188",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
+				"number": 38497,
+				"title": "[eslint-plugin-react-hooks] Warn for reassigned callback references",
+				"author": "joyhsia",
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
+			},
+			{
 				"number": 38494,
 				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
 				"author": "AYFG",
-				"state": "open"
+				"state": "open",
+				"labels": [
+					"CLA Signed"
+				]
 			},
 			{
 				"number": 38493,
@@ -43,200 +220,10 @@
 				"number": 38489,
 				"title": "[Experimental] Add useOptimisticTransition",
 				"author": "acdlite",
-				"state": "draft",
+				"state": "open",
 				"labels": [
 					"CLA Signed",
 					"React Core Team"
-				]
-			},
-			{
-				"number": 38488,
-				"title": "Bump websocket-driver from 0.7.4 to 0.8.2 in /fixtures/concurrent/time-slicing",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"CLA Signed",
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 38484,
-				"title": "[Fiber] Fix stale context in React.memo inside suspended Suspense and hidden Activity",
-				"author": "hsiang086",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38475,
-				"title": "[RN] Add flushSync to the Fabric renderer",
-				"author": "rubennorte",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38473,
-				"title": "Avoid stack overflow on circular references in describeObjectForError…",
-				"author": "sonu1612-coder",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38472,
-				"title": "Fix LRU cache promotion for non-head hits",
-				"author": "senapati484",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38471,
-				"title": "[DevTools] Disable default transition indicator in standalone app",
-				"author": "lazerg",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38470,
-				"title": "Fix SimpleMemoComponent reconciliation behind distinct React.lazy wrappers",
-				"author": "harshkumar3117-svg",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38468,
-				"title": "[eslint-plugin-react-hooks] Detect HOC-wrapped components in the lint heuristic",
-				"author": "zhoubiao188",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38467,
-				"title": "Fix more grammar errors in error-codes and react-server READMEs",
-				"author": "Vaskoor",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38466,
-				"title": "Bump cross-spawn from 7.0.3 to 7.1.2 in /compiler",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"CLA Signed",
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 38465,
-				"title": "Bug: useFormStatus() leaks React's internal fulfilled Thenable after an async form action resolves and a child state update causes <form> to bail out",
-				"author": "Tortleya",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38464,
-				"title": "[react-dom] canHydrateFormStateMarker fails to skip hidden <input> fields, breaking hydration and wiping server formState",
-				"author": "Tortleya",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38462,
-				"title": "[Flight] Reject decodeReplyFromBusboy on early close and busboy limits",
-				"author": "sleitor",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38461,
-				"title": "[react-native-renderer] Fix Fabric FragmentInstance with direct HostText children",
-				"author": "sleitor",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38460,
-				"title": "[Flight] Avoid stack overflow when formatting circular errors",
-				"author": "zhoubiao188",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38456,
-				"title": "Fix Flight manifest chunk asset ordering",
-				"author": "senapati484",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38455,
-				"title": "[Flight] Fix webpack plugin skipping chunks with a non-JS asset listed first",
-				"author": "lazerg",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38450,
-				"title": "[eslint-plugin-react-hooks] Ignore hooks in unreachable code in rules-of-hooks",
-				"author": "Krrishkumar125",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38449,
-				"title": "[eslint-plugin-react-hooks] Ignore unreachable hooks in rules-of-hooks",
-				"author": "lazerg",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38448,
-				"title": "[eslint-plugin-react-hooks] Remove the comma along with an Effect Event dependency",
-				"author": "pdobrowolski99",
-				"state": "open"
-			},
-			{
-				"number": 38447,
-				"title": "[react-dom] Preserve controlled <select> value on automatic form reset",
-				"author": "SandeepDirishala",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
 				]
 			}
 		],
@@ -275,6 +262,32 @@
 		],
 		"/react/react/issues": [
 			{
+				"number": 38523,
+				"title": "Feature: Add Workflow for Manual Version Bumps",
+				"author": "taj54"
+			},
+			{
+				"number": 38522,
+				"title": "Bug: [react-dom] estimateBandwidth throws \"Cannot read properties of null (reading 'downlink')\" when navigator.connection changes between reads",
+				"author": "teriu",
+				"labels": [
+					"Status: Unconfirmed"
+				]
+			},
+			{
+				"number": 38521,
+				"title": "Bug: Experimental React DOM does not attach a MediaStream passed to <video src>",
+				"author": "shashankrxj",
+				"labels": [
+					"Status: Unconfirmed"
+				]
+			},
+			{
+				"number": 38500,
+				"title": "Bug: [Flight] Client throws frame.join is not a function reviving an Error with no stack frames and a message of 1,024 characters or more",
+				"author": "devtesting-u"
+			},
+			{
 				"number": 38491,
 				"title": "Bug: JSON-LD <script> is duplicated when a hydration error client-renders the document",
 				"author": "aymericzip",
@@ -297,7 +310,8 @@
 			{
 				"number": 38486,
 				"title": "[Flight] abort() calls cacheController.abort(reason) before normalizing reason, passing raw DOMException or raw Promise to onError for ReadableStream, AsyncIterable, and Blob",
-				"author": "Tortleya"
+				"author": "Tortleya",
+				"state": "open"
 			},
 			{
 				"number": 38485,
@@ -313,37 +327,44 @@
 			{
 				"number": 38482,
 				"title": "[RSC] Empty byte ReadableStream (BYOB) in encodeReply emits a 0-byte Blob that throws an unhandled TypeError and hangs the decoded stream",
-				"author": "Tortleya"
+				"author": "Tortleya",
+				"state": "open"
 			},
 			{
 				"number": 38481,
 				"title": "[reconciler] createPortal() silently drops falsy numeric children (0, 0n, NaN) on updates",
-				"author": "Tortleya"
+				"author": "Tortleya",
+				"state": "open"
 			},
 			{
 				"number": 38480,
 				"title": "[DevTools] \"Copy to clipboard\" in Hooks/Props mutates live inspected objects in place (renders NaN badges, breaks hook editing, corrupts nested previews)",
-				"author": "Tortleya"
+				"author": "Tortleya",
+				"state": "open"
 			},
 			{
 				"number": 38479,
 				"title": "[DevTools] Renaming an editable object key to its current name deletes it from live props or state",
-				"author": "Tortleya"
+				"author": "Tortleya",
+				"state": "open"
 			},
 			{
 				"number": 38478,
 				"title": "Hydrated <Suspense> and <Activity> comment markers retain stale __reactFiber$ pointers, permanently swallowing React events on non-React child nodes",
-				"author": "Tortleya"
+				"author": "Tortleya",
+				"state": "open"
 			},
 			{
 				"number": 38477,
 				"title": "[react-dom] <input type=\"submit\" formAction={boundAction} /> inside <div>/<fieldset> fails hydration due to trailing hidden action inputs",
-				"author": "Tortleya"
+				"author": "Tortleya",
+				"state": "open"
 			},
 			{
 				"number": 38476,
 				"title": "Bug: suspensey image commit leaves a 60 s timer that retains unmounted DOM after a normal commit",
-				"author": "joaoheusi"
+				"author": "joaoheusi",
+				"state": "open"
 			},
 			{
 				"number": 38474,
@@ -389,33 +410,12 @@
 			{
 				"number": 38452,
 				"title": "[react-dom] ViewTransition permanently leaks inline display: block and negative margins after finishing on inline elements wrapping a block child",
-				"author": "Tortleya"
+				"author": "Tortleya",
+				"state": "open"
 			},
 			{
 				"number": 38451,
 				"title": "[Flight] decodeReplyFromBusboy hangs after early Busboy close and resolves fileSize-truncated uploads",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 38444,
-				"title": "Bug: <ViewTransition> on a list of a few hundred items blocks the main thread for seconds on every transition",
-				"author": "pszmurlo"
-			},
-			{
-				"number": 38442,
-				"title": "[eslint-plugin-react-hooks] exhaustive-deps leaves sparse array holes when removing an Effect Event from a dependency list",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 38441,
-				"title": "[reconciler] SimpleMemoComponent behind a new lazy wrapper remounts and loses state when lazy identity changes",
-				"author": "Tortleya"
-			},
-			{
-				"number": 38440,
-				"title": "[react-native-renderer] Fabric FragmentInstance throws when mounting or operating on a Fragment with direct HostText children",
 				"author": "Tortleya",
 				"state": "open"
 			}
@@ -442,6 +442,84 @@
 				"category": "Feedback"
 			},
 			{
+				"number": 102763,
+				"title": "Anti-Slop Kit: MIT OKLCH + DESIGN.md Presets, URL AI-Slop Roaster & MCP Server for Next.js Apps",
+				"author": "buckrosen",
+				"category": "Show and tell"
+			},
+			{
+				"number": 10640,
+				"title": "Companies / Sites using Next.js",
+				"author": "timneutkens",
+				"category": "Show and tell"
+			},
+			{
+				"number": 102717,
+				"title": "From GitHub to Vercel",
+				"author": "Sippe227",
+				"category": "Help"
+			},
+			{
+				"number": 93391,
+				"title": "JavaScript chunks not loading for Next.js 16 micro frontend app when routed through host app using rewrites",
+				"author": "mannuuk",
+				"category": "App Router"
+			},
+			{
+				"number": 86661,
+				"title": "Next Auth signOut()",
+				"author": "sayedragab27",
+				"category": "Help"
+			},
+			{
+				"number": 90404,
+				"title": "Why a issue without a reproducible link should be closed?",
+				"author": "typenoob",
+				"category": "Help"
+			},
+			{
+				"number": 102708,
+				"title": "Next.js 15.x fix status for CVE-2026-44907",
+				"author": "agosan0612",
+				"category": "Help"
+			},
+			{
+				"number": 87793,
+				"title": "Stacked Modals and Pages fully dynamic?",
+				"author": "cfrademan",
+				"category": "Help"
+			},
+			{
+				"number": 90364,
+				"title": "I'm new here",
+				"author": "bnusmann22",
+				"category": "Help"
+			},
+			{
+				"number": 102556,
+				"title": "Secure multi-tenant authorization and session revocation patterns in Next.js App Router",
+				"author": "muhammadrehanparacha",
+				"category": "Help"
+			},
+			{
+				"number": 102698,
+				"title": "Add a keyboard shortcut to redisplay the running Next.js development server URL",
+				"author": "byteninjaa0",
+				"category": "Ideas"
+			},
+			{
+				"number": 102697,
+				"title": "App Router: an option to load chunks through one nonce'd loader, so a per-request CSP nonce doesn't defeat Chromium's compile cache",
+				"author": "davidfunnell7",
+				"category": "Ideas"
+			},
+			{
+				"number": 102682,
+				"title": "Opt in to fully rendered HTML for bots that don't run JavaScript",
+				"author": "tariqule",
+				"category": "Ideas"
+			},
+			{
 				"number": 101772,
 				"title": "examples/auth: sign in without a GitHub OAuth app in development, and add an E2E test",
 				"author": "tianhuil",
@@ -457,12 +535,6 @@
 				"number": 102631,
 				"title": "generateStaticParams behavior for multiple dynamic segments",
 				"author": "charshin",
-				"category": "Help"
-			},
-			{
-				"number": 102556,
-				"title": "Secure multi-tenant authorization and session revocation patterns in Next.js App Router",
-				"author": "muhammadrehanparacha",
 				"category": "Help"
 			},
 			{
@@ -508,12 +580,6 @@
 				"category": "Help"
 			},
 			{
-				"number": 10640,
-				"title": "Companies / Sites using Next.js",
-				"author": "timneutkens",
-				"category": "Show and tell"
-			},
-			{
 				"number": 102365,
 				"title": "Turbopack Error: Failed to write app endpoint /page",
 				"author": "Mitali1417",
@@ -524,72 +590,6 @@
 				"title": "Turbopack Error: failed to create junction point to ../../../node_modules/firebase-admin",
 				"author": "trigadsdigitalsolutions",
 				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 102560,
-				"title": "Turbopack Error: Failed to write app endpoint /page",
-				"author": "Ashfaq12-code",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 102543,
-				"title": "Vibe Security Guard: 20ms Pre-Launch Security Linter for AI-Generated Next.js / Full-Stack Apps (Zero-Dep MIT)",
-				"author": "Tomsabay",
-				"category": "Show and tell"
-			},
-			{
-				"number": 80182,
-				"title": "Public Group, Auth Group, and Protected Group",
-				"author": "fahmiidris",
-				"category": "App Router"
-			},
-			{
-				"number": 102551,
-				"title": "Turbopack Error: Failed to write app endpoint /_not-found/page",
-				"author": "thatmaxplayle",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 60977,
-				"title": "Output: \"export\" with images optimization",
-				"author": "Antonytm",
-				"category": "Help"
-			},
-			{
-				"number": 19192,
-				"title": "Environment variables are not accessible",
-				"author": "KristianRadkov",
-				"category": "Help"
-			},
-			{
-				"number": 37636,
-				"title": "Vercel preview deployment domain error with Firebase auth",
-				"author": "pulkitvyas08",
-				"category": "Help"
-			},
-			{
-				"number": 99462,
-				"title": "Release-matched native notices and original marker-package source",
-				"author": "lgagamel",
-				"category": "Help"
-			},
-			{
-				"number": 102316,
-				"title": "next-federation: runtime micro-frontends for the App Router, built on public Next.js APIs only",
-				"author": "tariqule",
-				"category": "Show and tell"
-			},
-			{
-				"number": 102531,
-				"title": "Turbopack Error: path length for file C:\\Users\\Ishak Gauri\\Downloads\\wowdash-tailwind-nextjs-admin-dashboard-shadcn-2026-11-14-12-46-56-utc\\wowdash-project\\wowdash-next-shadcn-typescript\\.next\\dev\\static\\chunks\\b6ff0_-2026-11-14-12-46-56-utc_wowdash-project_wowdash-next-shadcn-typescript_eaee33e6._.js exceeds max length of filesystem",
-				"author": "Ishak-Gauri",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 102326,
-				"title": "A self-hosted CAPTCHA example for a Next.js App Router contact form",
-				"author": "cport1",
-				"category": "Show and tell"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -602,205 +602,406 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 5363,
-				"runId": 46773238483,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 5712,
-				"runId": 46773230173,
-				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
-				"workflow": "(Shared) Label Core Team PRs",
-				"status": "completed successfully"
-			},
-			{
-				"number": 22275,
-				"runId": 46773230100,
-				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "AYFG:AYFG/devtools-flow-pragma-detection"
-			},
-			{
-				"number": 16057,
-				"runId": 46773230043,
-				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "AYFG:AYFG/devtools-flow-pragma-detection"
-			},
-			{
-				"number": 642,
-				"runId": 46773230039,
-				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
-				"workflow": "(DevTools) Discord Notify",
-				"status": "completed successfully"
-			},
-			{
-				"number": 12425,
-				"runId": 46773230011,
-				"title": "[DevTools] Only treat a leading @flow pragma as Flow when parsing hook names",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "requires action with the application",
-				"branch": "AYFG:AYFG/devtools-flow-pragma-detection"
-			},
-			{
-				"number": 5362,
-				"runId": 46772204788,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 23241,
-				"runId": 46767286391,
+				"number": 23272,
+				"runId": 47033711964,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 20616,
-				"runId": 46766908806,
+				"number": 5544,
+				"runId": 47033394659,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 22382,
+				"runId": 47033386657,
+				"title": "Skip redundant type and name writes for text inputs",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/react-dom-unchanged-text-input-attributes"
+			},
+			{
+				"number": 12526,
+				"runId": 47033386610,
+				"title": "Skip redundant type and name writes for text inputs",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/react-dom-unchanged-text-input-attributes"
+			},
+			{
+				"number": 16158,
+				"runId": 47033386568,
+				"title": "Skip redundant type and name writes for text inputs",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/react-dom-unchanged-text-input-attributes"
+			},
+			{
+				"number": 5543,
+				"runId": 47033371280,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 22381,
+				"runId": 47033364337,
+				"title": "[DOM] Avoid duplicate events from open shadow portals",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/shadow-portal-event-dispatch"
+			},
+			{
+				"number": 12525,
+				"runId": 47033364245,
+				"title": "[DOM] Avoid duplicate events from open shadow portals",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/shadow-portal-event-dispatch"
+			},
+			{
+				"number": 16157,
+				"runId": 47033364224,
+				"title": "[DOM] Avoid duplicate events from open shadow portals",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/shadow-portal-event-dispatch"
+			},
+			{
+				"number": 20645,
+				"runId": 47033348461,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 2817,
-				"runId": 46761553603,
-				"title": "(Runtime) Commit Artifacts for Meta WWW and fbsource V2",
-				"workflow": "(Runtime) Commit Artifacts for Meta WWW and fbsource V2",
-				"status": "completed successfully"
-			},
-			{
-				"number": 5361,
-				"runId": 46761553536,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "skipped"
-			},
-			{
-				"number": 5360,
-				"runId": 46760553228,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "skipped"
-			},
-			{
-				"number": 2581,
-				"runId": 46760539996,
-				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
-				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-flight-lone-surrogates"
-			},
-			{
-				"number": 22274,
-				"runId": 46760536422,
-				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
-				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 16056,
-				"runId": 46760536330,
-				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
-				"workflow": "(Runtime) Build and Test",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 12424,
-				"runId": 46760536205,
-				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 1503,
-				"runId": 46760536172,
-				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
+				"number": 1513,
+				"runId": 47033343188,
+				"title": "[compiler] Enable Fast Refresh cache resets in the Rust Babel plugin",
 				"workflow": "React Compiler (Rust)",
-				"status": "completed successfully",
-				"branch": "main"
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-dev-cache-reset"
 			},
 			{
-				"number": 23240,
-				"runId": 46760536171,
-				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
+				"number": 22380,
+				"runId": 47033343091,
+				"title": "[compiler] Enable Fast Refresh cache resets in the Rust Babel plugin",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-dev-cache-reset"
 			},
 			{
-				"number": 9245,
-				"runId": 46760536126,
-				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
+				"number": 9255,
+				"runId": 47033343040,
+				"title": "[compiler] Enable Fast Refresh cache resets in the Rust Babel plugin",
 				"workflow": "(Compiler) TypeScript",
-				"status": "completed successfully",
-				"branch": "main"
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-dev-cache-reset"
 			},
 			{
-				"number": 9240,
-				"runId": 46760536074,
-				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks (#38242)",
+				"number": 9250,
+				"runId": 47033342964,
+				"title": "[compiler] Enable Fast Refresh cache resets in the Rust Babel plugin",
 				"workflow": "(Compiler) Playground",
-				"status": "completed successfully",
-				"branch": "main"
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-dev-cache-reset"
 			},
 			{
-				"number": 23239,
-				"runId": 46757195019,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
+				"number": 9254,
+				"runId": 47033321977,
+				"title": "[compiler] Skip node_modules by default in the Rust Babel plugin",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-default-sources"
 			},
 			{
-				"number": 20615,
-				"runId": 46756700855,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
+				"number": 1512,
+				"runId": 47033321925,
+				"title": "[compiler] Skip node_modules by default in the Rust Babel plugin",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-default-sources"
 			},
 			{
-				"number": 5359,
-				"runId": 46754094322,
+				"number": 22379,
+				"runId": 47033321888,
+				"title": "[compiler] Skip node_modules by default in the Rust Babel plugin",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-default-sources"
+			},
+			{
+				"number": 9249,
+				"runId": 47033321876,
+				"title": "[compiler] Skip node_modules by default in the Rust Babel plugin",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-default-sources"
+			},
+			{
+				"number": 5542,
+				"runId": 47033311541,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 3463,
-				"runId": 46754080993,
-				"title": "[eslint-plugin-react-hooks] Recognize TypeScript module file extensions",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "completed successfully"
+				"number": 9253,
+				"runId": 47033305358,
+				"title": "[compiler] Compile every file when Babel reuses the Rust plugin",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-per-file-guard"
 			},
 			{
-				"number": 12423,
-				"runId": 46754080651,
-				"title": "[eslint-plugin-react-hooks] Recognize TypeScript module file extensions",
+				"number": 9248,
+				"runId": 47033305312,
+				"title": "[compiler] Compile every file when Babel reuses the Rust plugin",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-per-file-guard"
+			},
+			{
+				"number": 1511,
+				"runId": 47033305272,
+				"title": "[compiler] Compile every file when Babel reuses the Rust plugin",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-per-file-guard"
+			},
+			{
+				"number": 12524,
+				"runId": 47033305236,
+				"title": "[compiler] Compile every file when Babel reuses the Rust plugin",
 				"workflow": "(Runtime) ESLint Plugin E2E",
 				"status": "requires action with the application",
-				"branch": "jipeng6036-del:fix/react-compiler-typescript-module-extensions"
+				"branch": "smg99:fix/rust-compiler-per-file-guard"
+			},
+			{
+				"number": 22378,
+				"runId": 47033305205,
+				"title": "[compiler] Compile every file when Babel reuses the Rust plugin",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-per-file-guard"
+			},
+			{
+				"number": 16156,
+				"runId": 47033305197,
+				"title": "[compiler] Compile every file when Babel reuses the Rust plugin",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-per-file-guard"
 			}
 		],
-		"/react/react/actions/runs/46760539996": [
+		"/react/react/actions?page=2": [
 			{
-				"runId": 46760539996,
-				"number": 2581,
-				"title": "[Flight] Keep unpaired surrogates out of UTF-8 text chunks",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
+				"number": 22377,
+				"runId": 47033283264,
+				"title": "[compiler] Enable Reanimated types when detected by the Rust Babel plugin",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-reanimated-detection"
+			},
+			{
+				"number": 9247,
+				"runId": 47033283226,
+				"title": "[compiler] Enable Reanimated types when detected by the Rust Babel plugin",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-reanimated-detection"
+			},
+			{
+				"number": 9252,
+				"runId": 47033283196,
+				"title": "[compiler] Enable Reanimated types when detected by the Rust Babel plugin",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-reanimated-detection"
+			},
+			{
+				"number": 1510,
+				"runId": 47033283178,
+				"title": "[compiler] Enable Reanimated types when detected by the Rust Babel plugin",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/rust-compiler-reanimated-detection"
+			},
+			{
+				"number": 5541,
+				"runId": 47033267208,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 16155,
+				"runId": 47033260129,
+				"title": "[DOM] Preserve the initial caret for uncontrolled autofocus text inputs",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/uncontrolled-autofocus-caret"
+			},
+			{
+				"number": 12523,
+				"runId": 47033260078,
+				"title": "[DOM] Preserve the initial caret for uncontrolled autofocus text inputs",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/uncontrolled-autofocus-caret"
+			},
+			{
+				"number": 22376,
+				"runId": 47033259970,
+				"title": "[DOM] Preserve the initial caret for uncontrolled autofocus text inputs",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/uncontrolled-autofocus-caret"
+			},
+			{
+				"number": 5540,
+				"runId": 47033249265,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 16154,
+				"runId": 47033239864,
+				"title": "[DOM] Recover checkbox change events after native form reset",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/checkbox-change-after-form-reset"
+			},
+			{
+				"number": 12522,
+				"runId": 47033239688,
+				"title": "[DOM] Recover checkbox change events after native form reset",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/checkbox-change-after-form-reset"
+			},
+			{
+				"number": 22375,
+				"runId": 47033239673,
+				"title": "[DOM] Recover checkbox change events after native form reset",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "smg99:fix/checkbox-change-after-form-reset"
+			},
+			{
+				"number": 1063,
+				"runId": 47028554467,
+				"title": "npm_and_yarn in /. for minimatch - Update #1750519293",
+				"workflow": "Dependabot Updates",
+				"status": "failed",
+				"branch": "main"
+			},
+			{
+				"number": 5539,
+				"runId": 47027693142,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 5538,
+				"runId": 47027257360,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 16153,
+				"runId": 47027248319,
+				"title": "[DOM] Restore display and margins after animating an inline ViewTransition with a block child",
+				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-flight-lone-surrogates"
+				"branch": "zhoubiao188:fix/view-transition-inline-display-restore"
+			},
+			{
+				"number": 12521,
+				"runId": 47027248208,
+				"title": "[DOM] Restore display and margins after animating an inline ViewTransition with a block child",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "zhoubiao188:fix/view-transition-inline-display-restore"
+			},
+			{
+				"number": 22374,
+				"runId": 47027248201,
+				"title": "[DOM] Restore display and margins after animating an inline ViewTransition with a block child",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "zhoubiao188:fix/view-transition-inline-display-restore"
+			},
+			{
+				"number": 5537,
+				"runId": 47026815967,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 5536,
+				"runId": 47026393278,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 5535,
+				"runId": 47026341913,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 16152,
+				"runId": 47026334721,
+				"title": "[DOM] Restore display and margins after animating an inline ViewTransition with a block child",
+				"workflow": "(Runtime) Build and Test",
+				"status": "failed",
+				"branch": "zhoubiao188:fix/view-transition-inline-display-restore"
+			},
+			{
+				"number": 22373,
+				"runId": 47026334578,
+				"title": "[DOM] Restore display and margins after animating an inline ViewTransition with a block child",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "zhoubiao188:fix/view-transition-inline-display-restore"
+			},
+			{
+				"number": 12520,
+				"runId": 47026334533,
+				"title": "[DOM] Restore display and margins after animating an inline ViewTransition with a block child",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "zhoubiao188:fix/view-transition-inline-display-restore"
+			},
+			{
+				"number": 23271,
+				"runId": 47026225339,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			}
+		],
+		"/react/react/actions/runs/47027248319": [
+			{
+				"runId": 47027248319,
+				"number": 16153,
+				"title": "[DOM] Restore display and margins after animating an inline ViewTransition with a block child",
+				"workflow": "(Runtime) Build and Test",
+				"status": "completed successfully",
+				"branch": "zhoubiao188:fix/view-transition-inline-display-restore"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -888,6 +1089,6 @@
 			}
 		]
 	},
-	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/46760539996"
+	"runListPage": "/react/react/actions?page=2",
+	"runPage": "/react/react/actions/runs/47027248319"
 }
