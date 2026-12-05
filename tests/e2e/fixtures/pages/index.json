@@ -9,195 +9,165 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/47208691887": "run.html",
+		"/react/react/actions/runs/47529728515": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
 			{
-				"number": 38546,
-				"title": "[compiler] Keep labels on breaks out of a loop from inside a switch",
-				"author": "dhruv-techdev",
-				"state": "open"
+				"number": 38622,
+				"title": "Bump cross-spawn from 7.0.6 to 7.1.1",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
 			},
 			{
-				"number": 38543,
-				"title": "[react-dom] Fix MediaStream sources passed to media elements",
-				"author": "shashankrxj",
-				"state": "open"
-			},
-			{
-				"number": 38541,
-				"title": "Fix children lost when a tree is hidden after one was deleted",
+				"number": 38620,
+				"title": "[Fiber] Fix useFormStatus returning a promise after the action ends",
 				"author": "gaearon",
 				"state": "open"
 			},
 			{
-				"number": 38540,
-				"title": "Fix render counter registration after updates",
-				"author": "chandrasahith",
-				"state": "open"
-			},
-			{
-				"number": 38539,
-				"title": "[Flight] Leave room for the stack of an Error with a large message and no frames",
-				"author": "sleitor",
-				"state": "open"
-			},
-			{
-				"number": 38535,
-				"title": "Fix SuspenseList rendering current rows again after it bails out",
+				"number": 38619,
+				"title": "[Fiber] Fix error reported when a root is unmounted before it hydrates",
 				"author": "gaearon",
 				"state": "open"
 			},
 			{
-				"number": 38533,
-				"title": "Fix update to a tree that is about to be hidden treated as a base update",
+				"number": 38618,
+				"title": "[DOM] Fix onToggle not called on a hydrated dialog",
 				"author": "gaearon",
 				"state": "open"
 			},
 			{
-				"number": 38531,
-				"title": "Fix update to a hidden tree skipped when its lane is entangled",
+				"number": 38617,
+				"title": "[Fiber] Fix back navigation transition hiding content behind a fallback",
 				"author": "gaearon",
 				"state": "open"
 			},
 			{
-				"number": 38529,
-				"title": "Fix updates lost or rolled back after a component bails out",
+				"number": 38616,
+				"title": "[Fiber] Fix events dropped while a View Transition waits to start",
 				"author": "gaearon",
 				"state": "open"
 			},
 			{
-				"number": 38528,
-				"title": "[DOM] Restore display and margins after animating an inline ViewTransition with a block child",
-				"author": "zhoubiao188",
-				"state": "open"
-			},
-			{
-				"number": 38525,
-				"title": "[Flight] Encode empty byte streams without an empty chunk",
-				"author": "joyhsia",
-				"state": "open"
-			},
-			{
-				"number": 38524,
-				"title": "fix(react-dom): read navigator.connection once in estimateBandwidth",
-				"author": "Sakibpedia",
-				"state": "open"
-			},
-			{
-				"number": 38517,
-				"title": "Fix update to a hidden tree dropped when a boundary suspends as the tree is revealed",
+				"number": 38615,
+				"title": "[DOM] Fix select reset to its first defaultValue after a form action",
 				"author": "gaearon",
-				"state": "open",
-				"labels": [
-					"React Core Team"
-				]
-			},
-			{
-				"number": 38516,
-				"title": "Fix StrictMode effect replay for update-time mounts",
-				"author": "Nandni17",
 				"state": "open"
 			},
 			{
-				"number": 38511,
-				"title": "Fix stale Suspense handler after Activity hydration failure",
-				"author": "himamshus06",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38509,
-				"title": "Preserve Fabric text instance identity across updates",
-				"author": "javache",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38508,
-				"title": "[Fizz] Drop a pending fallback once its boundary content flushes",
-				"author": "Krrishkumar125",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
-			},
-			{
-				"number": 38507,
-				"title": "[Flight] Fix stack overflow in the error for a value that cannot be serialized",
+				"number": 38614,
+				"title": "[DOM] Fix onChange not called for the same input after a form action",
 				"author": "gaearon",
-				"state": "open",
-				"labels": [
-					"CLA Signed",
-					"React Core Team"
-				]
-			},
-			{
-				"number": 38506,
-				"title": "[DOM] Allow trailing hidden inputs when hydrating an input with formAction",
-				"author": "mf9z",
 				"state": "open"
 			},
 			{
-				"number": 38505,
-				"title": "fix: pop the Activity suspense handler when its hydration claim fails",
-				"author": "AdityaxDeore",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
+				"number": 38613,
+				"title": "[DOM] Fix controlled select and checkbox reset after a form action",
+				"author": "gaearon",
+				"state": "open"
 			},
 			{
-				"number": 38504,
-				"title": "fix: clear suspensey timers once a suspended commit goes through",
-				"author": "AdityaxDeore",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
+				"number": 38612,
+				"title": "[Fiber] Fix form submitted before hydration lost in a hidden Activity",
+				"author": "gaearon",
+				"state": "open"
 			},
 			{
-				"number": 38503,
-				"title": "fix(react-dom): detach fiber pointer from hydrated Suspense/Activity markers",
-				"author": "AdityaxDeore",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
+				"number": 38611,
+				"title": "[Fiber] Fix useDeferredValue not waiting for a stylesheet",
+				"author": "gaearon",
+				"state": "open"
 			},
 			{
-				"number": 38502,
-				"title": "[DevTools] Don't mutate inspected values when copying to clipboard",
-				"author": "sleitor",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
+				"number": 38609,
+				"title": "[DOM] Fix radio click throwing while another radio is not hydrated",
+				"author": "gaearon",
+				"state": "open"
 			},
 			{
-				"number": 38501,
-				"title": "[DevTools] Don't delete a key when renaming it to its current name",
-				"author": "sleitor",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
+				"number": 38608,
+				"title": "[Fizz] Fix hydration error when a title is rendered between text",
+				"author": "gaearon",
+				"state": "open"
 			},
 			{
-				"number": 38499,
-				"title": "fix(react-server): normalize abort reason before aborting Flight cacheController (#38486)",
-				"author": "Techsynx",
-				"state": "open",
-				"labels": [
-					"CLA Signed"
-				]
+				"number": 38607,
+				"title": "[Fiber] Fix Fragment ref listeners missing content that hydrates later",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38606,
+				"title": "[Fiber] Fix Suspense not moving when reordered before it hydrates",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38605,
+				"title": "[DOM] Fix streamed content showing inside a hidden Activity",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38604,
+				"title": "[Fiber] Fix hydration never finishing for an Activity missing from the HTML",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38602,
+				"title": "[Fiber] Fix Activity showing a fallback when revealed during an action",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38600,
+				"title": "[Fiber] Fix body in a hidden Activity changing the current document.body",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38599,
+				"title": "[DOM] Fix skipped View Transition running a later commit early",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38598,
+				"title": "[Fiber] Fix ref of a ViewTransition in a hidden Activity detached twice",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38597,
+				"title": "[Fiber] Fix parent ViewTransition updating when a nested one exits",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38596,
+				"title": "[Fiber] Fix ViewTransition in a hidden Activity exiting and entering",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38595,
+				"title": "[Fiber] Fix transitions linked through a third one committing separately",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38594,
+				"title": "[Fiber] Fix Activity reveal not waiting for a re-rendered image",
+				"author": "gaearon",
+				"state": "open"
 			}
 		],
 		"/react/react/pull/9713": [
@@ -235,13 +205,39 @@
 		],
 		"/react/react/issues": [
 			{
-				"number": 38545,
-				"title": "[Compiler Bug]: break label out of a loop from inside a switch is compiled to a bare break",
-				"author": "dhruv-techdev",
-				"state": "open",
+				"number": 38626,
+				"title": "Bug:",
+				"author": "sethakh293-spec",
 				"labels": [
 					"Status: Unconfirmed"
 				]
+			},
+			{
+				"number": 38625,
+				"title": "Bug:",
+				"author": "sethakh293-spec",
+				"labels": [
+					"Status: Unconfirmed"
+				]
+			},
+			{
+				"number": 38624,
+				"title": "Bug:",
+				"author": "sethakh293-spec",
+				"labels": [
+					"Status: Unconfirmed"
+				]
+			},
+			{
+				"number": 38561,
+				"title": "Bug: React misses toggle events on client-rendered custom-element popovers",
+				"author": "raunakpandey1",
+				"state": "open"
+			},
+			{
+				"number": 38554,
+				"title": "Bug: Client-rendered script elements fail under Trusted Types enforcement",
+				"author": "theinterned"
 			},
 			{
 				"number": 38542,
@@ -364,42 +360,11 @@
 			{
 				"number": 38476,
 				"title": "Bug: suspensey image commit leaves a 60 s timer that retains unmounted DOM after a normal commit",
-				"author": "joaoheusi",
-				"state": "open"
+				"author": "joaoheusi"
 			},
 			{
 				"number": 38474,
 				"title": "Bug: Context consumers inside React.memo stay permanently stale after <Suspense> resolves or hidden <Activity> reveals",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 38469,
-				"title": "[DevTools Bug]: Standalone DevTools crashes the renderer via React DOM's default transition indicator",
-				"author": "andywarduk",
-				"state": "open",
-				"labels": [
-					"Component: Developer Tools",
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38463,
-				"title": "[DevTools Bug]: 8.0.0 — Components tree rebuilds, selection and Profiler session reset on any client-side navigation (React 19.3.1)",
-				"author": "r00bik"
-			},
-			{
-				"number": 38459,
-				"title": "Bug:",
-				"author": "hazemzomahassan",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38454,
-				"title": "[Flight] describeObjectForErrorMessage overflows call stack in production on circular objects or arrays",
 				"author": "Tortleya",
 				"state": "open"
 			}
@@ -426,16 +391,76 @@
 				"category": "Feedback"
 			},
 			{
-				"number": 61654,
-				"title": "useSearchParams() should be wrapped in a suspense boundary at page \"/404\".",
-				"author": "aseph8083",
+				"number": 100704,
+				"title": "next/jest doesn't use optimizePackageImports",
+				"author": "jeltehomminga",
+				"category": "Ideas"
+			},
+			{
+				"number": 99484,
+				"title": "client-only@0.0.1: clarification of applicable MIT copyright and permission notice",
+				"author": "BidLiga",
 				"category": "Help"
+			},
+			{
+				"number": 102899,
+				"title": "Turbopack build & persistence performance optimizations",
+				"author": "YueMiyuki",
+				"category": "Ideas"
+			},
+			{
+				"number": 102827,
+				"title": "Release-matched component inventory and license notices for Next.js 14.2.15",
+				"author": "caosun-dev",
+				"category": "Help"
+			},
+			{
+				"number": 102857,
+				"title": "Blocking-route errors offer instant = false as an equal fix, so coding agents take it",
+				"author": "ceolinwill",
+				"category": "Feedback"
+			},
+			{
+				"number": 102856,
+				"title": "Billing Watchdog v2.4.3: Zero-credential MIT GitHub Action and offline simulator for Next.js + Stripe + Supabase billing bugs",
+				"author": "mariostosic0806",
+				"category": "Show and tell"
 			},
 			{
 				"number": 102803,
 				"title": "Turbopack Error: Failed to write app endpoint /page",
 				"author": "CalebCondor",
 				"category": "Turbopack Error Report"
+			},
+			{
+				"number": 102840,
+				"title": "2026 Next.js year in numbers and charts",
+				"author": "4thwithme",
+				"category": "Show and tell"
+			},
+			{
+				"number": 102708,
+				"title": "Next.js 15.x fix status for CVE-2026-44907",
+				"author": "agosan0612",
+				"category": "Help"
+			},
+			{
+				"number": 101872,
+				"title": "Check where a deployed Next.js route actually lands",
+				"author": "fainir",
+				"category": "Show and tell"
+			},
+			{
+				"number": 60867,
+				"title": "Add custom data attributes to the next.js generated <script> and <link> tags?",
+				"author": "hauketoenjes",
+				"category": "App Router"
+			},
+			{
+				"number": 61654,
+				"title": "useSearchParams() should be wrapped in a suspense boundary at page \"/404\".",
+				"author": "aseph8083",
+				"category": "Help"
 			},
 			{
 				"number": 102651,
@@ -510,69 +535,9 @@
 				"category": "Help"
 			},
 			{
-				"number": 102708,
-				"title": "Next.js 15.x fix status for CVE-2026-44907",
-				"author": "agosan0612",
-				"category": "Help"
-			},
-			{
 				"number": 87793,
 				"title": "Stacked Modals and Pages fully dynamic?",
 				"author": "cfrademan",
-				"category": "Help"
-			},
-			{
-				"number": 90364,
-				"title": "I'm new here",
-				"author": "bnusmann22",
-				"category": "Help"
-			},
-			{
-				"number": 102556,
-				"title": "Secure multi-tenant authorization and session revocation patterns in Next.js App Router",
-				"author": "muhammadrehanparacha",
-				"category": "Help"
-			},
-			{
-				"number": 102698,
-				"title": "Add a keyboard shortcut to redisplay the running Next.js development server URL",
-				"author": "byteninjaa0",
-				"category": "Ideas"
-			},
-			{
-				"number": 102697,
-				"title": "App Router: an option to load chunks through one nonce'd loader, so a per-request CSP nonce doesn't defeat Chromium's compile cache",
-				"author": "davidfunnell7",
-				"category": "Ideas"
-			},
-			{
-				"number": 102682,
-				"title": "Opt in to fully rendered HTML for bots that don't run JavaScript",
-				"author": "tariqule",
-				"category": "Ideas"
-			},
-			{
-				"number": 101772,
-				"title": "examples/auth: sign in without a GitHub OAuth app in development, and add an E2E test",
-				"author": "tianhuil",
-				"category": "Ideas"
-			},
-			{
-				"number": 102631,
-				"title": "generateStaticParams behavior for multiple dynamic segments",
-				"author": "charshin",
-				"category": "Help"
-			},
-			{
-				"number": 45774,
-				"title": "How to have image fill width yet not be squished in height using next/image?",
-				"author": "lancejpollard",
-				"category": "Help"
-			},
-			{
-				"number": 73469,
-				"title": "assetPrefix not applied to all _next/static files in standalone mode",
-				"author": "kkanyingi",
 				"category": "Help"
 			}
 		],
@@ -586,405 +551,196 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 5616,
-				"runId": 47275581179,
+				"number": 6288,
+				"runId": 47530454543,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 9256,
-				"runId": 47272877947,
-				"title": "[compiler] Keep labels on breaks out of a loop from inside a switch",
-				"workflow": "(Compiler) Playground",
-				"status": "requires action with the application",
-				"branch": "dhruv-techdev:compiler-fix-labeled-break-in-switch"
-			},
-			{
-				"number": 22421,
-				"runId": 47272877931,
-				"title": "[compiler] Keep labels on breaks out of a loop from inside a switch",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "dhruv-techdev:compiler-fix-labeled-break-in-switch"
-			},
-			{
-				"number": 1519,
-				"runId": 47272877856,
-				"title": "[compiler] Keep labels on breaks out of a loop from inside a switch",
-				"workflow": "React Compiler (Rust)",
-				"status": "requires action with the application",
-				"branch": "dhruv-techdev:compiler-fix-labeled-break-in-switch"
-			},
-			{
-				"number": 9261,
-				"runId": 47272877815,
-				"title": "[compiler] Keep labels on breaks out of a loop from inside a switch",
-				"workflow": "(Compiler) TypeScript",
-				"status": "requires action with the application",
-				"branch": "dhruv-techdev:compiler-fix-labeled-break-in-switch"
-			},
-			{
-				"number": 23300,
-				"runId": 47271892852,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 1518,
-				"runId": 47271887569,
-				"title": "[compiler] Keep labels on breaks out of a loop from inside a switch",
-				"workflow": "React Compiler (Rust)",
-				"status": "requires action with the application",
-				"branch": "dhruv-techdev:compiler-fix-labeled-break-in-switch"
-			},
-			{
-				"number": 22420,
-				"runId": 47271887362,
-				"title": "[compiler] Keep labels on breaks out of a loop from inside a switch",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "dhruv-techdev:compiler-fix-labeled-break-in-switch"
-			},
-			{
-				"number": 9255,
-				"runId": 47271887346,
-				"title": "[compiler] Keep labels on breaks out of a loop from inside a switch",
-				"workflow": "(Compiler) Playground",
-				"status": "requires action with the application",
-				"branch": "dhruv-techdev:compiler-fix-labeled-break-in-switch"
-			},
-			{
-				"number": 9260,
-				"runId": 47271887324,
-				"title": "[compiler] Keep labels on breaks out of a loop from inside a switch",
-				"workflow": "(Compiler) TypeScript",
-				"status": "requires action with the application",
-				"branch": "dhruv-techdev:compiler-fix-labeled-break-in-switch"
-			},
-			{
-				"number": 5749,
-				"runId": 47271886693,
-				"title": "(Shared) Label Core Team PRs",
-				"workflow": "(Shared) Label Core Team PRs",
-				"status": "failed at startup"
-			},
-			{
-				"number": 1356,
-				"runId": 47271885074,
-				"title": "(Compiler) Discord Notify",
-				"workflow": "(Compiler) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 20670,
-				"runId": 47271625825,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23299,
-				"runId": 47264548498,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20669,
-				"runId": 47264274559,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23298,
-				"runId": 47257469781,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20668,
-				"runId": 47257135124,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23297,
-				"runId": 47250204360,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20667,
-				"runId": 47249800216,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 5615,
-				"runId": 47245644818,
+				"number": 6287,
+				"runId": 47530433914,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 23296,
-				"runId": 47244026793,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20666,
-				"runId": 47243764416,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23295,
-				"runId": 47237664876,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20665,
-				"runId": 47236735958,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 876,
-				"runId": 47233063434,
-				"title": "(DevTools) Regression Tests",
-				"workflow": "(DevTools) Regression Tests",
-				"status": "failed",
-				"branch": "main"
-			}
-		],
-		"/react/react/actions?page=2": [
-			{
-				"number": 2462,
-				"runId": 47232514899,
-				"title": "(Shared) Cleanup Stale Branch Caches",
-				"workflow": "(Shared) Cleanup Stale Branch Caches",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23294,
-				"runId": 47225082762,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20664,
-				"runId": 47224685220,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 5614,
-				"runId": 47214867159,
+				"number": 6286,
+				"runId": 47530387355,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 23293,
-				"runId": 47214680019,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20663,
-				"runId": 47214245086,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 2822,
-				"runId": 47209403282,
-				"title": "(Runtime) Commit Artifacts for Meta WWW and fbsource V2",
-				"workflow": "(Runtime) Commit Artifacts for Meta WWW and fbsource V2",
+				"number": 6285,
+				"runId": 47530353804,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 5613,
-				"runId": 47209403199,
+				"number": 6284,
+				"runId": 47530345088,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
-				"status": "skipped"
+				"status": "completed successfully"
 			},
 			{
-				"number": 5612,
-				"runId": 47208703436,
+				"number": 6283,
+				"runId": 47530315170,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
-				"status": "skipped"
+				"status": "completed successfully"
 			},
 			{
-				"number": 23292,
-				"runId": 47208691887,
-				"title": "[RN] Write TouchedViewDataAtPoint as one object type (#38544)",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
+				"number": 6282,
+				"runId": 47530296883,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
 			},
 			{
-				"number": 22419,
-				"runId": 47208691409,
-				"title": "[RN] Write TouchedViewDataAtPoint as one object type (#38544)",
-				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "main"
+				"number": 6281,
+				"runId": 47530286945,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
 			},
 			{
-				"number": 16194,
-				"runId": 47208691400,
-				"title": "[RN] Write TouchedViewDataAtPoint as one object type (#38544)",
+				"number": 6280,
+				"runId": 47530242179,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 2612,
+				"runId": 47530240750,
+				"title": "[eslint-plugin-react-hooks] Ignore hooks in unreachable code in rules-of-hooks",
+				"workflow": "(Shared) Cleanup Merged Branch Caches",
+				"status": "requires action with the application",
+				"branch": "Krrishkumar125:fix/rules-of-hooks-unreachable"
+			},
+			{
+				"number": 6279,
+				"runId": 47530214807,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6278,
+				"runId": 47530160924,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6277,
+				"runId": 47530116832,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6276,
+				"runId": 47530044151,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6275,
+				"runId": 47529942211,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6274,
+				"runId": 47529876565,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6273,
+				"runId": 47529736466,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 16533,
+				"runId": 47529728515,
+				"title": "[DOM] Fix onToggle not called on a hydrated dialog",
 				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "gaearon-fix-59"
 			},
 			{
-				"number": 2590,
-				"runId": 47208691282,
-				"title": "[RN] Write TouchedViewDataAtPoint as one object type",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
-				"status": "completed successfully",
-				"branch": "SamChou19815:rn-touched-view-data-spread"
-			},
-			{
-				"number": 9254,
-				"runId": 47208691106,
-				"title": "[RN] Write TouchedViewDataAtPoint as one object type (#38544)",
-				"workflow": "(Compiler) Playground",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 9259,
-				"runId": 47208691087,
-				"title": "[RN] Write TouchedViewDataAtPoint as one object type (#38544)",
-				"workflow": "(Compiler) TypeScript",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 1517,
-				"runId": 47208691076,
-				"title": "[RN] Write TouchedViewDataAtPoint as one object type (#38544)",
-				"workflow": "React Compiler (Rust)",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 12562,
-				"runId": 47208691020,
-				"title": "[RN] Write TouchedViewDataAtPoint as one object type (#38544)",
+				"number": 12901,
+				"runId": 47529728484,
+				"title": "[DOM] Fix onToggle not called on a hydrated dialog",
 				"workflow": "(Runtime) ESLint Plugin E2E",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "gaearon-fix-59"
 			},
 			{
-				"number": 23291,
-				"runId": 47203838620,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
+				"number": 22764,
+				"runId": 47529728473,
+				"title": "[DOM] Fix onToggle not called on a hydrated dialog",
+				"workflow": "(Shared) Lint",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "gaearon-fix-59"
 			},
 			{
-				"number": 20662,
-				"runId": 47203431836,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 5611,
-				"runId": 47193357803,
+				"number": 6272,
+				"runId": 47529683534,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 23290,
-				"runId": 47193307306,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20661,
-				"runId": 47192853301,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 5610,
-				"runId": 47192674882,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 5748,
-				"runId": 47192660228,
-				"title": "(Shared) Label Core Team PRs",
-				"workflow": "(Shared) Label Core Team PRs",
-				"status": "failed at startup"
-			},
-			{
-				"number": 16193,
-				"runId": 47192658568,
-				"title": "[RN] Write TouchedViewDataAtPoint as one object type",
+				"number": 16532,
+				"runId": 47529678952,
+				"title": "[DOM] Fix controlled select and checkbox reset after a form action",
 				"workflow": "(Runtime) Build and Test",
-				"status": "failed",
-				"branch": "SamChou19815:rn-touched-view-data-spread"
+				"status": "completed successfully",
+				"branch": "gaearon-fix-54"
+			},
+			{
+				"number": 22763,
+				"runId": 47529678948,
+				"title": "[DOM] Fix controlled select and checkbox reset after a form action",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "gaearon-fix-54"
+			},
+			{
+				"number": 12900,
+				"runId": 47529678930,
+				"title": "[DOM] Fix controlled select and checkbox reset after a form action",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "gaearon-fix-54"
+			},
+			{
+				"number": 6271,
+				"runId": 47529637321,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
 			}
 		],
-		"/react/react/actions/runs/47208691887": [
+		"/react/react/actions/runs/47529728515": [
 			{
-				"runId": 47208691887,
-				"number": 23292,
-				"title": "[RN] Write TouchedViewDataAtPoint as one object type (#38544)",
-				"workflow": "(Runtime) Fuzz tests",
+				"runId": 47529728515,
+				"number": 16533,
+				"title": "[DOM] Fix onToggle not called on a hydrated dialog",
+				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "gaearon-fix-59"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -995,6 +751,10 @@
 			{
 				"number": 37932,
 				"title": "[Fiber] Fix useActionState dispatching a stale action after switching back to a previous action"
+			},
+			{
+				"number": 38615,
+				"title": "[DOM] Fix select reset to its first defaultValue after a form action"
 			},
 			{
 				"number": 38489,
@@ -1023,10 +783,6 @@
 			{
 				"number": 36683,
 				"title": "[eslint-plugin-react-hooks] Treat useActionState dispatch as stable when isPending is destructured"
-			},
-			{
-				"number": 37053,
-				"title": "[Flight] Let encodeFormAction reuse the default encoding"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": [
@@ -1047,12 +803,12 @@
 				"title": "[React 19] Controlled checkboxes are reset by form submission and form.reset()"
 			},
 			{
-				"number": 37044,
-				"title": "[Flight] Let encodeFormAction reuse the default encoding"
-			},
-			{
 				"number": 15344,
 				"title": "useReducer's dispatch should return a promise which resolves once its action has been delivered"
+			},
+			{
+				"number": 37044,
+				"title": "[Flight] Let encodeFormAction reuse the default encoding"
 			},
 			{
 				"number": 36996,
@@ -1072,6 +828,6 @@
 			}
 		]
 	},
-	"runListPage": "/react/react/actions?page=2",
-	"runPage": "/react/react/actions/runs/47208691887"
+	"runListPage": "/react/react/actions",
+	"runPage": "/react/react/actions/runs/47529728515"
 }
