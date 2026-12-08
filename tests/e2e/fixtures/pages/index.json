@@ -9,12 +9,90 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/47866438173": "run.html",
+		"/react/react/actions/runs/48051801578": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
+			{
+				"number": 38680,
+				"title": "[compiler] Treat Temporal.Now methods as impure during render",
+				"author": "kahlstrm",
+				"state": "open"
+			},
+			{
+				"number": 38678,
+				"title": "[Fiber] Fix effect skipped when its deps changed in a render that bailed out",
+				"author": "glhrmoura",
+				"state": "open"
+			},
+			{
+				"number": 38677,
+				"title": "Keep SSR fallback when hydration re-suspends on client data (#37620)",
+				"author": "malikqattoum",
+				"state": "open"
+			},
+			{
+				"number": 38676,
+				"title": "[Fiber] Fix screen stuck after an urgent update suspends outside a Suspense boundary",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38675,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"author": "ancker1",
+				"state": "open"
+			},
+			{
+				"number": 38674,
+				"title": "[Fiber] Fix Suspense fallback shown inside an Activity revealed during an action",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38673,
+				"title": "[compiler] Treat crypto.randomUUID as impure during render",
+				"author": "Tnalxmsk",
+				"state": "open"
+			},
+			{
+				"number": 38671,
+				"title": "fix(react-reconciler): preserve SSR Suspense fallback on client re-suspend (#37620)",
+				"author": "angeldev-tech",
+				"state": "open"
+			},
+			{
+				"number": 38669,
+				"title": "Bump terser from 5.51.2 to 5.51.4",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
+			},
+			{
+				"number": 38667,
+				"title": "Bump http-proxy-middleware from 2.0.11 to 2.0.12",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
+			},
+			{
+				"number": 38668,
+				"title": "Bump node-forge from 1.4.3 to 1.4.4",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
+			},
 			{
 				"number": 38660,
 				"title": "[perf tracks] don't log stale pings as the start of later updates",
@@ -118,84 +196,6 @@
 				"title": "Fix Trusted Types handling for data scripts",
 				"author": "riseuppant",
 				"state": "open"
-			},
-			{
-				"number": 38641,
-				"title": "Fix typo \"underyling\"",
-				"author": "iqqmuT",
-				"state": "open"
-			},
-			{
-				"number": 38640,
-				"title": "[Flight] Process an empty binary row when its header ends a chunk",
-				"author": "carlosrobert0",
-				"state": "open"
-			},
-			{
-				"number": 38639,
-				"title": "[eslint-plugin-react-hooks] Don't leave array holes when removing an Effect Event dependency",
-				"author": "carlosrobert0",
-				"state": "open"
-			},
-			{
-				"number": 38637,
-				"title": "[DOM] Fix a hoisted meta with content={0} being duplicated on hydration",
-				"author": "arthur-mountain",
-				"state": "open"
-			},
-			{
-				"number": 38636,
-				"title": "Hydrate the kept Suspense fallback in place when a client-rendered boundary suspends during hydration",
-				"author": "ryo-clouds",
-				"state": "open"
-			},
-			{
-				"number": 38634,
-				"title": "Bump ws from 6.2.3 to 6.2.7 in /scripts/release",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 38633,
-				"title": "[compiler] Support yield expressions in nested generator functions",
-				"author": "shobhit26-09",
-				"state": "open"
-			},
-			{
-				"number": 38631,
-				"title": "Bump cross-spawn from 7.0.6 to 7.1.2 in /packages/react-devtools-cdt-mcp/fixtures/app",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 38629,
-				"title": "Fix typos in React Compiler comments",
-				"author": "JayPokale",
-				"state": "open"
-			},
-			{
-				"number": 38627,
-				"title": "[react-dom] Recover text nodes replaced by browser translation",
-				"author": "yuchan27",
-				"state": "open"
-			},
-			{
-				"number": 38622,
-				"title": "Bump cross-spawn from 7.0.6 to 7.1.1",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
 			}
 		],
 		"/react/react/pull/9713": [
@@ -232,6 +232,52 @@
 			}
 		],
 		"/react/react/issues": [
+			{
+				"number": 38679,
+				"title": "[Compiler Bug]: Temporal.Now.* methods are not treated as impure during render",
+				"author": "kahlstrm",
+				"state": "open"
+			},
+			{
+				"number": 38672,
+				"title": "[Compiler Bug]: react-hooks/purity does not report crypto.randomUUID during render",
+				"author": "Tnalxmsk",
+				"state": "open",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
+			{
+				"number": 38670,
+				"title": "fix(dedup): live intra-batch semantic dedup, two-tier matcher & anchor-gated duplicate consolidation",
+				"author": "Vhagar181"
+			},
+			{
+				"number": 38665,
+				"title": "gh-158901: Rate limit PyMutex handoffs with a per-lock timer",
+				"author": "Vhagar181"
+			},
+			{
+				"number": 38664,
+				"title": "Support \"bpo-\" in Misc/NEWS",
+				"author": "Vhagar181"
+			},
+			{
+				"number": 38663,
+				"title": "fix(pbz): timezone-naive refresh timestamps silently assumed UTC (A-freshness-1)",
+				"author": "Vhagar181"
+			},
+			{
+				"number": 38662,
+				"title": "Docs: Add guidance on React Server Components with TypeScript 5",
+				"author": "Vhagar181"
+			},
+			{
+				"number": 38661,
+				"title": "Docs: clarify React Server Components guidance for TypeScript 5",
+				"author": "Vhagar181"
+			},
 			{
 				"number": 38654,
 				"title": "Bug: .claude/settings.json SessionStart hook reads .claude/instructions.md via relative path without $CLAUDE_PROJECT_DIR",
@@ -353,51 +399,6 @@
 				"labels": [
 					"Status: Unconfirmed"
 				]
-			},
-			{
-				"number": 38490,
-				"title": "Bug: a failed <Activity> hydration claim leaves shellBoundary set, so later transitions show fallbacks for already-revealed Suspense boundaries",
-				"author": "CarterOgunsola"
-			},
-			{
-				"number": 38487,
-				"title": "[eslint-plugin-react-hooks] React Compiler lint rules silently skip .mts and .cts files containing TypeScript-only syntax",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 38486,
-				"title": "[Flight] abort() calls cacheController.abort(reason) before normalizing reason, passing raw DOMException or raw Promise to onError for ReadableStream, AsyncIterable, and Blob",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 38485,
-				"title": "[StrictMode] Update-time mount of a <StrictMode> subtree silently skips DEV effect replay when a non-strict ancestor is placed in the same commit",
-				"author": "Tortleya"
-			},
-			{
-				"number": 38483,
-				"title": "[DevTools] Hook-name AST fallback selects Flow for TypeScript sources containing an incidental @flow substring",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 38482,
-				"title": "[RSC] Empty byte ReadableStream (BYOB) in encodeReply emits a 0-byte Blob that throws an unhandled TypeError and hangs the decoded stream",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 38481,
-				"title": "[reconciler] createPortal() silently drops falsy numeric children (0, 0n, NaN) on updates",
-				"author": "Tortleya"
-			},
-			{
-				"number": 38480,
-				"title": "[DevTools] \"Copy to clipboard\" in Hooks/Props mutates live inspected objects in place (renders NaN badges, breaks hook editing, corrupts nested previews)",
-				"author": "Tortleya",
-				"state": "open"
 			}
 		],
 		"/react/react/issues/10": [
@@ -422,6 +423,54 @@
 				"category": "Feedback"
 			},
 			{
+				"number": 103063,
+				"title": "Benchmark review: are these Next.js setups (App Router, Pages Router, Cache Components) the ones you recommend?",
+				"author": "fdumay",
+				"category": "Help"
+			},
+			{
+				"number": 10640,
+				"title": "Companies / Sites using Next.js",
+				"author": "timneutkens",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103041,
+				"title": "Question About CVE-2026-126187 and Next.js 16.5.0",
+				"author": "hanbin2010",
+				"category": "App Router"
+			},
+			{
+				"number": 102708,
+				"title": "Next.js 15.x fix status for CVE-2026-44907",
+				"author": "agosan0612",
+				"category": "Help"
+			},
+			{
+				"number": 52431,
+				"title": "Protected access to pages",
+				"author": "wasay-k",
+				"category": "Help"
+			},
+			{
+				"number": 102717,
+				"title": "From GitHub to Vercel",
+				"author": "Sippe227",
+				"category": "Help"
+			},
+			{
+				"number": 103046,
+				"title": "Can concurrent App Router requests accidentally leak tenant-specific data through shared cached promises during streaming?",
+				"author": "Sven1992jD",
+				"category": "Help"
+			},
+			{
+				"number": 102556,
+				"title": "Secure multi-tenant authorization and session revocation patterns in Next.js App Router",
+				"author": "muhammadrehanparacha",
+				"category": "Help"
+			},
+			{
 				"number": 102763,
 				"title": "Anti-Slop Kit: MIT OKLCH + DESIGN.md Presets, URL AI-Slop Roaster & MCP Server for Next.js Apps",
 				"author": "buckrosen",
@@ -432,12 +481,6 @@
 				"title": "Which licence covers the Turbopack browser runtime in Next.js 16.5.0?",
 				"author": "aeneastudios",
 				"category": "Help"
-			},
-			{
-				"number": 10640,
-				"title": "Companies / Sites using Next.js",
-				"author": "timneutkens",
-				"category": "Show and tell"
 			},
 			{
 				"number": 100773,
@@ -458,22 +501,10 @@
 				"category": "Help"
 			},
 			{
-				"number": 102717,
-				"title": "From GitHub to Vercel",
-				"author": "Sippe227",
-				"category": "Help"
-			},
-			{
 				"number": 102938,
 				"title": "A browser-local ChatGPT export converter in the App Router",
 				"author": "cooldk",
 				"category": "Show and tell"
-			},
-			{
-				"number": 52431,
-				"title": "Protected access to pages",
-				"author": "wasay-k",
-				"category": "Help"
 			},
 			{
 				"number": 100704,
@@ -524,12 +555,6 @@
 				"category": "Show and tell"
 			},
 			{
-				"number": 102708,
-				"title": "Next.js 15.x fix status for CVE-2026-44907",
-				"author": "agosan0612",
-				"category": "Help"
-			},
-			{
 				"number": 101872,
 				"title": "Check where a deployed Next.js route actually lands",
 				"author": "fainir",
@@ -546,30 +571,6 @@
 				"title": "useSearchParams() should be wrapped in a suspense boundary at page \"/404\".",
 				"author": "aseph8083",
 				"category": "Help"
-			},
-			{
-				"number": 102651,
-				"title": "ESLint warning for client-side APIs that return falsified data under browser fingerprint protection (phase 1: canvas/WebGL readback)",
-				"author": "aarush0101",
-				"category": "Ideas"
-			},
-			{
-				"number": 86967,
-				"title": "Why is Turbopack bundle size so FREAKING HUGE?? 4.6x larger than Webpack",
-				"author": "billnye2",
-				"category": "Help"
-			},
-			{
-				"number": 102767,
-				"title": "Turbopack Error: Failed to write app endpoint /page",
-				"author": "LadsonDavid",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 86218,
-				"title": "Turbopack keep function name",
-				"author": "khuezy",
-				"category": "Help"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -582,205 +583,405 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 6725,
-				"runId": 47867145488,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 1555,
+				"runId": 48110510629,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
 			},
 			{
-				"number": 6724,
-				"runId": 47866455979,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 9297,
+				"runId": 48110510501,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
 			},
 			{
-				"number": 5842,
-				"runId": 47866440252,
-				"title": "(Shared) Label Core Team PRs",
-				"workflow": "(Shared) Label Core Team PRs",
-				"status": "failed at startup"
-			},
-			{
-				"number": 16715,
-				"runId": 47866438173,
-				"title": "[perf tracks] don't log stale pings as the start of later updates",
-				"workflow": "(Runtime) Build and Test",
-				"status": "completed successfully",
-				"branch": "rickhanlonii:rh/fix-stale-ping-track"
-			},
-			{
-				"number": 3603,
-				"runId": 47866437690,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 13083,
-				"runId": 47866437273,
-				"title": "[perf tracks] don't log stale pings as the start of later updates",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "completed successfully",
-				"branch": "rickhanlonii:rh/fix-stale-ping-track"
-			},
-			{
-				"number": 22964,
-				"runId": 47866437270,
-				"title": "[perf tracks] don't log stale pings as the start of later updates",
+				"number": 23011,
+				"runId": 48110510316,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
 				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "rickhanlonii:rh/fix-stale-ping-track"
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
 			},
 			{
-				"number": 177,
-				"runId": 47864430124,
+				"number": 9292,
+				"runId": 48110510262,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
+			},
+			{
+				"number": 9291,
+				"runId": 48107535011,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
+			},
+			{
+				"number": 23010,
+				"runId": 48107534940,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
+			},
+			{
+				"number": 1554,
+				"runId": 48107534924,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
+			},
+			{
+				"number": 9296,
+				"runId": 48107534909,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
+			},
+			{
+				"number": 178,
+				"runId": 48104026032,
 				"title": "(Runtime) Release From CI",
 				"workflow": "(Runtime) Release From CI",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 609,
-				"runId": 47864428195,
+				"number": 610,
+				"runId": 48104006146,
 				"title": "(Compiler) Publish Prereleases Nightly",
 				"workflow": "(Compiler) Publish Prereleases Nightly",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 23386,
-				"runId": 47863168703,
+				"number": 23412,
+				"runId": 48102715747,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 20753,
-				"runId": 47862726709,
+				"number": 20777,
+				"runId": 48102246819,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 6723,
-				"runId": 47862198366,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 23411,
+				"runId": 48090126560,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
 			},
 			{
-				"number": 6722,
-				"runId": 47860644947,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 20776,
+				"runId": 48089686663,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
 			},
 			{
-				"number": 5841,
-				"runId": 47860633328,
+				"number": 23410,
+				"runId": 48078232334,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 20775,
+				"runId": 48077836308,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 23009,
+				"runId": 48077513997,
+				"title": "[compiler] Treat Temporal.Now methods as impure during render",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "kahlstrm:compiler-temporal-now-impure"
+			},
+			{
+				"number": 9290,
+				"runId": 48077513987,
+				"title": "[compiler] Treat Temporal.Now methods as impure during render",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "kahlstrm:compiler-temporal-now-impure"
+			},
+			{
+				"number": 1553,
+				"runId": 48077513785,
+				"title": "[compiler] Treat Temporal.Now methods as impure during render",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "kahlstrm:compiler-temporal-now-impure"
+			},
+			{
+				"number": 9295,
+				"runId": 48077513721,
+				"title": "[compiler] Treat Temporal.Now methods as impure during render",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "kahlstrm:compiler-temporal-now-impure"
+			},
+			{
+				"number": 5854,
+				"runId": 48076932447,
 				"title": "(Shared) Label Core Team PRs",
 				"workflow": "(Shared) Label Core Team PRs",
 				"status": "failed at startup"
 			},
 			{
-				"number": 22963,
-				"runId": 47860632110,
-				"title": "Bump ws from 7.5.13 to 7.5.14",
-				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "dependabot/npm_and_yarn/ws-7.5.14"
+				"number": 9294,
+				"runId": 48076930198,
+				"title": "[compiler] Treat Temporal.Now methods as impure during render",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "kahlstrm:compiler-temporal-now-impure"
 			},
 			{
-				"number": 16714,
-				"runId": 47860632058,
-				"title": "Bump ws from 7.5.13 to 7.5.14",
+				"number": 9289,
+				"runId": 48076929793,
+				"title": "[compiler] Treat Temporal.Now methods as impure during render",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "kahlstrm:compiler-temporal-now-impure"
+			},
+			{
+				"number": 1552,
+				"runId": 48076929744,
+				"title": "[compiler] Treat Temporal.Now methods as impure during render",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "kahlstrm:compiler-temporal-now-impure"
+			},
+			{
+				"number": 23008,
+				"runId": 48076929684,
+				"title": "[compiler] Treat Temporal.Now methods as impure during render",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "kahlstrm:compiler-temporal-now-impure"
+			}
+		],
+		"/react/react/actions?page=3": [
+			{
+				"number": 2480,
+				"runId": 48055224539,
+				"title": "(Shared) Cleanup Stale Branch Caches",
+				"workflow": "(Shared) Cleanup Stale Branch Caches",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 6796,
+				"runId": 48052330485,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6795,
+				"runId": 48051812308,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 16750,
+				"runId": 48051801578,
+				"title": "[Fiber] Fix screen stuck after an urgent update suspends outside a Suspense boundary",
 				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
-				"branch": "dependabot/npm_and_yarn/ws-7.5.14"
+				"branch": "gaearon-fix-64"
 			},
 			{
-				"number": 13082,
-				"runId": 47860631977,
-				"title": "Bump ws from 7.5.13 to 7.5.14",
+				"number": 23003,
+				"runId": 48051801507,
+				"title": "[Fiber] Fix screen stuck after an urgent update suspends outside a Suspense boundary",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "gaearon-fix-64"
+			},
+			{
+				"number": 13118,
+				"runId": 48051801384,
+				"title": "[Fiber] Fix screen stuck after an urgent update suspends outside a Suspense boundary",
 				"workflow": "(Runtime) ESLint Plugin E2E",
 				"status": "completed successfully",
-				"branch": "dependabot/npm_and_yarn/ws-7.5.14"
+				"branch": "gaearon-fix-64"
 			},
 			{
-				"number": 3602,
-				"runId": 47860630950,
+				"number": 6794,
+				"runId": 48050107979,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6793,
+				"runId": 48049004042,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 3610,
+				"runId": 48048997565,
 				"title": "(Runtime) Discord Notify",
 				"workflow": "(Runtime) Discord Notify",
 				"status": "failed at startup"
 			},
 			{
-				"number": 653,
-				"runId": 47860628173,
-				"title": "(DevTools) Discord Notify",
-				"workflow": "(DevTools) Discord Notify",
+				"number": 5851,
+				"runId": 48048995413,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
 				"status": "failed at startup"
 			},
 			{
-				"number": 1104,
-				"runId": 47860391479,
-				"title": "npm_and_yarn in /. for ws - Update #1766178857",
-				"workflow": "Dependabot Updates",
+				"number": 16749,
+				"runId": 48048995194,
+				"title": "[Fiber] Fix screen stuck after an urgent update suspends outside a Suspense boundary",
+				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "gaearon-fix-64"
 			},
 			{
-				"number": 9282,
-				"runId": 47850667985,
-				"title": "changed globs to path in claude code configuration",
-				"workflow": "(Compiler) Playground",
-				"status": "requires action with the application",
-				"branch": "pxu68:main"
+				"number": 13117,
+				"runId": 48048995099,
+				"title": "[Fiber] Fix screen stuck after an urgent update suspends outside a Suspense boundary",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "gaearon-fix-64"
 			},
 			{
-				"number": 9287,
-				"runId": 47850667832,
-				"title": "changed globs to path in claude code configuration",
-				"workflow": "(Compiler) TypeScript",
-				"status": "requires action with the application",
-				"branch": "pxu68:main"
-			},
-			{
-				"number": 1545,
-				"runId": 47850667706,
-				"title": "changed globs to path in claude code configuration",
-				"workflow": "React Compiler (Rust)",
-				"status": "requires action with the application",
-				"branch": "pxu68:main"
-			},
-			{
-				"number": 22962,
-				"runId": 47850667629,
-				"title": "changed globs to path in claude code configuration",
+				"number": 23002,
+				"runId": 48048994990,
+				"title": "[Fiber] Fix screen stuck after an urgent update suspends outside a Suspense boundary",
 				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "pxu68:main"
+				"status": "completed successfully",
+				"branch": "gaearon-fix-64"
 			},
 			{
-				"number": 23385,
-				"runId": 47850661986,
+				"number": 23407,
+				"runId": 48046836283,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
+			},
+			{
+				"number": 20772,
+				"runId": 48046533690,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 23406,
+				"runId": 48036860562,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 20771,
+				"runId": 48036513832,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 1368,
+				"runId": 48034932679,
+				"title": "(Compiler) Discord Notify",
+				"workflow": "(Compiler) Discord Notify",
+				"status": "failed at startup"
+			},
+			{
+				"number": 9293,
+				"runId": 48034930401,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
+			},
+			{
+				"number": 23001,
+				"runId": 48034930368,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
+			},
+			{
+				"number": 9288,
+				"runId": 48034930364,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
+			},
+			{
+				"number": 1551,
+				"runId": 48034930222,
+				"title": "[compiler] Scope .claude rules with paths instead of globs",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "ancker1:compiler-claude-rules-paths"
+			},
+			{
+				"number": 5850,
+				"runId": 48034930129,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 6792,
+				"runId": 48033780212,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6791,
+				"runId": 48032866459,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
 			}
 		],
-		"/react/react/actions/runs/47866438173": [
+		"/react/react/actions/runs/48051801578": [
 			{
-				"runId": 47866438173,
-				"number": 16715,
-				"title": "[perf tracks] don't log stale pings as the start of later updates",
+				"runId": 48051801578,
+				"number": 16750,
+				"title": "[Fiber] Fix screen stuck after an urgent update suspends outside a Suspense boundary",
 				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
-				"branch": "rickhanlonii:rh/fix-stale-ping-track"
+				"branch": "gaearon-fix-64"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -795,6 +996,10 @@
 			{
 				"number": 38489,
 				"title": "[Experimental] Add useOptimisticTransition"
+			},
+			{
+				"number": 38678,
+				"title": "[Fiber] Fix effect skipped when its deps changed in a render that bailed out"
 			},
 			{
 				"number": 38321,
@@ -819,10 +1024,6 @@
 			{
 				"number": 36772,
 				"title": "Update useActionState action refresh timing"
-			},
-			{
-				"number": 36683,
-				"title": "[eslint-plugin-react-hooks] Treat useActionState dispatch as stable when isPending is destructured"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": [
@@ -868,6 +1069,6 @@
 			}
 		]
 	},
-	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/47866438173"
+	"runListPage": "/react/react/actions?page=3",
+	"runPage": "/react/react/actions/runs/48051801578"
 }
