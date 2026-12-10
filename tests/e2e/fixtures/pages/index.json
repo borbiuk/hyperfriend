@@ -9,12 +9,48 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/48371030375": "run.html",
+		"/react/react/actions/runs/48613126321": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
+			{
+				"number": 38706,
+				"title": "[Flight] Cache a suspension in cache until it settles",
+				"author": "acdlite",
+				"state": "draft"
+			},
+			{
+				"number": 38705,
+				"title": "[compiler] Track mutation of elements read with at, find, pop and Map.get",
+				"author": "spokodev",
+				"state": "open"
+			},
+			{
+				"number": 38703,
+				"title": "Move to AGENTS.md",
+				"author": "rickhanlonii",
+				"state": "open"
+			},
+			{
+				"number": 38702,
+				"title": "[Fiber] Update Fragment refs when children are unchanged",
+				"author": "denk0403",
+				"state": "open"
+			},
+			{
+				"number": 38698,
+				"title": "[Fiber] Dedupe cache calls per transition on the client",
+				"author": "acdlite",
+				"state": "draft"
+			},
+			{
+				"number": 38697,
+				"title": "[Fiber] Delete the client cache experiment",
+				"author": "acdlite",
+				"state": "draft"
+			},
 			{
 				"number": 38695,
 				"title": "[Fiber] Cache the parent context walk once per render",
@@ -140,50 +176,6 @@
 				"title": "[perf tracks] don't log stale pings as the start of later updates",
 				"author": "rickhanlonii",
 				"state": "open"
-			},
-			{
-				"number": 38659,
-				"title": "Bump ws from 7.5.13 to 7.5.14",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 38657,
-				"title": "changed globs to path in claude code configuration",
-				"author": "pxu68",
-				"state": "open"
-			},
-			{
-				"number": 38656,
-				"title": "Anchor the Claude SessionStart hook to the project root",
-				"author": "lazerg",
-				"state": "open"
-			},
-			{
-				"number": 38655,
-				"title": "[compiler] Use [rust-compiler] prefix for rust-port docs in compiler-commit skill",
-				"author": "lazerg",
-				"state": "open"
-			},
-			{
-				"number": 38651,
-				"title": "fix(reconciler): keep falsy portal children on updates",
-				"author": "abhijeet117",
-				"state": "open"
-			},
-			{
-				"number": 38650,
-				"title": "Bump ws from 8.18.1 to 8.23.1 in /compiler",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
 			}
 		],
 		"/react/react/pull/9713": [
@@ -220,6 +212,30 @@
 			}
 		],
 		"/react/react/issues": [
+			{
+				"number": 38704,
+				"title": "[Compiler Bug]: Stale output when an object read with Map.get, at, find or pop is mutated",
+				"author": "spokodev",
+				"state": "open"
+			},
+			{
+				"number": 38701,
+				"title": "Bug: Fragment refs don't update when children are unchanged",
+				"author": "denk0403",
+				"state": "open",
+				"labels": [
+					"Status: Unconfirmed"
+				]
+			},
+			{
+				"number": 38700,
+				"title": "[Compiler Bug]:",
+				"author": "gedesuryaa2013-cmyk",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
 			{
 				"number": 38696,
 				"title": "Perf: propagateParentContextChanges re-walks the same ancestors for every bailout",
@@ -309,36 +325,6 @@
 				]
 			},
 			{
-				"number": 38670,
-				"title": "fix(dedup): live intra-batch semantic dedup, two-tier matcher & anchor-gated duplicate consolidation",
-				"author": "Vhagar181"
-			},
-			{
-				"number": 38665,
-				"title": "gh-158901: Rate limit PyMutex handoffs with a per-lock timer",
-				"author": "Vhagar181"
-			},
-			{
-				"number": 38664,
-				"title": "Support \"bpo-\" in Misc/NEWS",
-				"author": "Vhagar181"
-			},
-			{
-				"number": 38663,
-				"title": "fix(pbz): timezone-naive refresh timestamps silently assumed UTC (A-freshness-1)",
-				"author": "Vhagar181"
-			},
-			{
-				"number": 38662,
-				"title": "Docs: Add guidance on React Server Components with TypeScript 5",
-				"author": "Vhagar181"
-			},
-			{
-				"number": 38661,
-				"title": "Docs: clarify React Server Components guidance for TypeScript 5",
-				"author": "Vhagar181"
-			},
-			{
 				"number": 38654,
 				"title": "Bug: .claude/settings.json SessionStart hook reads .claude/instructions.md via relative path without $CLAUDE_PROJECT_DIR",
 				"author": "MicroMilo",
@@ -393,6 +379,26 @@
 				"labels": [
 					"Status: Unconfirmed"
 				]
+			},
+			{
+				"number": 38561,
+				"title": "Bug: React misses toggle events on client-rendered custom-element popovers",
+				"author": "raunakpandey1",
+				"state": "open"
+			},
+			{
+				"number": 38554,
+				"title": "Bug: Client-rendered script elements fail under Trusted Types enforcement",
+				"author": "theinterned",
+				"state": "open"
+			},
+			{
+				"number": 38542,
+				"title": "Bug: https://github.com/react/react/releases/tag/v19.3.1",
+				"author": "Tonystark423",
+				"labels": [
+					"Status: Unconfirmed"
+				]
 			}
 		],
 		"/react/react/issues/10": [
@@ -417,10 +423,70 @@
 				"category": "Feedback"
 			},
 			{
-				"number": 101605,
-				"title": "Per-user cost metering for a Claude agent in Next.js (price snapshots, plan caps)",
-				"author": "agentwrightapp",
+				"number": 103183,
+				"title": "A docs site inside an App Router app with one catch-all route (PzzaDocs)",
+				"author": "pzzaworks",
 				"category": "Show and tell"
+			},
+			{
+				"number": 23039,
+				"title": "How do I include print-only css?",
+				"author": "GrossDesignCo",
+				"category": "Help"
+			},
+			{
+				"number": 10640,
+				"title": "Companies / Sites using Next.js",
+				"author": "timneutkens",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103174,
+				"title": "Turbopack dev panic: \"Cell AppPageLoaderTree no longer exists\" on HMR for a route whose page file was removed (leftover empty directories, old persistent cache)",
+				"author": "20syldev",
+				"category": "Turbopack Error Report"
+			},
+			{
+				"number": 85925,
+				"title": "Rewrites has a bug and cannot download files?",
+				"author": "bbhxwl",
+				"category": "Help"
+			},
+			{
+				"number": 103158,
+				"title": "Publish the names and versions of compiled dependencies shipped with Next.js",
+				"author": "AlexanderKaran",
+				"category": "Ideas"
+			},
+			{
+				"number": 85727,
+				"title": "Cannot find module error when using standalone mode",
+				"author": "tushgaurav",
+				"category": "Help"
+			},
+			{
+				"number": 100687,
+				"title": "Registration Phone Verification Blocked",
+				"author": "lance0902",
+				"category": "Help"
+			},
+			{
+				"number": 85931,
+				"title": "Static routes still using CPU after upgrading to Next.js 16 with cacheComponents: true",
+				"author": "magictalent",
+				"category": "Help"
+			},
+			{
+				"number": 85001,
+				"title": "Error on fetch with stream in nextjs dev with --experimental-flag",
+				"author": "el-frontend",
+				"category": "Help"
+			},
+			{
+				"number": 102767,
+				"title": "Turbopack Error: Failed to write app endpoint /page",
+				"author": "LadsonDavid",
+				"category": "Turbopack Error Report"
 			},
 			{
 				"number": 102764,
@@ -429,16 +495,58 @@
 				"category": "Turbopack Error Report"
 			},
 			{
-				"number": 102717,
-				"title": "From GitHub to Vercel",
-				"author": "Sippe227",
-				"category": "Help"
-			},
-			{
 				"number": 103099,
 				"title": "\"Unexpected cache miss after cache warming phase during prerendering.\" does not give me any information to help me debug",
 				"author": "laurenskling",
 				"category": "Ideas"
+			},
+			{
+				"number": 103133,
+				"title": "PageSignal: a locally run Next.js app that turns UX audit findings into tickets",
+				"author": "Behzad85",
+				"category": "Show and tell"
+			},
+			{
+				"number": 85307,
+				"title": "Is a polyrepo, multi-zone microfrontend possible?",
+				"author": "abhion",
+				"category": "App Router"
+			},
+			{
+				"number": 59867,
+				"title": "In App Router how do I inspect SSR Component in React Dev Tools?",
+				"author": "mangonox",
+				"category": "App Router"
+			},
+			{
+				"number": 81163,
+				"title": "Empty div with hidden attribute tag",
+				"author": "nongtiny",
+				"category": "App Router"
+			},
+			{
+				"number": 103041,
+				"title": "Question About CVE-2026-126187 and Next.js 16.5.0",
+				"author": "hanbin2010",
+				"category": "App Router"
+			},
+			{
+				"number": 61800,
+				"title": "How to use a local external library in a Next.js app while developing?",
+				"author": "lancejpollard",
+				"category": "Help"
+			},
+			{
+				"number": 101605,
+				"title": "Per-user cost metering for a Claude agent in Next.js (price snapshots, plan caps)",
+				"author": "agentwrightapp",
+				"category": "Show and tell"
+			},
+			{
+				"number": 102717,
+				"title": "From GitHub to Vercel",
+				"author": "Sippe227",
+				"category": "Help"
 			},
 			{
 				"number": 103063,
@@ -453,18 +561,6 @@
 				"category": "Ideas"
 			},
 			{
-				"number": 10640,
-				"title": "Companies / Sites using Next.js",
-				"author": "timneutkens",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103041,
-				"title": "Question About CVE-2026-126187 and Next.js 16.5.0",
-				"author": "hanbin2010",
-				"category": "App Router"
-			},
-			{
 				"number": 102708,
 				"title": "Next.js 15.x fix status for CVE-2026-44907",
 				"author": "agosan0612",
@@ -475,96 +571,6 @@
 				"title": "Protected access to pages",
 				"author": "wasay-k",
 				"category": "Help"
-			},
-			{
-				"number": 102556,
-				"title": "Secure multi-tenant authorization and session revocation patterns in Next.js App Router",
-				"author": "muhammadrehanparacha",
-				"category": "Help"
-			},
-			{
-				"number": 102763,
-				"title": "Anti-Slop Kit: MIT OKLCH + DESIGN.md Presets, URL AI-Slop Roaster & MCP Server for Next.js Apps",
-				"author": "buckrosen",
-				"category": "Show and tell"
-			},
-			{
-				"number": 102930,
-				"title": "Which licence covers the Turbopack browser runtime in Next.js 16.5.0?",
-				"author": "aeneastudios",
-				"category": "Help"
-			},
-			{
-				"number": 100773,
-				"title": "cudoc: embed sections across MDX pages and check every reference, with @next/mdx under Turbopack",
-				"author": "cudoment",
-				"category": "Show and tell"
-			},
-			{
-				"number": 102781,
-				"title": "Turbopack Error: Next.js package not found",
-				"author": "Being-umer",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 73469,
-				"title": "assetPrefix not applied to all _next/static files in standalone mode",
-				"author": "kkanyingi",
-				"category": "Help"
-			},
-			{
-				"number": 102938,
-				"title": "A browser-local ChatGPT export converter in the App Router",
-				"author": "cooldk",
-				"category": "Show and tell"
-			},
-			{
-				"number": 100704,
-				"title": "next/jest doesn't use optimizePackageImports",
-				"author": "jeltehomminga",
-				"category": "Ideas"
-			},
-			{
-				"number": 99484,
-				"title": "client-only@0.0.1: clarification of applicable MIT copyright and permission notice",
-				"author": "BidLiga",
-				"category": "Help"
-			},
-			{
-				"number": 102899,
-				"title": "Turbopack build & persistence performance optimizations",
-				"author": "YueMiyuki",
-				"category": "Ideas"
-			},
-			{
-				"number": 102827,
-				"title": "Release-matched component inventory and license notices for Next.js 14.2.15",
-				"author": "caosun-dev",
-				"category": "Help"
-			},
-			{
-				"number": 102857,
-				"title": "Blocking-route errors offer instant = false as an equal fix, so coding agents take it",
-				"author": "ceolinwill",
-				"category": "Feedback"
-			},
-			{
-				"number": 102856,
-				"title": "Billing Watchdog v2.4.3: Zero-credential MIT GitHub Action and offline simulator for Next.js + Stripe + Supabase billing bugs",
-				"author": "mariostosic0806",
-				"category": "Show and tell"
-			},
-			{
-				"number": 102803,
-				"title": "Turbopack Error: Failed to write app endpoint /page",
-				"author": "CalebCondor",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 101872,
-				"title": "Check where a deployed Next.js route actually lands",
-				"author": "fainir",
-				"category": "Show and tell"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -577,206 +583,206 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 2635,
-				"runId": 48371030375,
-				"title": "oxc port: support BigInt object keys",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
-				"status": "completed successfully",
-				"branch": "vercel-labs:wbinnssmith/react-compiler-bigint-object-keys"
-			},
-			{
-				"number": 23438,
-				"runId": 48371002855,
+				"number": 23465,
+				"runId": 48636665173,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 20803,
-				"runId": 48370480076,
+				"number": 20829,
+				"runId": 48636284954,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 2485,
-				"runId": 48368514734,
-				"title": "(Shared) Cleanup Stale Branch Caches",
-				"workflow": "(Shared) Cleanup Stale Branch Caches",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 6858,
-				"runId": 48366712373,
+				"number": 6963,
+				"runId": 48630235543,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 16786,
-				"runId": 48366694685,
-				"title": "[Fiber] Cache the parent context walk once per render",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "ziagrosvenor:cache-parent-context-walk"
+				"number": 23464,
+				"runId": 48624742636,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
 			},
 			{
-				"number": 23049,
-				"runId": 48366694613,
-				"title": "[Fiber] Cache the parent context walk once per render",
+				"number": 20828,
+				"runId": 48624343748,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 6962,
+				"runId": 48613865572,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6961,
+				"runId": 48613793145,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 23463,
+				"runId": 48613521850,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 6960,
+				"runId": 48613139223,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6959,
+				"runId": 48613127467,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 23097,
+				"runId": 48613126321,
+				"title": "[Flight] Cache a suspension in cache until it settles",
 				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "ziagrosvenor:cache-parent-context-walk"
+				"status": "completed successfully",
+				"branch": "server-cache-suspension"
 			},
 			{
-				"number": 13154,
-				"runId": 48366694577,
-				"title": "[Fiber] Cache the parent context walk once per render",
+				"number": 13200,
+				"runId": 48613126054,
+				"title": "[Flight] Cache a suspension in cache until it settles",
 				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "requires action with the application",
-				"branch": "ziagrosvenor:cache-parent-context-walk"
-			},
-			{
-				"number": 23437,
-				"runId": 48358017529,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "server-cache-suspension"
 			},
 			{
-				"number": 20802,
-				"runId": 48357672002,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
+				"number": 16832,
+				"runId": 48613125981,
+				"title": "[Flight] Cache a suspension in cache until it settles",
+				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "server-cache-suspension"
 			},
 			{
-				"number": 6857,
-				"runId": 48353454150,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 5867,
+				"runId": 48613122790,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
 			},
 			{
-				"number": 179,
-				"runId": 48347643104,
-				"title": "(Runtime) Release From CI",
-				"workflow": "(Runtime) Release From CI",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 611,
-				"runId": 48347625198,
-				"title": "(Compiler) Publish Prereleases Nightly",
-				"workflow": "(Compiler) Publish Prereleases Nightly",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 3620,
-				"runId": 48347345601,
+				"number": 3625,
+				"runId": 48613119816,
 				"title": "(Runtime) Discord Notify",
 				"workflow": "(Runtime) Discord Notify",
 				"status": "failed at startup"
 			},
 			{
-				"number": 656,
-				"runId": 48347342978,
-				"title": "(DevTools) Discord Notify",
-				"workflow": "(DevTools) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 6856,
-				"runId": 48346873714,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 6855,
-				"runId": 48346785356,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 23436,
-				"runId": 48346118500,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
+				"number": 23096,
+				"runId": 48613114062,
+				"title": "[Fiber] Dedupe cache calls per transition on the client",
+				"workflow": "(Shared) Lint",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "client-cache"
 			},
 			{
-				"number": 20801,
-				"runId": 48345595000,
+				"number": 16831,
+				"runId": 48613113585,
+				"title": "[Fiber] Dedupe cache calls per transition on the client",
+				"workflow": "(Runtime) Build and Test",
+				"status": "completed successfully",
+				"branch": "client-cache"
+			},
+			{
+				"number": 13199,
+				"runId": 48613113431,
+				"title": "[Fiber] Dedupe cache calls per transition on the client",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "client-cache"
+			},
+			{
+				"number": 20827,
+				"runId": 48612967595,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 6854,
-				"runId": 48345510347,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 13153,
-				"runId": 48345491183,
-				"title": "[suspense] add an unstable_throttle prop to Suspense",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "completed successfully",
-				"branch": "rickhanlonii:rh/suspense-throttle-prop"
-			},
-			{
-				"number": 16785,
-				"runId": 48345490918,
-				"title": "[suspense] add an unstable_throttle prop to Suspense",
-				"workflow": "(Runtime) Build and Test",
-				"status": "completed successfully",
-				"branch": "rickhanlonii:rh/suspense-throttle-prop"
-			},
-			{
-				"number": 23048,
-				"runId": 48345490750,
-				"title": "[suspense] add an unstable_throttle prop to Suspense",
+				"number": 23095,
+				"runId": 48612246209,
+				"title": "[compiler] Track mutation of elements read with at, find, pop and Map.get",
 				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "rickhanlonii:rh/suspense-throttle-prop"
+				"status": "requires action with the application",
+				"branch": "spokodev:compiler-element-mutation"
 			},
 			{
-				"number": 6853,
-				"runId": 48345480705,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 1569,
+				"runId": 48612246089,
+				"title": "[compiler] Track mutation of elements read with at, find, pop and Map.get",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "spokodev:compiler-element-mutation"
 			},
 			{
-				"number": 13152,
-				"runId": 48345459995,
-				"title": "[suspense] add an unstable_suspenseThrottle root option",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "completed successfully",
-				"branch": "rickhanlonii:rh/suspense-throttle-option"
+				"number": 9306,
+				"runId": 48612245976,
+				"title": "[compiler] Track mutation of elements read with at, find, pop and Map.get",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "spokodev:compiler-element-mutation"
+			},
+			{
+				"number": 9310,
+				"runId": 48612245813,
+				"title": "[compiler] Track mutation of elements read with at, find, pop and Map.get",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "spokodev:compiler-element-mutation"
+			},
+			{
+				"number": 5866,
+				"runId": 48611346352,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 23094,
+				"runId": 48611343726,
+				"title": "[compiler] Track mutation of elements read with at, find, pop and Map.get",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "spokodev:compiler-element-mutation"
 			}
 		],
-		"/react/react/actions/runs/48371030375": [
+		"/react/react/actions/runs/48613126321": [
 			{
-				"runId": 48371030375,
-				"number": 2635,
-				"title": "oxc port: support BigInt object keys",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
+				"runId": 48613126321,
+				"number": 23097,
+				"title": "[Flight] Cache a suspension in cache until it settles",
+				"workflow": "(Shared) Lint",
 				"status": "completed successfully",
-				"branch": "vercel-labs:wbinnssmith/react-compiler-bigint-object-keys"
+				"branch": "server-cache-suspension"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -865,5 +871,5 @@
 		]
 	},
 	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/48371030375"
+	"runPage": "/react/react/actions/runs/48613126321"
 }
