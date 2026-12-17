@@ -9,160 +9,172 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/48919307692": "run.html",
+		"/react/react/actions/runs/50018065511": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
 			{
-				"number": 38733,
-				"title": "Unwind interrupted fibers on throwException errors and panicOnRootError",
-				"author": "mattcosta7",
+				"number": 38802,
+				"title": "[shared] Chunk binaryToComparableString to avoid RangeError for large TypedArrays",
+				"author": "sivasaiboggu",
 				"state": "open"
 			},
 			{
-				"number": 38730,
-				"title": "[Fizz] Support cache during SSR",
+				"number": 38800,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"author": "dibyx",
+				"state": "open"
+			},
+			{
+				"number": 38796,
+				"title": "[Fiber] Report a renamed TracingMarker as incomplete",
 				"author": "acdlite",
 				"state": "open"
 			},
 			{
-				"number": 38729,
-				"title": "[compiler] Bail out when a function declaration follows the last reachable return",
-				"author": "m3tinbekar",
+				"number": 38795,
+				"title": "[Fiber] Report tracing marker progress and completion",
+				"author": "acdlite",
 				"state": "open"
 			},
 			{
-				"number": 38728,
-				"title": "[React] Add experimental createStore and use(store)",
+				"number": 38794,
+				"title": "[Fiber] Report named transitions to transition callbacks",
+				"author": "acdlite",
+				"state": "open"
+			},
+			{
+				"number": 38793,
+				"title": "[Fiber] Enable lane storage when Transition Tracing is enabled",
+				"author": "acdlite",
+				"state": "open"
+			},
+			{
+				"number": 38792,
+				"title": "[Fiber] Delete the Transition Tracing implementation",
+				"author": "acdlite",
+				"state": "open"
+			},
+			{
+				"number": 38791,
+				"title": "Bump semver from 7.3.7 to 7.8.6 in /compiler",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
+			},
+			{
+				"number": 38790,
+				"title": "[Fizz][Flight] Release the callbacks of a finished request",
+				"author": "bokeeeey",
+				"state": "open"
+			},
+			{
+				"number": 38784,
+				"title": "[react] Don't crash when React.lazy() returns a non-extensible thenable",
+				"author": "SlhwSR",
+				"state": "open"
+			},
+			{
+				"number": 38783,
+				"title": "[compiler] Handle shadowed undefined, NaN, and Infinity in codegen",
+				"author": "SlhwSR",
+				"state": "open"
+			},
+			{
+				"number": 38782,
+				"title": "[compiler] Resolve React exports for named and aliased imports from 'react'",
+				"author": "SlhwSR",
+				"state": "open"
+			},
+			{
+				"number": 38781,
+				"title": "Bump semver from 6.3.1 to 6.3.2 in /compiler/packages/react-forgive/server",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
+			},
+			{
+				"number": 38780,
+				"title": "Bump semver from 5.7.2 to 5.7.3 in /scripts/devtools",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
+			},
+			{
+				"number": 38774,
+				"title": "[suspense] Don't throttle siblings of a SuspenseList",
 				"author": "rickhanlonii",
 				"state": "open"
 			},
 			{
-				"number": 38727,
-				"title": "Bump thenify to 3.3.1 for GHSA-29xr-v42j-r956",
-				"author": "sonukapoor",
+				"number": 38771,
+				"title": "[compiler] Support computed keys in object destructuring",
+				"author": "highsoft-85",
 				"state": "open"
 			},
 			{
-				"number": 38725,
-				"title": "[React] Share the cache trie and move cache into the renderer",
-				"author": "acdlite",
+				"number": 38770,
+				"title": "[eslint-plugin-react-hooks] Make flat config examples compatible with earlier ESLint versions",
+				"author": "mohitkale",
 				"state": "open"
 			},
 			{
-				"number": 38724,
-				"title": "[Tests] Stop using unstable_getCacheForType in Suspense tests",
-				"author": "acdlite",
+				"number": 38768,
+				"title": "[compiler] Keep exports on gated functions referenced before declaration",
+				"author": "highsoft-85",
 				"state": "open"
 			},
 			{
-				"number": 38723,
-				"title": "[DevTools] Migrate off unstable_getCacheForType and unstable_useCacheRefresh",
-				"author": "acdlite",
+				"number": 38767,
+				"title": "[Reconciler] Defer creating Suspense and hydration errors until first use",
+				"author": "androidshu",
 				"state": "open"
 			},
 			{
-				"number": 38722,
-				"title": "[rust-compiler] Only treat direct forwardRef/memo arguments as components",
-				"author": "barryam3",
-				"state": "open"
-			},
-			{
-				"number": 38721,
-				"title": "[Flight] Prefix Windows file paths with file:// in fake stack frames",
-				"author": "kingjethro999",
-				"state": "open"
-			},
-			{
-				"number": 38720,
-				"title": "[Flight] Serialize nested Node Buffers as binary data",
-				"author": "kingjethro999",
-				"state": "open"
-			},
-			{
-				"number": 38715,
-				"title": "[compiler] Don't constant-propagate reads of module-level bindings",
+				"number": 38766,
+				"title": "[compiler] Allow Result combinators to change variants",
 				"author": "jasleenkaur-qed42",
 				"state": "open"
 			},
 			{
-				"number": 38714,
-				"title": "[compiler] Reference the global Symbol when a TS or Flow enum shadows it",
-				"author": "thegoddo",
+				"number": 38765,
+				"title": "[compiler] Avoid shadowing module bindings when renaming locals",
+				"author": "azizu06",
 				"state": "open"
 			},
 			{
-				"number": 38712,
-				"title": "[compiler] Model in-place Array mutators in the Array shape",
-				"author": "glhrmoura",
+				"number": 38762,
+				"title": "[eslint-plugin-react-hooks] Analyze dependency arrays wrapped in Type…",
+				"author": "durgaprasad-mr",
 				"state": "open"
 			},
 			{
-				"number": 38711,
-				"title": "[DevTools] Resolve root-relative sources against external source maps",
-				"author": "lingfeng1920",
+				"number": 38761,
+				"title": "fix(reconciler): preserve SSR Suspense fallback DOM when browser() boundary suspends on client",
+				"author": "manasiii404",
 				"state": "open"
 			},
 			{
-				"number": 38710,
-				"title": "[ci] Pin GitHub Actions to commit SHAs and add a workflow-autofix check",
-				"author": "fitzyracing1",
+				"number": 38760,
+				"title": "[Flight] Track stream abort callbacks on the request instead of the cache signal",
+				"author": "kassens",
 				"state": "open"
 			},
 			{
-				"number": 38708,
-				"title": "[Fiber] Hold lane storage for work that finishes in a later render",
-				"author": "acdlite",
-				"state": "open"
-			},
-			{
-				"number": 38707,
-				"title": "[Fiber] Add lane storage",
-				"author": "acdlite",
-				"state": "open"
-			},
-			{
-				"number": 38706,
-				"title": "[Flight] Cache a suspension in cache until it settles",
-				"author": "acdlite",
-				"state": "open"
-			},
-			{
-				"number": 38705,
-				"title": "[compiler] Track mutation of elements read with at, find, pop and Map.get",
-				"author": "spokodev",
-				"state": "open"
-			},
-			{
-				"number": 38703,
-				"title": "Move to AGENTS.md",
+				"number": 38758,
+				"title": "Test partial overrides of experimental flags",
 				"author": "rickhanlonii",
-				"state": "open"
-			},
-			{
-				"number": 38702,
-				"title": "[Fiber] Update Fragment refs when children are unchanged",
-				"author": "denk0403",
-				"state": "open"
-			},
-			{
-				"number": 38698,
-				"title": "[Fiber] Implement cache on the client",
-				"author": "acdlite",
-				"state": "open"
-			},
-			{
-				"number": 38697,
-				"title": "[Fiber] Delete the client cache experiment",
-				"author": "acdlite",
-				"state": "open"
-			},
-			{
-				"number": 38695,
-				"title": "[Fiber] Cache the parent context walk once per render",
-				"author": "ziagrosvenor",
 				"state": "open"
 			}
 		],
@@ -200,6 +212,69 @@
 			}
 		],
 		"/react/react/issues": [
+			{
+				"number": 38801,
+				"title": "taintUniqueValue throws RangeError for large TypedArray values",
+				"author": "amazon-yu",
+				"state": "open"
+			},
+			{
+				"number": 38798,
+				"title": "[Bug]: Selector attribute escaping misses carriage return and form feed, radio name with CR makes querySelectorAll throw",
+				"author": "amazon-yu"
+			},
+			{
+				"number": 38789,
+				"title": "Bug: [Fizz][Flight] A finished render keeps its callbacks and writtenObjects while async work from the render is pending",
+				"author": "bokeeeey",
+				"state": "open"
+			},
+			{
+				"number": 38764,
+				"title": "[Compiler Bug]:     Result combinators reject valid Ok-to-Err and Err-to-Ok chains",
+				"author": "durgaprasad-mr",
+				"state": "open",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
+			{
+				"number": 38763,
+				"title": "[Compiler Bug]: TypeScript function overloads (TSDeclareFunction) on components lead to invalid compiler output",
+				"author": "nickrobson",
+				"state": "open",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
+			{
+				"number": 38752,
+				"title": "[Compiler Bug]: Unexpected lack of memoization of callbacks returned from a custom hook",
+				"author": "antti5",
+				"state": "open",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
+			{
+				"number": 38745,
+				"title": "[DevTools Bug]: \"The children should not have changed if we pass in the same set.\" when a deleted keyed Server Component shares its key with one in a bailed out host",
+				"author": "ituzov"
+			},
+			{
+				"number": 38742,
+				"title": "[Compiler Bug]: Rust compiler drops the outlined JSX component when an attribute name is a reserved word (ReferenceError: _temp is not defined)",
+				"author": "R-Kiran-Raj",
+				"state": "open"
+			},
+			{
+				"number": 38735,
+				"title": "[DevTools Bug]: \"The children should not have changed if we pass in the same set.\" with an unkeyed Server Component next to a conditional sibling",
+				"author": "ituzov"
+			},
 			{
 				"number": 38732,
 				"title": "Bug: Fatal render error handling in throwAndUnwindWorkLoop and panicOnRootError leaks context stack across roots",
@@ -321,70 +396,6 @@
 				"labels": [
 					"Status: Unconfirmed"
 				]
-			},
-			{
-				"number": 38679,
-				"title": "[Compiler Bug]: Temporal.Now.* methods are not treated as impure during render",
-				"author": "kahlstrm",
-				"state": "open"
-			},
-			{
-				"number": 38672,
-				"title": "[Compiler Bug]: react-hooks/purity does not report crypto.randomUUID during render",
-				"author": "Tnalxmsk",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38654,
-				"title": "Bug: .claude/settings.json SessionStart hook reads .claude/instructions.md via relative path without $CLAUDE_PROJECT_DIR",
-				"author": "MicroMilo",
-				"state": "open"
-			},
-			{
-				"number": 38653,
-				"title": "Bug: Contradictory commit prefix rules between compiler/.claude/rules/commit-convention.md and compiler/.claude/skills/compiler-commit/SKILL.md for compiler/docs/rust-port/",
-				"author": "MicroMilo",
-				"state": "open"
-			},
-			{
-				"number": 38652,
-				"title": "Bug: compiler/.claude/rules/*.md use Cursor globs: frontmatter instead of Claude Code paths:",
-				"author": "MicroMilo",
-				"state": "open"
-			},
-			{
-				"number": 38646,
-				"title": "[Compiler Bug]: react-hooks/purity does not report URL.createObjectURL during render",
-				"author": "visvaya",
-				"state": "open"
-			},
-			{
-				"number": 38638,
-				"title": "Bug: Unauthenticated Remote Code Execution in React Flight regional server via the rsc-action header",
-				"author": "cyberanirbansolo",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38626,
-				"title": "Bug:",
-				"author": "sethakh293-spec",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38625,
-				"title": "Bug:",
-				"author": "sethakh293-spec",
-				"labels": [
-					"Status: Unconfirmed"
-				]
 			}
 		],
 		"/react/react/issues/10": [
@@ -409,40 +420,136 @@
 				"category": "Feedback"
 			},
 			{
-				"number": 78770,
-				"title": "CSRF Token Failure in App Router CredentialsProvider Returns 200 OK Without Calling authorize() or Providing Error",
-				"author": "jyotiprakash-55",
-				"category": "App Router"
+				"number": 103420,
+				"title": "Migrating to Turbopack: What's blocking you?",
+				"author": "bgw",
+				"category": "Feedback"
 			},
 			{
-				"number": 103133,
-				"title": "PageSignal: a locally run Next.js app that turns UX audit findings into tickets",
-				"author": "Behzad85",
+				"number": 60977,
+				"title": "Output: \"export\" with images optimization",
+				"author": "Antonytm",
+				"category": "Help"
+			},
+			{
+				"number": 45774,
+				"title": "How to have image fill width yet not be squished in height using next/image?",
+				"author": "lancejpollard",
+				"category": "Help"
+			},
+			{
+				"number": 103491,
+				"title": "Playwright starter for Next.js apps that sell a download via Stripe Checkout: phone tap, exact total, locked file (MIT)",
+				"author": "mattythebaddy",
 				"category": "Show and tell"
 			},
 			{
-				"number": 103268,
-				"title": "Native Go & Switchyard: 144 benchmark runs on Apple Silicon with Next.js 16.5.1",
-				"author": "nodemt",
+				"number": 16059,
+				"title": "Best way to have basePath as runtime variable",
+				"author": "apotdevin",
+				"category": "Help"
+			},
+			{
+				"number": 68595,
+				"title": "Next.js App Router: Client Component Data Fetching and Cookie Conundrum",
+				"author": "Abd-Alwahab",
+				"category": "App Router"
+			},
+			{
+				"number": 103432,
+				"title": "Open-source Next.js 16 App Router + Stripe prepaid credits starter (wallets, idempotent charges, refunds & ledger)",
+				"author": "allenling",
 				"category": "Show and tell"
 			},
 			{
-				"number": 83881,
-				"title": "Redirect causes content collapse (empty state) instead of showing a loader",
-				"author": "GlebKodrik",
-				"category": "App Router"
+				"number": 83036,
+				"title": "What is your process for database design and performance optimization, especially for applications expected to scale?",
+				"author": "Asna08",
+				"category": "Help"
 			},
 			{
-				"number": 79032,
-				"title": "Soft navigation on static route isn't incrementally renderer",
-				"author": "lmatteis",
-				"category": "App Router"
+				"number": 81303,
+				"title": "How to show a loading state inside a TanStack created DataTable while awaiting data in an async Server Component?",
+				"author": "nischalmainali21",
+				"category": "Help"
 			},
 			{
-				"number": 88478,
-				"title": "Authentication layer.",
-				"author": "Sulekha-H",
-				"category": "App Router"
+				"number": 10640,
+				"title": "Companies / Sites using Next.js",
+				"author": "timneutkens",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103426,
+				"title": "With cacheComponents=true what is the correct way to opt out of caching layouts due to dynamic CSP nonce?",
+				"author": "Svish",
+				"category": "Help"
+			},
+			{
+				"number": 96654,
+				"title": "Question: Is there a supported way to remove or minimize the __next_f payload in the App Router?",
+				"author": "Mern-Stack-666",
+				"category": "Help"
+			},
+			{
+				"number": 17641,
+				"title": "docker image with NEXT_PUBLIC_ env variables",
+				"author": "firefart",
+				"category": "Help"
+			},
+			{
+				"number": 103420,
+				"title": "Migrating to Turbopack: What's blocking you?",
+				"author": "bgw",
+				"category": "Feedback"
+			},
+			{
+				"number": 86209,
+				"title": "Runtime environment variables not respected in API routes after upgrading to Next.js 16",
+				"author": "acasamassimacrif",
+				"category": "Help"
+			},
+			{
+				"number": 103296,
+				"title": "img-upload-kit: Drop-in App Router image uploads with Sharp AVIF/WebP, BlurHash/LQIP & S3/R2/Supabase",
+				"author": "MoElsherbiny",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103374,
+				"title": "Ship license files for the packages ncc bundles into next/dist/compiled",
+				"author": "bluezery",
+				"category": "Ideas"
+			},
+			{
+				"number": 103246,
+				"title": "Cache Component usage with downstream APIs requiring authentication. New feature to set the cache key?",
+				"author": "ryanoglesby08",
+				"category": "Ideas"
+			},
+			{
+				"number": 58022,
+				"title": "How can I stop Next.js from messing with my tsconfig?",
+				"author": "wereHamster",
+				"category": "Help"
+			},
+			{
+				"number": 103352,
+				"title": "Zero-dependency MIT Python CLI to audit Next.js robots.txt AI crawlers & llms.txt in CI",
+				"author": "Pocketaigc",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103290,
+				"title": "Direct video uploads in the App Router: what to show after 100%",
+				"author": "RivierGrullon",
+				"category": "Show and tell"
+			},
+			{
+				"number": 79252,
+				"title": "Is there a simple way to issue JWT tokens when writing API interfaces for NextJS? And is it more convenient to verify JWT tokens and roles?",
+				"author": "bbhxwl",
+				"category": "Help"
 			},
 			{
 				"number": 103262,
@@ -451,112 +558,22 @@
 				"category": "Ideas"
 			},
 			{
-				"number": 79474,
-				"title": "RTK Query + Redux + Next.js 15 Authentication Flow Issue (Session Hydration Delay)",
-				"author": "jsdev-robin",
+				"number": 103133,
+				"title": "PageSignal: a locally run Next.js app that turns UX audit findings into tickets",
+				"author": "Behzad85",
+				"category": "Show and tell"
+			},
+			{
+				"number": 93458,
+				"title": "Missing App Router Examples in Next.js Learn SEO Course",
+				"author": "abhishekmardiya",
 				"category": "App Router"
 			},
 			{
-				"number": 103257,
-				"title": "Internal panic outside the per-task panic boundary",
-				"author": "shiridev1993",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 83601,
-				"title": "Unable to Configure Email Setup for digital-signaturecertificate.com on Vercel",
-				"author": "balarajubhighermatrix-ui",
-				"category": "Help"
-			},
-			{
-				"number": 103246,
-				"title": "Cache Component usage with downstream APIs requiring authentication. New feature to set the cache key?",
-				"author": "ryanoglesby08",
-				"category": "App Router"
-			},
-			{
-				"number": 103244,
-				"title": "PR #99304",
-				"author": "xaytow",
-				"category": "Triage"
-			},
-			{
-				"number": 53063,
-				"title": "Implementing a light/dark mode toggle with app router + RSC",
-				"author": "altano",
-				"category": "App Router"
-			},
-			{
-				"number": 79476,
-				"title": "Back browser button strange behavior",
-				"author": "StadnykYura",
-				"category": "App Router"
-			},
-			{
-				"number": 83633,
-				"title": "If I were to render on both the server and client sides and encapsulate a POST request, I would need to obtain the token from the cookie and submit it. Do I need to encapsulate two methods? Is there a better case to handle requests from both the client and server",
-				"author": "bbhxwl",
-				"category": "App Router"
-			},
-			{
-				"number": 83214,
-				"title": "Inconsistent _rsc Query Parameters Across Next.js App Router Pods (Kubernetes)",
-				"author": "navata",
-				"category": "App Router"
-			},
-			{
-				"number": 83873,
-				"title": "Navigation performance under weak network conditions in App Router (RSC)",
-				"author": "DuongPham-dev",
-				"category": "App Router"
-			},
-			{
-				"number": 84234,
-				"title": "Slower OG generation after upgrading Next (15.1.4 → 15.5.3) and React (19.0.0 → 19.1.1)",
-				"author": "Kacper-Arendt",
-				"category": "App Router"
-			},
-			{
-				"number": 84455,
-				"title": "Catch-all as a fallback in app router",
-				"author": "jackhugh",
-				"category": "App Router"
-			},
-			{
-				"number": 83668,
-				"title": "Using Path-Scoped Cookies with Server Actions",
-				"author": "RaeesBhatti",
-				"category": "App Router"
-			},
-			{
-				"number": 79614,
-				"title": "Is middleware an appropriate place to be refreshing JWT token cookies from external backend API?",
-				"author": "tyaan",
-				"category": "App Router"
-			},
-			{
-				"number": 78923,
-				"title": "High CLS caused by Next.js router navigation due to layout shift between short and long pages",
-				"author": "yanghoxom",
-				"category": "App Router"
-			},
-			{
-				"number": 79031,
-				"title": "Excluding certain app router pages from a build",
-				"author": "rustyx",
-				"category": "App Router"
-			},
-			{
-				"number": 78846,
-				"title": "Caching common data across pages at SSG build time",
-				"author": "nwatab",
-				"category": "App Router"
-			},
-			{
-				"number": 80107,
-				"title": "Vary header CDN issues",
-				"author": "6TELOIV",
-				"category": "App Router"
+				"number": 103286,
+				"title": "Backport React #35518 (useId mismatch after hydration replay) to the React bundled in Next 15.5.x",
+				"author": "paskaromantechmagic",
+				"category": "Ideas"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -569,391 +586,207 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 23515,
-				"runId": 49020511695,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20877,
-				"runId": 49020313813,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23514,
-				"runId": 49014321608,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20876,
-				"runId": 49014124682,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 7224,
-				"runId": 49012087100,
+				"number": 7529,
+				"runId": 50038703507,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7223,
-				"runId": 49012070220,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 23513,
-				"runId": 49008457392,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20875,
-				"runId": 49008185912,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 2497,
-				"runId": 49007192357,
-				"title": "(Shared) Cleanup Stale Branch Caches",
-				"workflow": "(Shared) Cleanup Stale Branch Caches",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23512,
-				"runId": 49001891620,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20874,
-				"runId": 49001714596,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23511,
-				"runId": 48995946664,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20873,
-				"runId": 48995715103,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23510,
-				"runId": 48989632095,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20872,
-				"runId": 48989432382,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 7222,
-				"runId": 48986000732,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 23236,
-				"runId": 48985209072,
-				"title": "[compiler] Bail out when a function declaration follows the last reachable return",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "m3tinbekar:compiler-todo-fn-decl-after-return"
-			},
-			{
-				"number": 9321,
-				"runId": 48985209070,
-				"title": "[compiler] Bail out when a function declaration follows the last reachable return",
-				"workflow": "(Compiler) Playground",
-				"status": "requires action with the application",
-				"branch": "m3tinbekar:compiler-todo-fn-decl-after-return"
-			},
-			{
-				"number": 9325,
-				"runId": 48985209039,
-				"title": "[compiler] Bail out when a function declaration follows the last reachable return",
-				"workflow": "(Compiler) TypeScript",
-				"status": "requires action with the application",
-				"branch": "m3tinbekar:compiler-todo-fn-decl-after-return"
-			},
-			{
-				"number": 1584,
-				"runId": 48985208918,
-				"title": "[compiler] Bail out when a function declaration follows the last reachable return",
-				"workflow": "React Compiler (Rust)",
-				"status": "requires action with the application",
-				"branch": "m3tinbekar:compiler-todo-fn-decl-after-return"
-			},
-			{
-				"number": 23509,
-				"runId": 48983748147,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20871,
-				"runId": 48983553224,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23508,
-				"runId": 48978069882,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 20870,
-				"runId": 48977876042,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23507,
-				"runId": 48972940124,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			}
-		],
-		"/react/react/actions?page=3": [
-			{
-				"number": 3646,
-				"runId": 48921395810,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 3645,
-				"runId": 48921394375,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 3644,
-				"runId": 48921392861,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 3643,
-				"runId": 48921391036,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 3642,
-				"runId": 48921389481,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 3641,
-				"runId": 48921387716,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 3640,
-				"runId": 48921386037,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 663,
-				"runId": 48921384886,
-				"title": "(DevTools) Discord Notify",
-				"workflow": "(DevTools) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 7218,
-				"runId": 48919912348,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7217,
-				"runId": 48919718216,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7216,
-				"runId": 48919698568,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7215,
-				"runId": 48919680585,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7214,
-				"runId": 48919680392,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7213,
-				"runId": 48919635934,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7212,
-				"runId": 48919608729,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7211,
-				"runId": 48919596191,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7210,
-				"runId": 48919311103,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 3639,
-				"runId": 48919308504,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 16961,
-				"runId": 48919307692,
-				"title": "Unwind interrupted fibers on throwException errors and panicOnRootError",
+				"number": 17124,
+				"runId": 50038696909,
+				"title": "[shared] Chunk binaryToComparableString to avoid RangeError for large TypedArrays",
 				"workflow": "(Runtime) Build and Test",
-				"status": "completed successfully",
-				"branch": "mattcosta7:mattcosta7-fix-fatal-unwind-context-leak"
+				"status": "requires action with the application",
+				"branch": "sivasaiboggu:fix/38801-binary-to-comparable-string-chunks"
 			},
 			{
-				"number": 23235,
-				"runId": 48919307664,
-				"title": "Unwind interrupted fibers on throwException errors and panicOnRootError",
+				"number": 23426,
+				"runId": 50038696791,
+				"title": "[shared] Chunk binaryToComparableString to avoid RangeError for large TypedArrays",
 				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "mattcosta7:mattcosta7-fix-fatal-unwind-context-leak"
+				"status": "requires action with the application",
+				"branch": "sivasaiboggu:fix/38801-binary-to-comparable-string-chunks"
 			},
 			{
-				"number": 13328,
-				"runId": 48919307609,
-				"title": "Unwind interrupted fibers on throwException errors and panicOnRootError",
+				"number": 13486,
+				"runId": 50038696772,
+				"title": "[shared] Chunk binaryToComparableString to avoid RangeError for large TypedArrays",
 				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "completed successfully",
-				"branch": "mattcosta7:mattcosta7-fix-fatal-unwind-context-leak"
+				"status": "requires action with the application",
+				"branch": "sivasaiboggu:fix/38801-binary-to-comparable-string-chunks"
 			},
 			{
-				"number": 5886,
-				"runId": 48919307441,
+				"number": 5940,
+				"runId": 50038696263,
 				"title": "(Shared) Label Core Team PRs",
 				"workflow": "(Shared) Label Core Team PRs",
 				"status": "failed at startup"
 			},
 			{
-				"number": 7209,
-				"runId": 48919196226,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 3688,
+				"runId": 50038694659,
+				"title": "(Runtime) Discord Notify",
+				"workflow": "(Runtime) Discord Notify",
+				"status": "failed at startup"
 			},
 			{
-				"number": 7208,
-				"runId": 48919193474,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 23633,
+				"runId": 50038638477,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
 			},
 			{
-				"number": 7207,
-				"runId": 48919193247,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 20988,
+				"runId": 50038349204,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 23632,
+				"runId": 50027985988,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 20987,
+				"runId": 50027704755,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 2673,
+				"runId": 50019474482,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "(Shared) Cleanup Merged Branch Caches",
+				"status": "requires action with the application",
+				"branch": "dibyx:fix/compiler-module-local-const-prop"
+			},
+			{
+				"number": 1622,
+				"runId": 50019175493,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
+			},
+			{
+				"number": 9359,
+				"runId": 50019175484,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
+			},
+			{
+				"number": 23425,
+				"runId": 50019175431,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
+			},
+			{
+				"number": 9363,
+				"runId": 50019175360,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
+			},
+			{
+				"number": 5939,
+				"runId": 50019170961,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 1396,
+				"runId": 50019168683,
+				"title": "(Compiler) Discord Notify",
+				"workflow": "(Compiler) Discord Notify",
+				"status": "failed at startup"
+			},
+			{
+				"number": 9362,
+				"runId": 50018065511,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "(Compiler) TypeScript",
+				"status": "failed",
+				"branch": "dibyx:fix/compiler-module-local-const-prop"
+			},
+			{
+				"number": 1621,
+				"runId": 50018065436,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "React Compiler (Rust)",
+				"status": "failed",
+				"branch": "dibyx:fix/compiler-module-local-const-prop"
+			},
+			{
+				"number": 23424,
+				"runId": 50018065418,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "(Shared) Lint",
+				"status": "failed",
+				"branch": "dibyx:fix/compiler-module-local-const-prop"
+			},
+			{
+				"number": 9358,
+				"runId": 50018065356,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "(Compiler) Playground",
+				"status": "failed",
+				"branch": "dibyx:fix/compiler-module-local-const-prop"
+			},
+			{
+				"number": 5938,
+				"runId": 50018060794,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 1395,
+				"runId": 50018058557,
+				"title": "(Compiler) Discord Notify",
+				"workflow": "(Compiler) Discord Notify",
+				"status": "failed at startup"
+			},
+			{
+				"number": 23631,
+				"runId": 50017376744,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 20986,
+				"runId": 50017070172,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
 			}
 		],
-		"/react/react/actions/runs/48919307692": [
+		"/react/react/actions/runs/50018065511": [
 			{
-				"runId": 48919307692,
-				"number": 16961,
-				"title": "Unwind interrupted fibers on throwException errors and panicOnRootError",
-				"workflow": "(Runtime) Build and Test",
-				"status": "completed successfully",
-				"branch": "mattcosta7:mattcosta7-fix-fatal-unwind-context-leak"
+				"runId": 50018065511,
+				"number": 9362,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "(Compiler) TypeScript",
+				"status": "failed",
+				"branch": "dibyx:fix/compiler-module-local-const-prop"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -1041,6 +874,6 @@
 			}
 		]
 	},
-	"runListPage": "/react/react/actions?page=3",
-	"runPage": "/react/react/actions/runs/48919307692"
+	"runListPage": "/react/react/actions",
+	"runPage": "/react/react/actions/runs/50018065511"
 }
