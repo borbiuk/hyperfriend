@@ -9,12 +9,132 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/50283552704": "run.html",
+		"/react/react/actions/runs/50476739629": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
+			{
+				"number": 38853,
+				"title": "[DOM] Remove legacy composition event emulation",
+				"author": "kurtextrem",
+				"state": "open"
+			},
+			{
+				"number": 38852,
+				"title": "[DOM] Remove the IE selectionchange ordering workaround",
+				"author": "kurtextrem",
+				"state": "open"
+			},
+			{
+				"number": 38851,
+				"title": "[DOM] Remove the IE8 and IE9 input event polyfill",
+				"author": "kurtextrem",
+				"state": "open"
+			},
+			{
+				"number": 38850,
+				"title": "[Flight] Make temporary reference error messages environment-neutral",
+				"author": "BilalAtique",
+				"state": "open"
+			},
+			{
+				"number": 38848,
+				"title": "[eslint-plugin-react-hooks] Analyze dependency arrays wrapped in TypeScript satisfies",
+				"author": "durgaprasad-mr",
+				"state": "open"
+			},
+			{
+				"number": 38847,
+				"title": "[shared] Fix binaryToComparableString for large buffers",
+				"author": "durgaprasad-mr",
+				"state": "open"
+			},
+			{
+				"number": 38841,
+				"title": "[Fiber] Fix Fragment ref listeners reaching content added to a hidden Activity",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38839,
+				"title": "[Flight] Keep the waits between groups in a link-cut tree",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38838,
+				"title": "[Flight] Fix hang on a Server Function bound to its model",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38836,
+				"title": "[Flight] Use waitForReference for halted rows",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38835,
+				"title": "[Flight] Leave out Error.cause in DEV until it has loaded",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38834,
+				"title": "[Flight] Fix hang when a Server Function module throws",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38833,
+				"title": "[Flight] Call then callbacks in a microtask",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38832,
+				"title": "[Flight] Extract helpers for initializing chunks",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38830,
+				"title": "[DOM] Add test for typing in a controlled input while a View Transition starts",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38829,
+				"title": "[Fiber] Add tests for render phase updates applied after a skipped update",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38828,
+				"title": "[Fiber] Fix update applied to an older state after a render adjusted the state",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38826,
+				"title": "[Fiber] Fix update that changed nothing causing another render later",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38825,
+				"title": "[Fiber] Fix ViewTransition updating when a portal inside it is removed",
+				"author": "gaearon",
+				"state": "open"
+			},
+			{
+				"number": 38821,
+				"title": "[Fiber] Fix ViewTransition in a hidden Activity starting a View Transition",
+				"author": "gaearon",
+				"state": "open"
+			},
 			{
 				"number": 38820,
 				"title": "[Fizz] Buffer the writes of the Bun build to its destination",
@@ -48,130 +168,6 @@
 				"title": "vt inert/3 gesture hidden activity",
 				"author": "acdlite",
 				"state": "draft"
-			},
-			{
-				"number": 38812,
-				"title": "[Fizz] Treat nested ViewTransitions that can't name as fragments",
-				"author": "acdlite",
-				"state": "draft"
-			},
-			{
-				"number": 38811,
-				"title": "[Fiber] Update ViewTransition names through nested boundaries that can't name",
-				"author": "acdlite",
-				"state": "draft"
-			},
-			{
-				"number": 38810,
-				"title": "vt inert/0 gesture restore offscreen",
-				"author": "acdlite",
-				"state": "draft"
-			},
-			{
-				"number": 38809,
-				"title": "[compiler] Keep the incoming value of a scope dependency that the scope reassigns",
-				"author": "spokodev",
-				"state": "open"
-			},
-			{
-				"number": 38807,
-				"title": "[DevTools] Preserve Symbol values in string-substituted warnings and errors",
-				"author": "cowdedroyal",
-				"state": "draft"
-			},
-			{
-				"number": 38806,
-				"title": "[Test] Urgent navigation in popstate shouldn't wait for an async action",
-				"author": "rickhanlonii",
-				"state": "open"
-			},
-			{
-				"number": 38805,
-				"title": "[DevTools] Show the DataView byte length in Inspector previews",
-				"author": "cowdedroyal",
-				"state": "draft"
-			},
-			{
-				"number": 38803,
-				"title": "[react-dom] Escape carriage return and form feed in selector attribute values",
-				"author": "sivasaiboggu",
-				"state": "open"
-			},
-			{
-				"number": 38802,
-				"title": "[shared] Chunk binaryToComparableString to avoid RangeError for large TypedArrays",
-				"author": "sivasaiboggu",
-				"state": "open"
-			},
-			{
-				"number": 38800,
-				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
-				"author": "dibyx",
-				"state": "open"
-			},
-			{
-				"number": 38796,
-				"title": "[Fiber] Report a renamed TracingMarker as incomplete",
-				"author": "acdlite",
-				"state": "open"
-			},
-			{
-				"number": 38795,
-				"title": "[Fiber] Report tracing marker progress and completion",
-				"author": "acdlite",
-				"state": "open"
-			},
-			{
-				"number": 38794,
-				"title": "[Fiber] Report named transitions to transition callbacks",
-				"author": "acdlite",
-				"state": "open"
-			},
-			{
-				"number": 38793,
-				"title": "[Fiber] Enable lane storage when Transition Tracing is enabled",
-				"author": "acdlite",
-				"state": "open"
-			},
-			{
-				"number": 38792,
-				"title": "[Fiber] Delete the Transition Tracing implementation",
-				"author": "acdlite",
-				"state": "open"
-			},
-			{
-				"number": 38791,
-				"title": "Bump semver from 7.3.7 to 7.8.6 in /compiler",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 38790,
-				"title": "[Fizz][Flight] Release the callbacks of a finished request",
-				"author": "bokeeeey",
-				"state": "open"
-			},
-			{
-				"number": 38784,
-				"title": "[react] Don't crash when React.lazy() returns a non-extensible thenable",
-				"author": "SlhwSR",
-				"state": "open"
-			},
-			{
-				"number": 38783,
-				"title": "[compiler] Handle shadowed undefined, NaN, and Infinity in codegen",
-				"author": "SlhwSR",
-				"state": "open"
-			},
-			{
-				"number": 38782,
-				"title": "[compiler] Resolve React exports for named and aliased imports from 'react'",
-				"author": "SlhwSR",
-				"state": "open"
 			}
 		],
 		"/react/react/pull/9713": [
@@ -209,6 +205,16 @@
 		],
 		"/react/react/issues": [
 			{
+				"number": 38844,
+				"title": "[Compiler Bug]: Closures in a component or hook defined inside another function are outlined to module scope but still reference that function's variables (ReferenceError)",
+				"author": "barryam3"
+			},
+			{
+				"number": 38827,
+				"title": "wwjd.wwyd.wdid@gmail.com",
+				"author": "wwjdwwydwdid-pixel"
+			},
+			{
 				"number": 38817,
 				"title": "Bug: renderToPipeableStream from the Bun build of react-dom/server writes every chunk to the destination unbuffered",
 				"author": "fdumay",
@@ -221,18 +227,6 @@
 				"number": 38808,
 				"title": "[Compiler Bug]: Stale output when a memoized block reassigns a variable it depends on",
 				"author": "spokodev",
-				"state": "open"
-			},
-			{
-				"number": 38801,
-				"title": "taintUniqueValue throws RangeError for large TypedArray values",
-				"author": "amazon-yu",
-				"state": "open"
-			},
-			{
-				"number": 38798,
-				"title": "[Bug]: Selector attribute escaping misses carriage return and form feed, radio name with CR makes querySelectorAll throw",
-				"author": "amazon-yu",
 				"state": "open"
 			},
 			{
@@ -414,9 +408,123 @@
 				"category": "Feedback"
 			},
 			{
-				"number": 96654,
-				"title": "Question: Is there a supported way to remove or minimize the __next_f payload in the App Router?",
-				"author": "Mern-Stack-666",
+				"number": 103619,
+				"title": "Sharing a calculator preset without sharing private inputs on a static App Router page",
+				"author": "MindiAgent",
+				"category": "Show and tell"
+			},
+			{
+				"number": 87411,
+				"title": "fatal error , when try to connect mongoose ,",
+				"author": "Anuppaul",
+				"category": "App Router"
+			},
+			{
+				"number": 103621,
+				"title": "Run bun check instead of tsc for the type check in next build under Bun",
+				"author": "joesaunderson",
+				"category": "Ideas"
+			},
+			{
+				"number": 84370,
+				"title": "Navigation takes a few second up to a minute in production builds",
+				"author": "RemcoSmitsDev",
+				"category": "Help"
+			},
+			{
+				"number": 83030,
+				"title": "Trouble using ?react query(resourceQuery) with SVGR in Turbopack (Next.js 15.5.0)",
+				"author": "GlebKodrik",
+				"category": "Help"
+			},
+			{
+				"number": 85609,
+				"title": "My next version is 12, how can I solve the SSRF security issues fixed by next versions in v14.2.32 and v15.4.7",
+				"author": "boliangleung",
+				"category": "Help"
+			},
+			{
+				"number": 85725,
+				"title": "Extended Logging",
+				"author": "GitMilchi",
+				"category": "Help"
+			},
+			{
+				"number": 87444,
+				"title": "Adding Custom Attributes From Request to HTTP Spans",
+				"author": "Edwardcg17",
+				"category": "Help"
+			},
+			{
+				"number": 83154,
+				"title": "How do you enable source maps for third-party libraries in NextJS?",
+				"author": "brutt-dev",
+				"category": "Help"
+			},
+			{
+				"number": 84595,
+				"title": "How to use SVG sprite with Turbopack?",
+				"author": "VitaliyPotapov",
+				"category": "Help"
+			},
+			{
+				"number": 81024,
+				"title": "Building Extremely Large Static Site in Pieces",
+				"author": "HasancanCakicioglu",
+				"category": "Help"
+			},
+			{
+				"number": 81237,
+				"title": "How to create an \"always dynamic component\" (client and server)",
+				"author": "verheyenkoen",
+				"category": "Help"
+			},
+			{
+				"number": 85437,
+				"title": "[HELP] How did you implement this with JWT-protected APIs?",
+				"author": "akashennn",
+				"category": "Help"
+			},
+			{
+				"number": 10655,
+				"title": "How to eliminate dead code with Next.js 9?",
+				"author": "orszaczky",
+				"category": "Help"
+			},
+			{
+				"number": 103609,
+				"title": "Two DXF checks in the App Router: keeping a failed design separate from a failed request",
+				"author": "tjwnsdhfz",
+				"category": "Show and tell"
+			},
+			{
+				"number": 88565,
+				"title": "Better understanding OTEL traces - client waiting time, throughput?",
+				"author": "switz",
+				"category": "App Router"
+			},
+			{
+				"number": 103580,
+				"title": "AppRouter-Server Actions Runtime allowed origins",
+				"author": "manni497",
+				"category": "App Router"
+			},
+			{
+				"number": 80649,
+				"title": "Next.js v15.3.3 Node.js v18.18.0 On Windows, and you're facing EMFILE / EPERM errors during build. this while creating build of next js project",
+				"author": "aatif007",
+				"category": "Help"
+			},
+			{
+				"number": 103556,
+				"title": "I built a free IQ test and brain training platform with Next.js and Supabase",
+				"author": "lomakinigor96-alt",
+				"category": "Show and tell"
+			},
+			{
+				"number": 56336,
+				"title": "How to use the experimental testmode?",
+				"author": "lucgagan",
 				"category": "Help"
 			},
 			{
@@ -426,9 +534,9 @@
 				"category": "Help"
 			},
 			{
-				"number": 80649,
-				"title": "Next.js v15.3.3 Node.js v18.18.0 On Windows, and you're facing EMFILE / EPERM errors during build. this while creating build of next js project",
-				"author": "aatif007",
+				"number": 96654,
+				"title": "Question: Is there a supported way to remove or minimize the __next_f payload in the App Router?",
+				"author": "Mern-Stack-666",
 				"category": "Help"
 			},
 			{
@@ -436,12 +544,6 @@
 				"title": "Why is Turbopack bundle size so FREAKING HUGE?? 4.6x larger than Webpack",
 				"author": "billnye2",
 				"category": "Help"
-			},
-			{
-				"number": 103556,
-				"title": "I built a free IQ test and brain training platform with Next.js and Supabase",
-				"author": "lomakinigor96-alt",
-				"category": "Show and tell"
 			},
 			{
 				"number": 103550,
@@ -454,114 +556,6 @@
 				"title": "Migrating to Turbopack: What's blocking you?",
 				"author": "bgw",
 				"category": "Feedback"
-			},
-			{
-				"number": 82838,
-				"title": "Cache components and generateStaticParams won't cache other params",
-				"author": "cornedor",
-				"category": "App Router"
-			},
-			{
-				"number": 100787,
-				"title": "Upgrading from Next.js 15 to 16: what's blocking you?",
-				"author": "icyJoseph",
-				"category": "Feedback"
-			},
-			{
-				"number": 60977,
-				"title": "Output: \"export\" with images optimization",
-				"author": "Antonytm",
-				"category": "Help"
-			},
-			{
-				"number": 45774,
-				"title": "How to have image fill width yet not be squished in height using next/image?",
-				"author": "lancejpollard",
-				"category": "Help"
-			},
-			{
-				"number": 103491,
-				"title": "Playwright starter for Next.js apps that sell a download via Stripe Checkout: phone tap, exact total, locked file (MIT)",
-				"author": "mattythebaddy",
-				"category": "Show and tell"
-			},
-			{
-				"number": 16059,
-				"title": "Best way to have basePath as runtime variable",
-				"author": "apotdevin",
-				"category": "Help"
-			},
-			{
-				"number": 68595,
-				"title": "Next.js App Router: Client Component Data Fetching and Cookie Conundrum",
-				"author": "Abd-Alwahab",
-				"category": "App Router"
-			},
-			{
-				"number": 103432,
-				"title": "Open-source Next.js 16 App Router + Stripe prepaid credits starter (wallets, idempotent charges, refunds & ledger)",
-				"author": "allenling",
-				"category": "Show and tell"
-			},
-			{
-				"number": 83036,
-				"title": "What is your process for database design and performance optimization, especially for applications expected to scale?",
-				"author": "Asna08",
-				"category": "Help"
-			},
-			{
-				"number": 81303,
-				"title": "How to show a loading state inside a TanStack created DataTable while awaiting data in an async Server Component?",
-				"author": "nischalmainali21",
-				"category": "Help"
-			},
-			{
-				"number": 10640,
-				"title": "Companies / Sites using Next.js",
-				"author": "timneutkens",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103426,
-				"title": "With cacheComponents=true what is the correct way to opt out of caching layouts due to dynamic CSP nonce?",
-				"author": "Svish",
-				"category": "Help"
-			},
-			{
-				"number": 17641,
-				"title": "docker image with NEXT_PUBLIC_ env variables",
-				"author": "firefart",
-				"category": "Help"
-			},
-			{
-				"number": 86209,
-				"title": "Runtime environment variables not respected in API routes after upgrading to Next.js 16",
-				"author": "acasamassimacrif",
-				"category": "Help"
-			},
-			{
-				"number": 103296,
-				"title": "img-upload-kit: Drop-in App Router image uploads with Sharp AVIF/WebP, BlurHash/LQIP & S3/R2/Supabase",
-				"author": "MoElsherbiny",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103374,
-				"title": "Ship license files for the packages ncc bundles into next/dist/compiled",
-				"author": "bluezery",
-				"category": "Ideas"
-			},
-			{
-				"number": 103246,
-				"title": "Cache Component usage with downstream APIs requiring authentication. New feature to set the cache key?",
-				"author": "ryanoglesby08",
-				"category": "Ideas"
-			},
-			{
-				"number": 58022,
-				"title": "How can I stop Next.js from messing with my tsconfig?",
-				"author": "wereHamster",
-				"category": "Help"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -574,195 +568,195 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 7797,
-				"runId": 50284860320,
+				"number": 9094,
+				"runId": 50478149481,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "queued"
+			},
+			{
+				"number": 9093,
+				"runId": 50478144229,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "queued"
+			},
+			{
+				"number": 9092,
+				"runId": 50478124676,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "queued"
+			},
+			{
+				"number": 9091,
+				"runId": 50477179854,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7796,
-				"runId": 50284845415,
+				"number": 9090,
+				"runId": 50476858574,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7795,
-				"runId": 50284822751,
+				"number": 9089,
+				"runId": 50476768764,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7794,
-				"runId": 50284793338,
+				"number": 9088,
+				"runId": 50476766863,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7793,
-				"runId": 50284655677,
+				"number": 9087,
+				"runId": 50476766214,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7792,
-				"runId": 50284597609,
+				"number": 9086,
+				"runId": 50476765006,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7791,
-				"runId": 50284592541,
+				"number": 9085,
+				"runId": 50476763814,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7790,
-				"runId": 50284587676,
+				"number": 9084,
+				"runId": 50476742178,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7789,
-				"runId": 50284550792,
+				"number": 9083,
+				"runId": 50476742060,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7788,
-				"runId": 50284511004,
+				"number": 9082,
+				"runId": 50476741605,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7787,
-				"runId": 50283889800,
+				"number": 9081,
+				"runId": 50476741494,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 7786,
-				"runId": 50283754193,
+				"number": 9080,
+				"runId": 50476739896,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 2675,
-				"runId": 50283552704,
-				"title": "[Fiber] Fix ViewTransition updating when a gesture hides an Activity with a nested ViewTransition",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
-				"status": "completed successfully",
-				"branch": "gaearon-fix-65"
-			},
-			{
-				"number": 7785,
-				"runId": 50283375225,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7784,
-				"runId": 50283368218,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7783,
-				"runId": 50283320052,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 23567,
-				"runId": 50283314150,
-				"title": "[Fiber] Fix Suspense fallback shown inside an Activity revealed during an action",
+				"number": 24223,
+				"runId": 50476739629,
+				"title": "[Flight] Fix items of an async iterable written with the keys of the Server Component",
 				"workflow": "(Shared) Lint",
 				"status": "completed successfully",
-				"branch": "gaearon-fix-63"
+				"branch": "gaearon-flight-fix-4"
 			},
 			{
-				"number": 17256,
-				"runId": 50283314132,
-				"title": "[Fiber] Fix Suspense fallback shown inside an Activity revealed during an action",
+				"number": 17907,
+				"runId": 50476739606,
+				"title": "[Flight] Fix items of an async iterable written with the keys of the Server Component",
 				"workflow": "(Runtime) Build and Test",
 				"status": "currently running",
-				"branch": "gaearon-fix-63"
+				"branch": "gaearon-flight-fix-4"
 			},
 			{
-				"number": 13618,
-				"runId": 50283314091,
-				"title": "[Fiber] Fix Suspense fallback shown inside an Activity revealed during an action",
+				"number": 14269,
+				"runId": 50476739596,
+				"title": "[Flight] Fix items of an async iterable written with the keys of the Server Component",
 				"workflow": "(Runtime) ESLint Plugin E2E",
 				"status": "completed successfully",
-				"branch": "gaearon-fix-63"
+				"branch": "gaearon-flight-fix-4"
 			},
 			{
-				"number": 7782,
-				"runId": 50283281091,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 14268,
+				"runId": 50476738948,
+				"title": "[Flight] Fuzz replies, with temporary references",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "gaearon-flight-16-fuzz-replies"
 			},
 			{
-				"number": 7781,
-				"runId": 50283252720,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7780,
-				"runId": 50283234162,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 7779,
-				"runId": 50283231600,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 17255,
-				"runId": 50283229121,
-				"title": "[Fiber] Fix form submitted before hydration lost in a hidden Activity",
+				"number": 17906,
+				"runId": 50476738934,
+				"title": "[Flight] Fuzz replies, with temporary references",
 				"workflow": "(Runtime) Build and Test",
-				"status": "currently running",
-				"branch": "gaearon-fix-53"
+				"status": "queued",
+				"branch": "gaearon-flight-16-fuzz-replies"
 			},
 			{
-				"number": 13617,
-				"runId": 50283229071,
-				"title": "[Fiber] Fix form submitted before hydration lost in a hidden Activity",
-				"workflow": "(Runtime) ESLint Plugin E2E",
+				"number": 24222,
+				"runId": 50476738924,
+				"title": "[Flight] Fuzz replies, with temporary references",
+				"workflow": "(Shared) Lint",
 				"status": "completed successfully",
-				"branch": "gaearon-fix-53"
+				"branch": "gaearon-flight-16-fuzz-replies"
+			},
+			{
+				"number": 9079,
+				"runId": 50476738423,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 9078,
+				"runId": 50476738280,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 9077,
+				"runId": 50476736768,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 9076,
+				"runId": 50476736557,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "cancelled"
 			}
 		],
-		"/react/react/actions/runs/50283552704": [
+		"/react/react/actions/runs/50476739629": [
 			{
-				"runId": 50283552704,
-				"number": 2675,
-				"title": "[Fiber] Fix ViewTransition updating when a gesture hides an Activity with a nested ViewTransition",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
+				"runId": 50476739629,
+				"number": 24223,
+				"title": "[Flight] Fix items of an async iterable written with the keys of the Server Component",
+				"workflow": "(Shared) Lint",
 				"status": "completed successfully",
-				"branch": "gaearon-fix-65"
+				"branch": "gaearon-flight-fix-4"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -821,6 +815,10 @@
 				"title": "[React 19] allow opting out of automatic form reset when Form Actions are used"
 			},
 			{
+				"number": 38846,
+				"title": "Bug: A pending async Action holds every other Transition in the app until it finishes"
+			},
+			{
 				"number": 31695,
 				"title": "[React 19] Controlled checkboxes are reset by form submission and form.reset()"
 			},
@@ -843,13 +841,9 @@
 			{
 				"number": 35399,
 				"title": "Bug: resolveLazy catching promises causes race condition with short-lived Suspense-wrapped components"
-			},
-			{
-				"number": 33556,
-				"title": "Bug: \"Rendered more hooks than ...\" throws when it shouldn't with multiple suspends"
 			}
 		]
 	},
 	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/50283552704"
+	"runPage": "/react/react/actions/runs/50476739629"
 }
