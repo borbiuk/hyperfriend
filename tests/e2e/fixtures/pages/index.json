@@ -9,12 +9,58 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/50790195744": "run.html",
+		"/react/react/actions/runs/51007708988": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
+			{
+				"number": 38891,
+				"title": "[Flight] Parse a model again if the stack runs out while parsing it",
+				"author": "jasleenkaur-qed42",
+				"state": "open"
+			},
+			{
+				"number": 38890,
+				"title": "Bump semver from 5.4.1 to 5.7.3 in /scripts/bench",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
+			},
+			{
+				"number": 38889,
+				"title": "[Fiber] Tests for optimisticKey array -> single element bugs",
+				"author": "rickhanlonii",
+				"state": "draft"
+			},
+			{
+				"number": 38886,
+				"title": "[RFC] Preserve confirmed keys on SuspenseList retries and host component replay",
+				"author": "rickhanlonii",
+				"state": "open"
+			},
+			{
+				"number": 38884,
+				"title": "[Flight] Clean up the taint queue when the stream is cancelled",
+				"author": "gentil93",
+				"state": "open"
+			},
+			{
+				"number": 38883,
+				"title": "[Fizz] Reuse the start of common HTML attributes",
+				"author": "schiller-manuel",
+				"state": "open"
+			},
+			{
+				"number": 38882,
+				"title": "[Fizz, Flight] Write short ASCII text directly to the Node buffer",
+				"author": "schiller-manuel",
+				"state": "open"
+			},
 			{
 				"number": 38879,
 				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
@@ -55,7 +101,7 @@
 				"number": 38873,
 				"title": "[ReactLazy] Check thenable.status synchronously in lazyInitializer",
 				"author": "m-elagamy",
-				"state": "draft"
+				"state": "open"
 			},
 			{
 				"number": 38871,
@@ -122,48 +168,6 @@
 				"title": "[Flight] Keep the listeners on a chunk while its model is parsed",
 				"author": "gaearon",
 				"state": "open"
-			},
-			{
-				"number": 38854,
-				"title": "[rust-compiler] Support reassigning captured destructured parameters",
-				"author": "ThanhNguyxn07",
-				"state": "open"
-			},
-			{
-				"number": 38853,
-				"title": "[DOM] Remove legacy composition event emulation",
-				"author": "kurtextrem",
-				"state": "open"
-			},
-			{
-				"number": 38852,
-				"title": "[DOM] Remove the IE selectionchange ordering workaround",
-				"author": "kurtextrem",
-				"state": "open"
-			},
-			{
-				"number": 38851,
-				"title": "[DOM] Remove the IE8 and IE9 input event polyfill",
-				"author": "kurtextrem",
-				"state": "open"
-			},
-			{
-				"number": 38850,
-				"title": "[Flight] Make temporary reference error messages environment-neutral",
-				"author": "BilalAtique",
-				"state": "open"
-			},
-			{
-				"number": 38848,
-				"title": "[eslint-plugin-react-hooks] Analyze dependency arrays wrapped in TypeScript satisfies",
-				"author": "durgaprasad-mr",
-				"state": "open"
-			},
-			{
-				"number": 38847,
-				"title": "[shared] Fix binaryToComparableString for large buffers",
-				"author": "durgaprasad-mr",
-				"state": "open"
 			}
 		],
 		"/react/react/pull/9713": [
@@ -200,6 +204,32 @@
 			}
 		],
 		"/react/react/issues": [
+			{
+				"number": 38892,
+				"title": "[Compiler Bug]: output calls Symbol.for unguarded, so a module-level binding named Symbol breaks every compiled function in that file",
+				"author": "argyakrivos"
+			},
+			{
+				"number": 38887,
+				"title": "[Fizz] Dev builds overflow the stack on deep trees because retryNode wraps each element in debugTask.run",
+				"author": "mick340",
+				"state": "open"
+			},
+			{
+				"number": 38881,
+				"title": "[Flight] Cancelled renderToReadableStream never cleans up its taint queue: memory leak, quadratic with experimental_taintUniqueValue",
+				"author": "paktos-ltd",
+				"state": "open"
+			},
+			{
+				"number": 38880,
+				"title": "[Compiler Bug]: React Compiler fails to memoize static calls with mixed dependencies",
+				"author": "janschaible",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
 			{
 				"number": 38872,
 				"title": "Bug: React.lazy ignores already-fulfilled tracked thenable status in lazyInitializer",
@@ -347,34 +377,6 @@
 				"title": "[react-compiler-runtime]: dist/index.js ships top-level \"use no memo\"; directive triggering bundler MODULE_LEVEL_DIRECTIVE warnings",
 				"author": "benpsnyder",
 				"state": "open"
-			},
-			{
-				"number": 38679,
-				"title": "[Compiler Bug]: Temporal.Now.* methods are not treated as impure during render",
-				"author": "kahlstrm",
-				"state": "open"
-			},
-			{
-				"number": 38672,
-				"title": "[Compiler Bug]: react-hooks/purity does not report crypto.randomUUID during render",
-				"author": "Tnalxmsk",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38654,
-				"title": "Bug: .claude/settings.json SessionStart hook reads .claude/instructions.md via relative path without $CLAUDE_PROJECT_DIR",
-				"author": "MicroMilo",
-				"state": "open"
-			},
-			{
-				"number": 38653,
-				"title": "Bug: Contradictory commit prefix rules between compiler/.claude/rules/commit-convention.md and compiler/.claude/skills/compiler-commit/SKILL.md for compiler/docs/rust-port/",
-				"author": "MicroMilo",
-				"state": "open"
 			}
 		],
 		"/react/react/issues/10": [
@@ -405,6 +407,72 @@
 				"category": "Feedback"
 			},
 			{
+				"number": 103702,
+				"title": "next-auto-sitemap: sitemap.xml and robots.txt from your Next.js 15/16 build output",
+				"author": "mawaisismail",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103718,
+				"title": "nextjs-crypto-dashboard: Next.js 15 App Router dashboard and SSE market data API across Hyperliquid and 10 crypto exchanges",
+				"author": "harbourlark",
+				"category": "Show and tell"
+			},
+			{
+				"number": 102573,
+				"title": "Add a Next.js-aware require-await rule for cache directives",
+				"author": "thernstig",
+				"category": "Ideas"
+			},
+			{
+				"number": 103633,
+				"title": "When does a Next.js architecture stop scaling well?",
+				"author": "FATEMEH-Z-HASHEMI",
+				"category": "Help"
+			},
+			{
+				"number": 103580,
+				"title": "AppRouter-Server Actions Runtime allowed origins",
+				"author": "manni497",
+				"category": "App Router"
+			},
+			{
+				"number": 103701,
+				"title": "NooLinming",
+				"author": "fagickal",
+				"category": "Triage"
+			},
+			{
+				"number": 54511,
+				"title": "Any advise on what good AI tools are up there to built something with Next.js ?",
+				"author": "Elindo586",
+				"category": "Help"
+			},
+			{
+				"number": 29746,
+				"title": "Internationalized Routing - automatic locale detection over User's IP Address",
+				"author": "JohnDeved",
+				"category": "Ideas"
+			},
+			{
+				"number": 103063,
+				"title": "Benchmark review: are these Next.js setups (App Router, Pages Router, Cache Components) the ones you recommend?",
+				"author": "fdumay",
+				"category": "Help"
+			},
+			{
+				"number": 103684,
+				"title": "Could Next.js diagnose a script that loads without registering its expected client chunk?",
+				"author": "saikrishna1355",
+				"category": "Ideas"
+			},
+			{
+				"number": 73095,
+				"title": "The best way o track views in Next.js 15 using the app router",
+				"author": "spacecat",
+				"category": "Help"
+			},
+			{
 				"number": 103630,
 				"title": "Should next/server have a createEventStream helper for Route Handlers?",
 				"author": "MonchiLin",
@@ -423,12 +491,6 @@
 				"category": "Turbopack Error Report"
 			},
 			{
-				"number": 103633,
-				"title": "When does a Next.js architecture stop scaling well?",
-				"author": "FATEMEH-Z-HASHEMI",
-				"category": "Help"
-			},
-			{
 				"number": 80000,
 				"title": "Generate single page HTML static export for standalone mode app.",
 				"author": "jzamora5",
@@ -445,12 +507,6 @@
 				"title": "Turbopack Error: the chunking context (unknown) does not support external modules (request: node:net)",
 				"author": "curiosbasant",
 				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 103580,
-				"title": "AppRouter-Server Actions Runtime allowed origins",
-				"author": "manni497",
-				"category": "App Router"
 			},
 			{
 				"number": 103296,
@@ -499,60 +555,6 @@
 				"title": "I built a free IQ test and brain training platform with Next.js and Supabase",
 				"author": "lomakinigor96-alt",
 				"category": "Show and tell"
-			},
-			{
-				"number": 103661,
-				"title": "Turbopack Error: Access is denied. (os error 5)",
-				"author": "gauravsharma8155",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 10640,
-				"title": "Companies / Sites using Next.js",
-				"author": "timneutkens",
-				"category": "Show and tell"
-			},
-			{
-				"number": 12191,
-				"title": "How is it possible to use static generation for building a blog?",
-				"author": "mahdidavoodi7",
-				"category": "Help"
-			},
-			{
-				"number": 17142,
-				"title": "Error: ENOENT: no such file or directory, open '.next/BUILD_ID' when deploying on Vercel",
-				"author": "diegoleft",
-				"category": "Help"
-			},
-			{
-				"number": 85509,
-				"title": "ask help for my project",
-				"author": "gvasan2001",
-				"category": "Help"
-			},
-			{
-				"number": 83030,
-				"title": "Trouble using ?react query(resourceQuery) with SVGR in Turbopack (Next.js 15.5.0)",
-				"author": "GlebKodrik",
-				"category": "Help"
-			},
-			{
-				"number": 103420,
-				"title": "Migrating to Turbopack: What's blocking you?",
-				"author": "bgw",
-				"category": "Feedback"
-			},
-			{
-				"number": 84032,
-				"title": "How to implement Micro-Frontends in Next.js now that Module Federation is deprecated?",
-				"author": "Mobin81hn",
-				"category": "Help"
-			},
-			{
-				"number": 78859,
-				"title": "ISR with revalidate & searchParams in App Router: DYNAMIC_SERVER_USAGE error & caching concerns",
-				"author": "petrch87",
-				"category": "Help"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -565,207 +567,207 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 10332,
-				"runId": 50805116813,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 14852,
-				"runId": 50805111560,
-				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "requires action with the application",
-				"branch": "alexparish:fizz-ascii-string-chunks"
-			},
-			{
-				"number": 24813,
-				"runId": 50805111524,
-				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "alexparish:fizz-ascii-string-chunks"
-			},
-			{
-				"number": 18491,
-				"runId": 50805111489,
-				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "alexparish:fizz-ascii-string-chunks"
-			},
-			{
-				"number": 10331,
-				"runId": 50803651021,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 18490,
-				"runId": 50803644606,
-				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "alexparish:fizz-ascii-string-chunks"
-			},
-			{
-				"number": 24812,
-				"runId": 50803644605,
-				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "alexparish:fizz-ascii-string-chunks"
-			},
-			{
-				"number": 14851,
-				"runId": 50803644553,
-				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "requires action with the application",
-				"branch": "alexparish:fizz-ascii-string-chunks"
-			},
-			{
-				"number": 10330,
-				"runId": 50802716177,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 18489,
-				"runId": 50802709724,
-				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "alexparish:fizz-ascii-string-chunks"
-			},
-			{
-				"number": 14850,
-				"runId": 50802709595,
-				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "requires action with the application",
-				"branch": "alexparish:fizz-ascii-string-chunks"
-			},
-			{
-				"number": 24811,
-				"runId": 50802709562,
-				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "alexparish:fizz-ascii-string-chunks"
-			},
-			{
-				"number": 5997,
-				"runId": 50802705351,
-				"title": "(Shared) Label Core Team PRs",
-				"workflow": "(Shared) Label Core Team PRs",
-				"status": "failed at startup"
-			},
-			{
-				"number": 3740,
-				"runId": 50802702633,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 23736,
-				"runId": 50798018496,
+				"number": 23762,
+				"runId": 51054255126,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 21085,
-				"runId": 50797507858,
+				"number": 21109,
+				"runId": 51053798705,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 2532,
-				"runId": 50795803391,
+				"number": 2536,
+				"runId": 51051931092,
 				"title": "(Shared) Cleanup Stale Branch Caches",
 				"workflow": "(Shared) Cleanup Stale Branch Caches",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 10329,
-				"runId": 50790900979,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 10328,
-				"runId": 50790201519,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 18488,
-				"runId": 50790195744,
-				"title": "[Fiber] Resume interrupted and suspended renders, and keep one fiber per node",
-				"workflow": "(Runtime) Build and Test",
-				"status": "failed",
-				"branch": "sebmck:sebmck/resumable-renders"
-			},
-			{
-				"number": 14849,
-				"runId": 50790195736,
-				"title": "[Fiber] Resume interrupted and suspended renders, and keep one fiber per node",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "completed successfully",
-				"branch": "sebmck:sebmck/resumable-renders"
-			},
-			{
-				"number": 24810,
-				"runId": 50790195585,
-				"title": "[Fiber] Resume interrupted and suspended renders, and keep one fiber per node",
-				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "sebmck:sebmck/resumable-renders"
-			},
-			{
-				"number": 23735,
-				"runId": 50787087127,
+				"number": 23761,
+				"runId": 51041887680,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 21084,
-				"runId": 50786829135,
+				"number": 21108,
+				"runId": 51041591241,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 23734,
-				"runId": 50777160735,
+				"number": 23760,
+				"runId": 51030218829,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
+			},
+			{
+				"number": 21107,
+				"runId": 51029884034,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 23759,
+				"runId": 51018750253,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 21106,
+				"runId": 51018308852,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 10407,
+				"runId": 51011590791,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6005,
+				"runId": 51011583812,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 14885,
+				"runId": 51011581539,
+				"title": "[Flight] Parse a model again if the stack runs out while parsing it",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "jasleenkaur-qed42:fix/38887-fizz-dev-deep-tree-overflow"
+			},
+			{
+				"number": 18524,
+				"runId": 51011581447,
+				"title": "[Flight] Parse a model again if the stack runs out while parsing it",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "jasleenkaur-qed42:fix/38887-fizz-dev-deep-tree-overflow"
+			},
+			{
+				"number": 24850,
+				"runId": 51011581399,
+				"title": "[Flight] Parse a model again if the stack runs out while parsing it",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "jasleenkaur-qed42:fix/38887-fizz-dev-deep-tree-overflow"
+			},
+			{
+				"number": 3749,
+				"runId": 51011581160,
+				"title": "(Runtime) Discord Notify",
+				"workflow": "(Runtime) Discord Notify",
+				"status": "failed at startup"
+			},
+			{
+				"number": 10406,
+				"runId": 51008330096,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 23758,
+				"runId": 51007832478,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 10405,
+				"runId": 51007716658,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 24849,
+				"runId": 51007708988,
+				"title": "Bump semver from 5.4.1 to 5.7.3 in /scripts/bench",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "dependabot/npm_and_yarn/scripts/bench/semver-5.7.3"
+			},
+			{
+				"number": 18523,
+				"runId": 51007708879,
+				"title": "Bump semver from 5.4.1 to 5.7.3 in /scripts/bench",
+				"workflow": "(Runtime) Build and Test",
+				"status": "completed successfully",
+				"branch": "dependabot/npm_and_yarn/scripts/bench/semver-5.7.3"
+			},
+			{
+				"number": 14884,
+				"runId": 51007708674,
+				"title": "Bump semver from 5.4.1 to 5.7.3 in /scripts/bench",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "dependabot/npm_and_yarn/scripts/bench/semver-5.7.3"
+			},
+			{
+				"number": 6004,
+				"runId": 51007707373,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 3748,
+				"runId": 51007705470,
+				"title": "(Runtime) Discord Notify",
+				"workflow": "(Runtime) Discord Notify",
+				"status": "failed at startup"
+			},
+			{
+				"number": 1149,
+				"runId": 51007497775,
+				"title": "npm_and_yarn in /scripts/bench for semver - Update #1811784517",
+				"workflow": "Dependabot Updates",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 21105,
+				"runId": 51007453310,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
 			}
 		],
-		"/react/react/actions/runs/50790195744": [
+		"/react/react/actions/runs/51007708988": [
 			{
-				"runId": 50790195744,
-				"number": 18488,
-				"title": "[Fiber] Resume interrupted and suspended renders, and keep one fiber per node",
-				"workflow": "(Runtime) Build and Test",
-				"status": "failed",
-				"branch": "sebmck:sebmck/resumable-renders"
+				"runId": 51007708988,
+				"number": 24849,
+				"title": "Bump semver from 5.4.1 to 5.7.3 in /scripts/bench",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "dependabot/npm_and_yarn/scripts/bench/semver-5.7.3"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -794,6 +796,10 @@
 				"title": "Fix Fizz SSR corrupting hooks state on nested renders"
 			},
 			{
+				"number": 37951,
+				"title": "[compiler] Keep SSR event handlers that run during render"
+			},
+			{
 				"number": 38157,
 				"title": "[Flight] Fix infinite SSR loop when binding a Server Action during render"
 			},
@@ -804,10 +810,6 @@
 			{
 				"number": 37677,
 				"title": "[Fizz] Fix createFastHash in FIPS environments"
-			},
-			{
-				"number": 36772,
-				"title": "Update useActionState action refresh timing"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": [
@@ -854,5 +856,5 @@
 		]
 	},
 	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/50790195744"
+	"runPage": "/react/react/actions/runs/51007708988"
 }
