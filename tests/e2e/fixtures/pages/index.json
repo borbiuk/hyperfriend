@@ -9,12 +9,122 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/51007708988": "run.html",
+		"/react/react/actions/runs/51315158035": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
+			{
+				"number": 38911,
+				"title": "Fix typos in error and warning messages",
+				"author": "v1h44n17",
+				"state": "open"
+			},
+			{
+				"number": 38910,
+				"title": "[DOM] Handle text nodes detached during event dispatch",
+				"author": "cpojer",
+				"state": "open"
+			},
+			{
+				"number": 38909,
+				"title": "[DOM] Honor defaultValue on submit and reset inputs",
+				"author": "cpojer",
+				"state": "open"
+			},
+			{
+				"number": 38908,
+				"title": "Bump semver from 5.4.1 to 5.7.3 in /fixtures/packaging/webpack/dev",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
+			},
+			{
+				"number": 38907,
+				"title": "Fix typos in code comments",
+				"author": "v1h44n17",
+				"state": "open"
+			},
+			{
+				"number": 38906,
+				"title": "[compiler] Fix crash and stale values when a local is reassigned mid-expression",
+				"author": "oleksiisavenkov",
+				"state": "open"
+			},
+			{
+				"number": 38904,
+				"title": "Pin GitHub Actions and default to Node 26",
+				"author": "cpojer",
+				"state": "open"
+			},
+			{
+				"number": 38902,
+				"title": "[rust-compiler] Cache post-dominator frontiers in InferReactivePlaces",
+				"author": "ax1s-x1zz",
+				"state": "open"
+			},
+			{
+				"number": 38901,
+				"title": "docs: use HTTPS for GitHub profile link in CHANGELOG.md",
+				"author": "Robotcell",
+				"state": "open"
+			},
+			{
+				"number": 38900,
+				"title": "docs: remove duplicated word in devtools agent.js comment",
+				"author": "Robotcell",
+				"state": "open"
+			},
+			{
+				"number": 38899,
+				"title": "Bump axios from 1.7.7 to 1.23.0 in /compiler/apps/playground",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
+			},
+			{
+				"number": 38898,
+				"title": "[Fizz] Don't render function, symbol or boolean values for object data",
+				"author": "joellemd",
+				"state": "open"
+			},
+			{
+				"number": 38897,
+				"title": "[DOM] Don't reassign unsanitized src or srcSet when mounting an img",
+				"author": "joellemd",
+				"state": "open"
+			},
+			{
+				"number": 38896,
+				"title": "[eslint-plugin-react-hooks] Preserve wrapped effect callbacks when suggesting dependencies",
+				"author": "mininaim",
+				"state": "open"
+			},
+			{
+				"number": 38895,
+				"title": "[Flight fixture] Look up server actions from a manifest",
+				"author": "saibalakrishnacharan",
+				"state": "open"
+			},
+			{
+				"number": 38894,
+				"title": "[React] Fix Children.map crash when the callback returns an element with optimisticKey",
+				"author": "joellemd",
+				"state": "open"
+			},
+			{
+				"number": 38893,
+				"title": "[Fizz] Don't lose a task when retrying a stack overflow runs out of stack",
+				"author": "jasleenkaur-qed42",
+				"state": "open"
+			},
 			{
 				"number": 38891,
 				"title": "[Flight] Parse a model again if the stack runs out while parsing it",
@@ -66,108 +176,6 @@
 				"title": "[Fizz][Flight] Skip TextEncoder for short ASCII strings in Edge and Browser stream configs",
 				"author": "alexparish",
 				"state": "open"
-			},
-			{
-				"number": 38878,
-				"title": "docs: fix typo in ConstantPropagation.ts comments",
-				"author": "Robotcell",
-				"state": "open"
-			},
-			{
-				"number": 38877,
-				"title": "docs: remove duplicated word in CHANGELOG.md",
-				"author": "Robotcell",
-				"state": "open"
-			},
-			{
-				"number": 38876,
-				"title": "[Fabric] Avoid unhandled rejections from ViewTransition.finished",
-				"author": "anonrig",
-				"state": "open"
-			},
-			{
-				"number": 38875,
-				"title": "[Fizz] Avoid unhandled rejections from ViewTransition streaming reveals",
-				"author": "anonrig",
-				"state": "open"
-			},
-			{
-				"number": 38874,
-				"title": "[DOM] Avoid unhandled rejections from ViewTransition.finished",
-				"author": "anonrig",
-				"state": "open"
-			},
-			{
-				"number": 38873,
-				"title": "[ReactLazy] Check thenable.status synchronously in lazyInitializer",
-				"author": "m-elagamy",
-				"state": "open"
-			},
-			{
-				"number": 38871,
-				"title": "Add regression test for <button> inside <select> in validateDOMNesting",
-				"author": "elshamyhosam8-ux",
-				"state": "open"
-			},
-			{
-				"number": 38870,
-				"title": "fix: prevent Suspense fallback remount on hydration",
-				"author": "6584236OldHorse",
-				"state": "open"
-			},
-			{
-				"number": 38868,
-				"title": "[DOM] Warn when defaultChecked differs during hydration",
-				"author": "vinipux28s",
-				"state": "open"
-			},
-			{
-				"number": 38867,
-				"title": "[Fiber] Reuse the host sibling for consecutive placements",
-				"author": "kurtextrem",
-				"state": "draft"
-			},
-			{
-				"number": 38866,
-				"title": "[rust-compiler] Fix calls to a user hook named useMemoCache",
-				"author": "arthur-mountain",
-				"state": "open"
-			},
-			{
-				"number": 38865,
-				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
-				"author": "arthur-mountain",
-				"state": "open"
-			},
-			{
-				"number": 38864,
-				"title": "[FlightReply] Fix ignored arraySizeLimit in Parcel's Edge build",
-				"author": "arthur-mountain",
-				"state": "open"
-			},
-			{
-				"number": 38863,
-				"title": "[Fiber] Resume interrupted and suspended renders, and keep one fiber per node",
-				"author": "sebmck",
-				"state": "open"
-			},
-			{
-				"number": 38862,
-				"title": "[compiler] Allow passing refs to render helpers returned from components",
-				"author": "sawgatio",
-				"state": "open"
-			},
-			{
-				"number": 38857,
-				"title": "[Flight] Fix stack overflow when a long chain of chunks is initialized",
-				"author": "gaearon",
-				"state": "open"
-			},
-			{
-				"number": 38856,
-				"title": "[Flight] Keep the listeners on a chunk while its model is parsed",
-				"author": "gaearon",
-				"state": "open"
 			}
 		],
 		"/react/react/pull/9713": [
@@ -204,6 +212,26 @@
 			}
 		],
 		"/react/react/issues": [
+			{
+				"number": 38912,
+				"title": "[Compiler Bug]: Invariant on an optional call with arguments, or an optional string key, inside try/catch",
+				"author": "MatthieuBrouillard"
+			},
+			{
+				"number": 38905,
+				"title": "[Compiler Bug]: Reassigning a local inside an array literal emits an undeclared dependency (ReferenceError)",
+				"author": "oleksiisavenkov",
+				"state": "open",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
+			{
+				"number": 38903,
+				"title": "[rust-compiler] Invariant errors logged with a different event shape than the TS reference",
+				"author": "ax1s-x1zz"
+			},
 			{
 				"number": 38892,
 				"title": "[Compiler Bug]: output calls Symbol.for unguarded, so a module-level binding named Symbol breaks every compiled function in that file",
@@ -354,29 +382,6 @@
 				"labels": [
 					"Status: Unconfirmed"
 				]
-			},
-			{
-				"number": 38700,
-				"title": "[Compiler Bug]:",
-				"author": "gedesuryaa2013-cmyk",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38696,
-				"title": "Perf: propagateParentContextChanges re-walks the same ancestors for every bailout",
-				"author": "ziagrosvenor",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38691,
-				"title": "[react-compiler-runtime]: dist/index.js ships top-level \"use no memo\"; directive triggering bundler MODULE_LEVEL_DIRECTIVE warnings",
-				"author": "benpsnyder",
-				"state": "open"
 			}
 		],
 		"/react/react/issues/10": [
@@ -407,10 +412,106 @@
 				"category": "Feedback"
 			},
 			{
+				"number": 103633,
+				"title": "When does a Next.js architecture stop scaling well?",
+				"author": "FATEMEH-Z-HASHEMI",
+				"category": "Help"
+			},
+			{
+				"number": 90050,
+				"title": "dev mode when using nextjs with custom server",
+				"author": "matko031",
+				"category": "Help"
+			},
+			{
+				"number": 76875,
+				"title": "User-Defined Headers to Exclude from Fetch Cache Key Generation",
+				"author": "dylandignan",
+				"category": "Ideas"
+			},
+			{
 				"number": 103702,
 				"title": "next-auto-sitemap: sitemap.xml and robots.txt from your Next.js 15/16 build output",
 				"author": "mawaisismail",
 				"category": "Show and tell"
+			},
+			{
+				"number": 98484,
+				"title": "Reproducible builds: let the draft-mode keys be pinned like BUILD_ID and the server-actions key already can be",
+				"author": "alexandrucojocaru-creatopy",
+				"category": "Ideas"
+			},
+			{
+				"number": 81343,
+				"title": "generateMetadata not detected by Meta Debugger Console??",
+				"author": "sooperjos",
+				"category": "App Router"
+			},
+			{
+				"number": 103776,
+				"title": "Release build records for Next.js 16.3.8 musl SWC binaries",
+				"author": "paul-leo",
+				"category": "Help"
+			},
+			{
+				"number": 50546,
+				"title": "Open Graph images not working anymore after updating to Next 13, despite being present in the HTML",
+				"author": "gmotta-dev",
+				"category": "Help"
+			},
+			{
+				"number": 103775,
+				"title": "OpenWaka: An open source team agent you can use to bootstrap your agent building!",
+				"author": "lhymmEU",
+				"category": "Show and tell"
+			},
+			{
+				"number": 81182,
+				"title": "Support for llm.txt files",
+				"author": "gusfune",
+				"category": "Ideas"
+			},
+			{
+				"number": 85382,
+				"title": "Add support for robots.txt Content-Signals",
+				"author": "lajawi",
+				"category": "Ideas"
+			},
+			{
+				"number": 103063,
+				"title": "Benchmark review: are these Next.js setups (App Router, Pages Router, Cache Components) the ones you recommend?",
+				"author": "fdumay",
+				"category": "Help"
+			},
+			{
+				"number": 87723,
+				"title": "React Streaming hides JSON-LD from AI Crawlers (GPTBot, etc) - Proposed Solutions?",
+				"author": "Niqp",
+				"category": "Help"
+			},
+			{
+				"number": 84537,
+				"title": "OG Image not displaying on WhatsApp despite correct metadata (Next.js 15 + Vercel)",
+				"author": "viv149",
+				"category": "Help"
+			},
+			{
+				"number": 103771,
+				"title": "DevHub: describe a web app, preview the AI-written code, publish — built on Next.js",
+				"author": "Dossymbek281078",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103663,
+				"title": "Turbopack Error: the chunking context (unknown) does not support external modules (request: node:net)",
+				"author": "curiosbasant",
+				"category": "Turbopack Error Report"
+			},
+			{
+				"number": 103420,
+				"title": "Migrating to Turbopack: What's blocking you?",
+				"author": "bgw",
+				"category": "Feedback"
 			},
 			{
 				"number": 103718,
@@ -419,16 +520,28 @@
 				"category": "Show and tell"
 			},
 			{
+				"number": 81472,
+				"title": "Support typescript-go for builds",
+				"author": "michaelhays",
+				"category": "Ideas"
+			},
+			{
+				"number": 103730,
+				"title": "Turbopack Error: Failed to write app endpoint /page",
+				"author": "akrs-code",
+				"category": "Turbopack Error Report"
+			},
+			{
+				"number": 61448,
+				"title": "does generateSitemaps create sitemap-index.xml ?",
+				"author": "jjang16",
+				"category": "App Router"
+			},
+			{
 				"number": 102573,
 				"title": "Add a Next.js-aware require-await rule for cache directives",
 				"author": "thernstig",
 				"category": "Ideas"
-			},
-			{
-				"number": 103633,
-				"title": "When does a Next.js architecture stop scaling well?",
-				"author": "FATEMEH-Z-HASHEMI",
-				"category": "Help"
 			},
 			{
 				"number": 103580,
@@ -447,114 +560,6 @@
 				"title": "Any advise on what good AI tools are up there to built something with Next.js ?",
 				"author": "Elindo586",
 				"category": "Help"
-			},
-			{
-				"number": 29746,
-				"title": "Internationalized Routing - automatic locale detection over User's IP Address",
-				"author": "JohnDeved",
-				"category": "Ideas"
-			},
-			{
-				"number": 103063,
-				"title": "Benchmark review: are these Next.js setups (App Router, Pages Router, Cache Components) the ones you recommend?",
-				"author": "fdumay",
-				"category": "Help"
-			},
-			{
-				"number": 103684,
-				"title": "Could Next.js diagnose a script that loads without registering its expected client chunk?",
-				"author": "saikrishna1355",
-				"category": "Ideas"
-			},
-			{
-				"number": 73095,
-				"title": "The best way o track views in Next.js 15 using the app router",
-				"author": "spacecat",
-				"category": "Help"
-			},
-			{
-				"number": 103630,
-				"title": "Should next/server have a createEventStream helper for Route Handlers?",
-				"author": "MonchiLin",
-				"category": "Ideas"
-			},
-			{
-				"number": 84537,
-				"title": "OG Image not displaying on WhatsApp despite correct metadata (Next.js 15 + Vercel)",
-				"author": "viv149",
-				"category": "Help"
-			},
-			{
-				"number": 99642,
-				"title": ".................................",
-				"author": "hafynbuilds",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 80000,
-				"title": "Generate single page HTML static export for standalone mode app.",
-				"author": "jzamora5",
-				"category": "Help"
-			},
-			{
-				"number": 69699,
-				"title": "Docs: geolocation is confusing (w/vercel) - why is req.geo only available on middlewere",
-				"author": "softmarshmallow",
-				"category": "Help"
-			},
-			{
-				"number": 103663,
-				"title": "Turbopack Error: the chunking context (unknown) does not support external modules (request: node:net)",
-				"author": "curiosbasant",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 103296,
-				"title": "img-upload-kit: Drop-in App Router image uploads with Sharp AVIF/WebP, BlurHash/LQIP & S3/R2/Supabase",
-				"author": "MoElsherbiny",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103432,
-				"title": "Open-source Next.js 16 App Router + Stripe prepaid credits starter (wallets, idempotent charges, refunds & ledger)",
-				"author": "allenling",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103491,
-				"title": "Playwright starter for Next.js apps that sell a download via Stripe Checkout: phone tap, exact total, locked file (MIT)",
-				"author": "mattythebaddy",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103550,
-				"title": "Krut AI: describe an app in plain English, get a full-stack Next.js app with Google sign-in and PostgreSQL on your own domain",
-				"author": "vikrantd",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103609,
-				"title": "Two DXF checks in the App Router: keeping a failed design separate from a failed request",
-				"author": "tjwnsdhfz",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103619,
-				"title": "Sharing a calculator preset without sharing private inputs on a static App Router page",
-				"author": "MindiAgent",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103632,
-				"title": "Using App Router search params to separate a desktop preview from an explicit mobile selection",
-				"author": "lordexa",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103556,
-				"title": "I built a free IQ test and brain training platform with Next.js and Supabase",
-				"author": "lomakinigor96-alt",
-				"category": "Show and tell"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -567,207 +572,203 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 23762,
-				"runId": 51054255126,
+				"number": 23786,
+				"runId": 51329275344,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 21109,
-				"runId": 51053798705,
+				"number": 21133,
+				"runId": 51328787811,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 2536,
-				"runId": 51051931092,
+				"number": 2540,
+				"runId": 51326867295,
 				"title": "(Shared) Cleanup Stale Branch Caches",
 				"workflow": "(Shared) Cleanup Stale Branch Caches",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 23761,
-				"runId": 51041887680,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 21108,
-				"runId": 51041591241,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23760,
-				"runId": 51030218829,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 21107,
-				"runId": 51029884034,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23759,
-				"runId": 51018750253,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 21106,
-				"runId": 51018308852,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 10407,
-				"runId": 51011590791,
+				"number": 10466,
+				"runId": 51326817387,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 6005,
-				"runId": 51011583812,
-				"title": "(Shared) Label Core Team PRs",
-				"workflow": "(Shared) Label Core Team PRs",
-				"status": "failed at startup"
-			},
-			{
-				"number": 14885,
-				"runId": 51011581539,
-				"title": "[Flight] Parse a model again if the stack runs out while parsing it",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "requires action with the application",
-				"branch": "jasleenkaur-qed42:fix/38887-fizz-dev-deep-tree-overflow"
-			},
-			{
-				"number": 18524,
-				"runId": 51011581447,
-				"title": "[Flight] Parse a model again if the stack runs out while parsing it",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "jasleenkaur-qed42:fix/38887-fizz-dev-deep-tree-overflow"
-			},
-			{
-				"number": 24850,
-				"runId": 51011581399,
-				"title": "[Flight] Parse a model again if the stack runs out while parsing it",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "jasleenkaur-qed42:fix/38887-fizz-dev-deep-tree-overflow"
-			},
-			{
-				"number": 3749,
-				"runId": 51011581160,
+				"number": 3763,
+				"runId": 51326814058,
 				"title": "(Runtime) Discord Notify",
 				"workflow": "(Runtime) Discord Notify",
 				"status": "failed at startup"
 			},
 			{
-				"number": 10406,
-				"runId": 51008330096,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 14921,
+				"runId": 51326812228,
+				"title": "Fix typos in error and warning messages",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "v1h44n17:fix-error-message-typos"
 			},
 			{
-				"number": 23758,
-				"runId": 51007832478,
+				"number": 18560,
+				"runId": 51326812216,
+				"title": "Fix typos in error and warning messages",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "v1h44n17:fix-error-message-typos"
+			},
+			{
+				"number": 24891,
+				"runId": 51326812078,
+				"title": "Fix typos in error and warning messages",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "v1h44n17:fix-error-message-typos"
+			},
+			{
+				"number": 6022,
+				"runId": 51326811868,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 23785,
+				"runId": 51317108001,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 10405,
-				"runId": 51007716658,
+				"number": 21132,
+				"runId": 51316802615,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 10465,
+				"runId": 51316286007,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 24849,
-				"runId": 51007708988,
-				"title": "Bump semver from 5.4.1 to 5.7.3 in /scripts/bench",
-				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "dependabot/npm_and_yarn/scripts/bench/semver-5.7.3"
+				"number": 10464,
+				"runId": 51315219757,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
 			},
 			{
-				"number": 18523,
-				"runId": 51007708879,
-				"title": "Bump semver from 5.4.1 to 5.7.3 in /scripts/bench",
+				"number": 10463,
+				"runId": 51315164067,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 18559,
+				"runId": 51315158035,
+				"title": "[DOM] Handle text nodes detached during event dispatch",
 				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
-				"branch": "dependabot/npm_and_yarn/scripts/bench/semver-5.7.3"
+				"branch": "cpojer:cpojer/dom-detached-text-target"
 			},
 			{
-				"number": 14884,
-				"runId": 51007708674,
-				"title": "Bump semver from 5.4.1 to 5.7.3 in /scripts/bench",
+				"number": 14920,
+				"runId": 51315158020,
+				"title": "[DOM] Handle text nodes detached during event dispatch",
 				"workflow": "(Runtime) ESLint Plugin E2E",
 				"status": "completed successfully",
-				"branch": "dependabot/npm_and_yarn/scripts/bench/semver-5.7.3"
+				"branch": "cpojer:cpojer/dom-detached-text-target"
 			},
 			{
-				"number": 6004,
-				"runId": 51007707373,
+				"number": 24890,
+				"runId": 51315157986,
+				"title": "[DOM] Handle text nodes detached during event dispatch",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "cpojer:cpojer/dom-detached-text-target"
+			},
+			{
+				"number": 10462,
+				"runId": 51314522676,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 10461,
+				"runId": 51314367130,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 6021,
+				"runId": 51314358736,
 				"title": "(Shared) Label Core Team PRs",
 				"workflow": "(Shared) Label Core Team PRs",
 				"status": "failed at startup"
 			},
 			{
-				"number": 3748,
-				"runId": 51007705470,
+				"number": 18558,
+				"runId": 51314356467,
+				"title": "[DOM] Handle text nodes detached during event dispatch",
+				"workflow": "(Runtime) Build and Test",
+				"status": "cancelled",
+				"branch": "cpojer:cpojer/dom-detached-text-target"
+			},
+			{
+				"number": 24889,
+				"runId": 51314356360,
+				"title": "[DOM] Handle text nodes detached during event dispatch",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "cpojer:cpojer/dom-detached-text-target"
+			},
+			{
+				"number": 14919,
+				"runId": 51314356354,
+				"title": "[DOM] Handle text nodes detached during event dispatch",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "cpojer:cpojer/dom-detached-text-target"
+			},
+			{
+				"number": 3762,
+				"runId": 51314356280,
 				"title": "(Runtime) Discord Notify",
 				"workflow": "(Runtime) Discord Notify",
 				"status": "failed at startup"
 			},
 			{
-				"number": 1149,
-				"runId": 51007497775,
-				"title": "npm_and_yarn in /scripts/bench for semver - Update #1811784517",
-				"workflow": "Dependabot Updates",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 21105,
-				"runId": 51007453310,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
+				"number": 10460,
+				"runId": 51313340462,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
 			}
 		],
-		"/react/react/actions/runs/51007708988": [
+		"/react/react/actions/runs/51315158035": [
 			{
-				"runId": 51007708988,
-				"number": 24849,
-				"title": "Bump semver from 5.4.1 to 5.7.3 in /scripts/bench",
-				"workflow": "(Shared) Lint",
+				"runId": 51315158035,
+				"number": 18559,
+				"title": "[DOM] Handle text nodes detached during event dispatch",
+				"workflow": "(Runtime) Build and Test",
 				"status": "completed successfully",
-				"branch": "dependabot/npm_and_yarn/scripts/bench/semver-5.7.3"
+				"branch": "cpojer:cpojer/dom-detached-text-target"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -856,5 +857,5 @@
 		]
 	},
 	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/51007708988"
+	"runPage": "/react/react/actions/runs/51315158035"
 }
