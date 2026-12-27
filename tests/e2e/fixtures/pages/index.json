@@ -9,12 +9,60 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/51906749465": "run.html",
+		"/react/react/actions/runs/52101147862": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
+			{
+				"number": 38961,
+				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
+				"author": "gibkim",
+				"state": "open"
+			},
+			{
+				"number": 38960,
+				"title": "[compiler] Propagate reactive control through maybe-throw splits",
+				"author": "zhoubiao188",
+				"state": "open"
+			},
+			{
+				"number": 38959,
+				"title": "[compiler] Stop ESLint suppression ranges at matching eslint-enable",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38958,
+				"title": "[DevTools] Truncate long string previews and handle iterables without size",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38956,
+				"title": "[Flight] Close the stream when a detached typed array fails to serialize",
+				"author": "jipeng6036-del",
+				"state": "open"
+			},
+			{
+				"number": 38955,
+				"title": "[Flight] Resolve a relative sourceMappingURL against the module URL in the Node loaders",
+				"author": "Dev-next-gen",
+				"state": "open"
+			},
+			{
+				"number": 38953,
+				"title": "[eslint-plugin-react-hooks] Allow use() in try/finally without catch",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38952,
+				"title": "[react-refresh] Handle cycles in custom hook signatures",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
 			{
 				"number": 38949,
 				"title": "[compiler] Re-evaluate stateful RegExp literals on every render",
@@ -124,62 +172,6 @@
 				"title": "[compiler] Fix DCE on intermediate value block instructions ending in maybe-throw",
 				"author": "hybridBangali",
 				"state": "open"
-			},
-			{
-				"number": 38926,
-				"title": "[rust-compiler] Preserve the source location of lowering invariants",
-				"author": "aksbhaskar",
-				"state": "open"
-			},
-			{
-				"number": 38925,
-				"title": "[compiler] Drop top-level \"use no memo\" directive from react-compiler-runtime build",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 38923,
-				"title": "[react-dom] Test defaultValue and name on submit and reset inputs",
-				"author": "rickhanlonii",
-				"state": "draft"
-			},
-			{
-				"number": 38922,
-				"title": "Bump semver from 7.1.1 to 7.8.6",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 38920,
-				"title": "[compiler] Retire the legacy Rust port and its Babel adapter.",
-				"author": "cpojer",
-				"state": "open"
-			},
-			{
-				"number": 38919,
-				"title": "[DOM] Preserve edits while replaying changes during hydration",
-				"author": "cpojer",
-				"state": "open"
-			},
-			{
-				"number": 38918,
-				"title": "Bump postcss-selector-parser from 7.1.7 to 7.2.1",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 38917,
-				"title": "[DOM] Respect disabled fieldsets when dispatching mouse events",
-				"author": "cpojer",
-				"state": "open"
 			}
 		],
 		"/react/react/pull/9713": [
@@ -216,6 +208,30 @@
 			}
 		],
 		"/react/react/issues": [
+			{
+				"number": 38957,
+				"title": "[DevTools] formatDataForPreview emits unbounded previews for long strings and Object(undefined) for iterables without size",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38954,
+				"title": "Bug: [Flight] The response never closes when an earlier render already consumed a typed array",
+				"author": "schiller-manuel",
+				"state": "open"
+			},
+			{
+				"number": 38951,
+				"title": "[eslint-plugin-react-hooks] rules-of-hooks falsely flags use() inside try/finally without catch (and in finally blocks)",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38950,
+				"title": "[React Refresh] Stack overflow or huge redundant fullKey for cyclic custom Hook signatures",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
 			{
 				"number": 38943,
 				"title": "[Compiler Bug]: continue with the outer one of two labels of a loop is rejected",
@@ -359,32 +375,6 @@
 					"Status: Unconfirmed",
 					"Type: Bug"
 				]
-			},
-			{
-				"number": 38752,
-				"title": "[Compiler Bug]: Unexpected lack of memoization of callbacks returned from a custom hook",
-				"author": "antti5",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38745,
-				"title": "[DevTools Bug]: \"The children should not have changed if we pass in the same set.\" when a deleted keyed Server Component shares its key with one in a bailed out host",
-				"author": "ituzov"
-			},
-			{
-				"number": 38742,
-				"title": "[Compiler Bug]: Rust compiler drops the outlined JSX component when an attribute name is a reserved word (ReferenceError: _temp is not defined)",
-				"author": "R-Kiran-Raj",
-				"state": "open"
-			},
-			{
-				"number": 38735,
-				"title": "[DevTools Bug]: \"The children should not have changed if we pass in the same set.\" with an unkeyed Server Component next to a conditional sibling",
-				"author": "ituzov"
 			}
 		],
 		"/react/react/issues/10": [
@@ -415,9 +405,39 @@
 				"category": "Feedback"
 			},
 			{
-				"number": 103906,
-				"title": "How Should We Design Caching Strategies for Production-Scale Next.js Applications?",
-				"author": "tapsina",
+				"number": 87723,
+				"title": "React Streaming hides JSON-LD from AI Crawlers (GPTBot, etc) - Proposed Solutions?",
+				"author": "Niqp",
+				"category": "Help"
+			},
+			{
+				"number": 68064,
+				"title": "Styles are not loaded when using standalone",
+				"author": "kamolovd",
+				"category": "App Router"
+			},
+			{
+				"number": 10640,
+				"title": "Companies / Sites using Next.js",
+				"author": "timneutkens",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103633,
+				"title": "When does a Next.js architecture stop scaling well?",
+				"author": "FATEMEH-Z-HASHEMI",
+				"category": "Help"
+			},
+			{
+				"number": 85382,
+				"title": "Add support for robots.txt Content-Signals",
+				"author": "lajawi",
+				"category": "Ideas"
+			},
+			{
+				"number": 84400,
+				"title": "Application crashes while navigating. (Error: Connection closed)",
+				"author": "Nayeem-XTREME",
 				"category": "Help"
 			},
 			{
@@ -425,6 +445,12 @@
 				"title": "Public type for the generated App Router route templates",
 				"author": "alipajand",
 				"category": "Ideas"
+			},
+			{
+				"number": 103906,
+				"title": "How Should We Design Caching Strategies for Production-Scale Next.js Applications?",
+				"author": "tapsina",
+				"category": "Help"
 			},
 			{
 				"number": 76266,
@@ -437,12 +463,6 @@
 				"title": "Why does my Next.js app show a hydration error when using dynamic data?",
 				"author": "Prbarmo",
 				"category": "Help"
-			},
-			{
-				"number": 10640,
-				"title": "Companies / Sites using Next.js",
-				"author": "timneutkens",
-				"category": "Show and tell"
 			},
 			{
 				"number": 79347,
@@ -533,36 +553,6 @@
 				"title": "Turbopack dev panic: \"Cell AppPageLoaderTree no longer exists\" on HMR for a route whose page file was removed (leftover empty directories, old persistent cache)",
 				"author": "20syldev",
 				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 103661,
-				"title": "Turbopack Error: Access is denied. (os error 5)",
-				"author": "gauravsharma8155",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 77537,
-				"title": "Multi-tenant app without a root /app/layout.js",
-				"author": "kcrwfrd",
-				"category": "Help"
-			},
-			{
-				"number": 78807,
-				"title": "Are ALL files on _next/static served with immutable cache?",
-				"author": "benjavicente",
-				"category": "Help"
-			},
-			{
-				"number": 78927,
-				"title": "Why can't I use any code organization tool for setting cookies?",
-				"author": "gcb",
-				"category": "Help"
-			},
-			{
-				"number": 75951,
-				"title": "Question: Data caching behavior with fetch tags option",
-				"author": "choi1five",
-				"category": "Help"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -575,209 +565,207 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 23861,
-				"runId": 51938848306,
+				"number": 2704,
+				"runId": 52101147862,
+				"title": "[DOM] Add shapeImageThreshold and missing CSS properties to isUnitlessNumber",
+				"workflow": "(Shared) Cleanup Merged Branch Caches",
+				"status": "completed successfully",
+				"branch": "ShakilUrRehman21:fix/unitless-css-properties"
+			},
+			{
+				"number": 23885,
+				"runId": 52099319129,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 21204,
-				"runId": 51938694337,
+				"number": 21228,
+				"runId": 52099068430,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 23860,
-				"runId": 51932459536,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
+				"number": 2703,
+				"runId": 52097072426,
+				"title": "[DOM] Use SyntheticUIEvent for onResize",
+				"workflow": "(Shared) Cleanup Merged Branch Caches",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "ShakilUrRehman21:fix/synthetic-ui-event-resize"
 			},
 			{
-				"number": 21203,
-				"runId": 51932294644,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23859,
-				"runId": 51926063973,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 21202,
-				"runId": 51925884872,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23858,
-				"runId": 51919900663,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 21201,
-				"runId": 51919711797,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23857,
-				"runId": 51913472586,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 21200,
-				"runId": 51913308624,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 23856,
-				"runId": 51907718517,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 21199,
-				"runId": 51907444641,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 1419,
-				"runId": 51906750337,
-				"title": "(Compiler) Discord Notify",
-				"workflow": "(Compiler) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 9432,
-				"runId": 51906749465,
-				"title": "[compiler] Re-evaluate stateful RegExp literals on every render",
-				"workflow": "(Compiler) Playground",
-				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-regexp-literal-global-state"
-			},
-			{
-				"number": 1694,
-				"runId": 51906749386,
-				"title": "[compiler] Re-evaluate stateful RegExp literals on every render",
-				"workflow": "React Compiler (Rust)",
-				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-regexp-literal-global-state"
-			},
-			{
-				"number": 9436,
-				"runId": 51906749370,
-				"title": "[compiler] Re-evaluate stateful RegExp literals on every render",
-				"workflow": "(Compiler) TypeScript",
-				"status": "failed",
-				"branch": "zhoubiao188:fix-regexp-literal-global-state"
-			},
-			{
-				"number": 24955,
-				"runId": 51906749353,
-				"title": "[compiler] Re-evaluate stateful RegExp literals on every render",
-				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-regexp-literal-global-state"
-			},
-			{
-				"number": 6052,
-				"runId": 51906749271,
-				"title": "(Shared) Label Core Team PRs",
-				"workflow": "(Shared) Label Core Team PRs",
-				"status": "failed at startup"
-			},
-			{
-				"number": 10566,
-				"runId": 51906318726,
+				"number": 10583,
+				"runId": 52097043124,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 18605,
-				"runId": 51906314567,
-				"title": "Revert \"worktree script improvements\"",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "asyrafmsyafiq95-beep:revert-35603-worktree-script"
+				"number": 23884,
+				"runId": 52092560764,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
 			},
 			{
-				"number": 24954,
-				"runId": 51906314471,
-				"title": "Revert \"worktree script improvements\"",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "asyrafmsyafiq95-beep:revert-35603-worktree-script"
+				"number": 21227,
+				"runId": 52092380143,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
 			},
 			{
-				"number": 14966,
-				"runId": 51906314305,
-				"title": "Revert \"worktree script improvements\"",
+				"number": 10582,
+				"runId": 52088892064,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 14975,
+				"runId": 52088888761,
+				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
 				"workflow": "(Runtime) ESLint Plugin E2E",
 				"status": "requires action with the application",
-				"branch": "asyrafmsyafiq95-beep:revert-35603-worktree-script"
+				"branch": "gibkim:perf/devtools-append-children"
 			},
 			{
-				"number": 3780,
-				"runId": 51906312333,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
+				"number": 18614,
+				"runId": 52088888614,
+				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "gibkim:perf/devtools-append-children"
+			},
+			{
+				"number": 24968,
+				"runId": 52088888612,
+				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "gibkim:perf/devtools-append-children"
+			},
+			{
+				"number": 10581,
+				"runId": 52088797000,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 685,
+				"runId": 52088794861,
+				"title": "(DevTools) Discord Notify",
+				"workflow": "(DevTools) Discord Notify",
 				"status": "failed at startup"
 			},
 			{
-				"number": 6051,
-				"runId": 51906311039,
+				"number": 18613,
+				"runId": 52088793821,
+				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "gibkim:perf/devtools-append-children"
+			},
+			{
+				"number": 14974,
+				"runId": 52088793805,
+				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "gibkim:perf/devtools-append-children"
+			},
+			{
+				"number": 24967,
+				"runId": 52088793780,
+				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "gibkim:perf/devtools-append-children"
+			},
+			{
+				"number": 6060,
+				"runId": 52088793657,
 				"title": "(Shared) Label Core Team PRs",
 				"workflow": "(Shared) Label Core Team PRs",
 				"status": "failed at startup"
 			},
 			{
-				"number": 2551,
-				"runId": 51906266816,
-				"title": "(Shared) Cleanup Stale Branch Caches",
-				"workflow": "(Shared) Cleanup Stale Branch Caches",
+				"number": 10580,
+				"runId": 52086281144,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 23883,
+				"runId": 52085873104,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
-			}
-		],
-		"/react/react/actions/runs/51906749465": [
+			},
 			{
-				"runId": 51906749465,
-				"number": 9432,
-				"title": "[compiler] Re-evaluate stateful RegExp literals on every render",
+				"number": 21226,
+				"runId": 52085679780,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 6059,
+				"runId": 52082138085,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 9440,
+				"runId": 52082137101,
+				"title": "[compiler] Propagate reactive control through maybe-throw splits",
+				"workflow": "(Compiler) TypeScript",
+				"status": "completed successfully",
+				"branch": "zhoubiao188:fix-reactive-control-maybe-throw"
+			},
+			{
+				"number": 1698,
+				"runId": 52082137094,
+				"title": "[compiler] Propagate reactive control through maybe-throw splits",
+				"workflow": "React Compiler (Rust)",
+				"status": "completed successfully",
+				"branch": "zhoubiao188:fix-reactive-control-maybe-throw"
+			},
+			{
+				"number": 9436,
+				"runId": 52082137044,
+				"title": "[compiler] Propagate reactive control through maybe-throw splits",
 				"workflow": "(Compiler) Playground",
 				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-regexp-literal-global-state"
+				"branch": "zhoubiao188:fix-reactive-control-maybe-throw"
+			},
+			{
+				"number": 24966,
+				"runId": 52082136968,
+				"title": "[compiler] Propagate reactive control through maybe-throw splits",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "zhoubiao188:fix-reactive-control-maybe-throw"
+			}
+		],
+		"/react/react/actions/runs/52101147862": [
+			{
+				"runId": 52101147862,
+				"number": 2704,
+				"title": "[DOM] Add shapeImageThreshold and missing CSS properties to isUnitlessNumber",
+				"workflow": "(Shared) Cleanup Merged Branch Caches",
+				"status": "completed successfully",
+				"branch": "ShakilUrRehman21:fix/unitless-css-properties"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -852,12 +840,12 @@
 				"title": "[Flight] Let encodeFormAction reuse the default encoding"
 			},
 			{
-				"number": 30691,
-				"title": "[React 19] No re-render after 'useActionState' action queue finishes"
-			},
-			{
 				"number": 36996,
 				"title": "Bug:"
+			},
+			{
+				"number": 30691,
+				"title": "[React 19] No re-render after 'useActionState' action queue finishes"
 			},
 			{
 				"number": 35399,
@@ -866,5 +854,5 @@
 		]
 	},
 	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/51906749465"
+	"runPage": "/react/react/actions/runs/52101147862"
 }
