@@ -9,12 +9,90 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/52101147862": "run.html",
+		"/react/react/actions/runs/52306923526": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
+			{
+				"number": 38980,
+				"title": "[compiler] Resolve function declaration names in the parent scope",
+				"author": "ammarsufyan",
+				"state": "open"
+			},
+			{
+				"number": 38978,
+				"title": "[DevTools] Safely format Symbol and null-prototype console substitutions",
+				"author": "Dhanushkumarreddy0204",
+				"state": "open"
+			},
+			{
+				"number": 38977,
+				"title": "[React] Avoid regex and lookup allocation in ReactChildren key escaping",
+				"author": "AurelienPillevesse",
+				"state": "open"
+			},
+			{
+				"number": 38976,
+				"title": "[Fizz] Skip the char-by-char scan in escapeHtml when escapes are sparse",
+				"author": "AurelienPillevesse",
+				"state": "open"
+			},
+			{
+				"number": 38975,
+				"title": "[Fizz] Combine attribute chunks into one to avoid duplicate UTF-8 encoding",
+				"author": "lucasgelfond",
+				"state": "open"
+			},
+			{
+				"number": 38974,
+				"title": "[DOM] Remove the IE11 workaround when restoring selections",
+				"author": "adityaraj9110",
+				"state": "open"
+			},
+			{
+				"number": 38972,
+				"title": "[DevTools] Don't duplicate elements in unionOfTwoArrays",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38970,
+				"title": "[DevTools] Avoid throwing on Symbol and null-prototype console substitutions",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38969,
+				"title": "[DevTools] Recognize Activity elements when formatting previews",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38968,
+				"title": "[react-is] Recognize Activity elements in typeOf()",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38964,
+				"title": "[DOM] Avoid assigning textarea defaultValue when unchanged",
+				"author": "suveshmoza",
+				"state": "open"
+			},
+			{
+				"number": 38963,
+				"title": "[DOM] Keep input tracker in sync after form reset",
+				"author": "gwizxs",
+				"state": "open"
+			},
+			{
+				"number": 38962,
+				"title": "Fix optional chaining crash inside try catch",
+				"author": "Hashim1999164",
+				"state": "open"
+			},
 			{
 				"number": 38961,
 				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
@@ -86,92 +164,6 @@
 				"title": "fix(devtools): use Object.prototype.hasOwnProperty.call in hydrate()",
 				"author": "Roxen-AS",
 				"state": "open"
-			},
-			{
-				"number": 38945,
-				"title": "Bump semver from 6.3.1 to 6.3.2 in /compiler/apps/playground",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 38944,
-				"title": "[compiler] Reproduce continue targeting the outer label of a loop",
-				"author": "jipeng6036-del",
-				"state": "open"
-			},
-			{
-				"number": 38942,
-				"title": "[DOM] Use safe own-property checks for style objects",
-				"author": "asimawdah",
-				"state": "open"
-			},
-			{
-				"number": 38941,
-				"title": "[Fiber] Apply text updates to the destination clones of a gesture",
-				"author": "Sami-Juhani",
-				"state": "open"
-			},
-			{
-				"number": 38940,
-				"title": "[DOM] Fix false hydration mismatch for defaultValue on custom elements",
-				"author": "arthur-mountain",
-				"state": "open"
-			},
-			{
-				"number": 38939,
-				"title": "[Fiber] Fix missing duplicate key warning for lazy children",
-				"author": "arthur-mountain",
-				"state": "open"
-			},
-			{
-				"number": 38938,
-				"title": "[Flight] Fix useActionState result going to the wrong action",
-				"author": "arthur-mountain",
-				"state": "open"
-			},
-			{
-				"number": 38937,
-				"title": "[DevTools] Avoid unbound hasOwnProperty in hydrate()",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 38936,
-				"title": "[DevTools] Preserve lone surrogates in utfEncodeString",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 38933,
-				"title": "[compiler] Skip compilation when both Symbol and globalThis are shadowed (TS + Rust)",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 38931,
-				"title": "Bump axios from 1.7.4 to 1.23.0 in /compiler",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 38929,
-				"title": "[Fiber] Keep lanes when useDeferredValue defers in a render that may be thrown away",
-				"author": "duyduc-dev",
-				"state": "open"
-			},
-			{
-				"number": 38927,
-				"title": "[compiler] Fix DCE on intermediate value block instructions ending in maybe-throw",
-				"author": "hybridBangali",
-				"state": "open"
 			}
 		],
 		"/react/react/pull/9713": [
@@ -208,6 +200,47 @@
 			}
 		],
 		"/react/react/issues": [
+			{
+				"number": 38979,
+				"title": "[Compiler Bug]:",
+				"author": "oriSomething",
+				"labels": [
+					"Status: Unconfirmed",
+					"Type: Bug"
+				]
+			},
+			{
+				"number": 38973,
+				"title": "Bug:",
+				"author": "sadriddinnormamatov-droid",
+				"labels": [
+					"Status: Unconfirmed"
+				]
+			},
+			{
+				"number": 38971,
+				"title": "[DevTools] unionOfTwoArrays appends duplicate elements from the second array",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38967,
+				"title": "[DevTools] formatConsoleArgumentsToSingleString throws on Symbol and null-prototype substitutions",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38966,
+				"title": "[DevTools] Activity elements are shown as NotImplementedInDevtools in previews",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38965,
+				"title": "[react-is] typeOf() does not recognize Activity elements",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
 			{
 				"number": 38957,
 				"title": "[DevTools] formatDataForPreview emits unbounded previews for long strings and Object(undefined) for iterables without size",
@@ -329,52 +362,6 @@
 				"number": 38869,
 				"title": "Include a LICENSE file and copyright attribution in the client-only npm package",
 				"author": "thomaschall"
-			},
-			{
-				"number": 38827,
-				"title": "wwjd.wwyd.wdid@gmail.com",
-				"author": "wwjdwwydwdid-pixel"
-			},
-			{
-				"number": 38817,
-				"title": "Bug: renderToPipeableStream from the Bun build of react-dom/server writes every chunk to the destination unbuffered",
-				"author": "fdumay",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38808,
-				"title": "[Compiler Bug]: Stale output when a memoized block reassigns a variable it depends on",
-				"author": "spokodev",
-				"state": "open"
-			},
-			{
-				"number": 38789,
-				"title": "Bug: [Fizz][Flight] A finished render keeps its callbacks and writtenObjects while async work from the render is pending",
-				"author": "bokeeeey",
-				"state": "open"
-			},
-			{
-				"number": 38764,
-				"title": "[Compiler Bug]:     Result combinators reject valid Ok-to-Err and Err-to-Ok chains",
-				"author": "durgaprasad-mr",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38763,
-				"title": "[Compiler Bug]: TypeScript function overloads (TSDeclareFunction) on components lead to invalid compiler output",
-				"author": "nickrobson",
-				"state": "open",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
 			}
 		],
 		"/react/react/issues/10": [
@@ -403,6 +390,78 @@
 				"title": "Migrating to Turbopack: What's blocking you?",
 				"author": "bgw",
 				"category": "Feedback"
+			},
+			{
+				"number": 103966,
+				"title": "NuktaQR: open-source dynamic QR codes and hosted pages built on Next.js 15 and React 19",
+				"author": "princenzmw",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103940,
+				"title": "Catch SEO regressions in Next.js before deploying",
+				"author": "25mohit",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103964,
+				"title": "Five coding agents fixed a page in my Next.js app that was 49 px too wide on a phone",
+				"author": "mustafaautomation",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103957,
+				"title": "Running 0-Import Formal Wasm64 Compliance & PDF/UA-1 Verifiers Under Strict Next.js CSP (Zero Server Round-Trips)",
+				"author": "neuramance",
+				"category": "Show and tell"
+			},
+			{
+				"number": 91824,
+				"title": "Horizontal Scaling with a Custom Redis cacheHandler on a Self-Hosted Next.js Setup — Is This Approach Complete?",
+				"author": "bogdanishere",
+				"category": "App Router"
+			},
+			{
+				"number": 101605,
+				"title": "Per-user cost metering for a Claude agent in Next.js (price snapshots, plan caps)",
+				"author": "agentwrightapp",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103948,
+				"title": "Existing licence/notice record for SWC GNU 15.5.31",
+				"author": "SamuelGodfrey1993",
+				"category": "Help"
+			},
+			{
+				"number": 79932,
+				"title": "How does Next.js 15 DevTools detect page loading state, and how can I implement a similar loading indicator in my app?",
+				"author": "rajatnai49",
+				"category": "Help"
+			},
+			{
+				"number": 59409,
+				"title": "How can I complete metadata and page rendering on a page with just one request?",
+				"author": "huglemon",
+				"category": "Help"
+			},
+			{
+				"number": 72440,
+				"title": "How to configure turbopack to transform CSS classes to camelCase?",
+				"author": "Maclay74",
+				"category": "Help"
+			},
+			{
+				"number": 77361,
+				"title": "how to batch import files",
+				"author": "FanetheDivine",
+				"category": "Help"
+			},
+			{
+				"number": 91638,
+				"title": "Please provide working example how to use turbopack module types",
+				"author": "megastels",
+				"category": "Show and tell"
 			},
 			{
 				"number": 87723,
@@ -481,78 +540,6 @@
 				"title": "Turbopack Error: Failed to write app endpoint /_not-found/page",
 				"author": "thatmaxplayle",
 				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 103635,
-				"title": "Turbopack Error: [project]/src/lib/golden-album-storage.ts [app-route] (ecmascript)",
-				"author": "ishlamshakib-pixel",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 76945,
-				"title": "Are allowedOrigins in next.config.ts consumed in runtime?",
-				"author": "eliranbenishai",
-				"category": "Help"
-			},
-			{
-				"number": 103776,
-				"title": "Release build records for Next.js 16.3.8 musl SWC binaries",
-				"author": "paul-leo",
-				"category": "Help"
-			},
-			{
-				"number": 84536,
-				"title": "Next.js 15 server crashes with segmentation fault on Linux when loading images (works with sudo or unoptimized: true)",
-				"author": "pawelgontarz",
-				"category": "Help"
-			},
-			{
-				"number": 61457,
-				"title": "Api routes or Route handlers for API?",
-				"author": "michele-gobbi",
-				"category": "App Router"
-			},
-			{
-				"number": 103896,
-				"title": "buymeatokens: open-source support pages for maintainers' AI tool bills",
-				"author": "Renanuya",
-				"category": "Show and tell"
-			},
-			{
-				"number": 85364,
-				"title": "while stale option desn't work?",
-				"author": "mblandr",
-				"category": "App Router"
-			},
-			{
-				"number": 61025,
-				"title": "Sitemap index",
-				"author": "omerp-explorium",
-				"category": "Ideas"
-			},
-			{
-				"number": 103580,
-				"title": "AppRouter-Server Actions Runtime allowed origins",
-				"author": "manni497",
-				"category": "App Router"
-			},
-			{
-				"number": 103257,
-				"title": "Internal panic outside the per-task panic boundary",
-				"author": "shiridev1993",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 102455,
-				"title": "Turbopack Error: Failed to write app endpoint /catalog/tops/tees/page",
-				"author": "hatimhunaid241",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 103174,
-				"title": "Turbopack dev panic: \"Cell AppPageLoaderTree no longer exists\" on HMR for a route whose page file was removed (leftover empty directories, old persistent cache)",
-				"author": "20syldev",
-				"category": "Turbopack Error Report"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -565,207 +552,211 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 2704,
-				"runId": 52101147862,
-				"title": "[DOM] Add shapeImageThreshold and missing CSS properties to isUnitlessNumber",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
-				"status": "completed successfully",
-				"branch": "ShakilUrRehman21:fix/unitless-css-properties"
-			},
-			{
-				"number": 23885,
-				"runId": 52099319129,
+				"number": 23912,
+				"runId": 52312004699,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 21228,
-				"runId": 52099068430,
+				"number": 21255,
+				"runId": 52311661983,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 2703,
-				"runId": 52097072426,
-				"title": "[DOM] Use SyntheticUIEvent for onResize",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
-				"status": "completed successfully",
-				"branch": "ShakilUrRehman21:fix/synthetic-ui-event-resize"
-			},
-			{
-				"number": 10583,
-				"runId": 52097043124,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 23884,
-				"runId": 52092560764,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 21227,
-				"runId": 52092380143,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 10582,
-				"runId": 52088892064,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 14975,
-				"runId": 52088888761,
-				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "requires action with the application",
-				"branch": "gibkim:perf/devtools-append-children"
-			},
-			{
-				"number": 18614,
-				"runId": 52088888614,
-				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "gibkim:perf/devtools-append-children"
-			},
-			{
-				"number": 24968,
-				"runId": 52088888612,
-				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
+				"number": 25000,
+				"runId": 52310308052,
+				"title": "[compiler] Resolve function declaration names in the parent scope",
 				"workflow": "(Shared) Lint",
 				"status": "requires action with the application",
-				"branch": "gibkim:perf/devtools-append-children"
+				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
 			},
 			{
-				"number": 10581,
-				"runId": 52088797000,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
+				"number": 9446,
+				"runId": 52310307922,
+				"title": "[compiler] Resolve function declaration names in the parent scope",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
 			},
 			{
-				"number": 685,
-				"runId": 52088794861,
-				"title": "(DevTools) Discord Notify",
-				"workflow": "(DevTools) Discord Notify",
+				"number": 9442,
+				"runId": 52310307812,
+				"title": "[compiler] Resolve function declaration names in the parent scope",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
+			},
+			{
+				"number": 1704,
+				"runId": 52310307650,
+				"title": "[compiler] Resolve function declaration names in the parent scope",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
+			},
+			{
+				"number": 1423,
+				"runId": 52309789862,
+				"title": "(Compiler) Discord Notify",
+				"workflow": "(Compiler) Discord Notify",
 				"status": "failed at startup"
 			},
 			{
-				"number": 18613,
-				"runId": 52088793821,
-				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
-				"workflow": "(Runtime) Build and Test",
+				"number": 1703,
+				"runId": 52309788233,
+				"title": "[compiler] Resolve function declaration names in the parent scope",
+				"workflow": "React Compiler (Rust)",
 				"status": "requires action with the application",
-				"branch": "gibkim:perf/devtools-append-children"
+				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
 			},
 			{
-				"number": 14974,
-				"runId": 52088793805,
-				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
-				"workflow": "(Runtime) ESLint Plugin E2E",
+				"number": 9441,
+				"runId": 52309788100,
+				"title": "[compiler] Resolve function declaration names in the parent scope",
+				"workflow": "(Compiler) Playground",
 				"status": "requires action with the application",
-				"branch": "gibkim:perf/devtools-append-children"
+				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
 			},
 			{
-				"number": 24967,
-				"runId": 52088793780,
-				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
+				"number": 9445,
+				"runId": 52309788089,
+				"title": "[compiler] Resolve function declaration names in the parent scope",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
+			},
+			{
+				"number": 24999,
+				"runId": 52309787938,
+				"title": "[compiler] Resolve function declaration names in the parent scope",
 				"workflow": "(Shared) Lint",
 				"status": "requires action with the application",
-				"branch": "gibkim:perf/devtools-append-children"
+				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
 			},
 			{
-				"number": 6060,
-				"runId": 52088793657,
+				"number": 6073,
+				"runId": 52309787756,
 				"title": "(Shared) Label Core Team PRs",
 				"workflow": "(Shared) Label Core Team PRs",
 				"status": "failed at startup"
 			},
 			{
-				"number": 10580,
-				"runId": 52086281144,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 23883,
-				"runId": 52085873104,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
+				"number": 24998,
+				"runId": 52306923526,
+				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
+				"workflow": "(Shared) Lint",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
 			},
 			{
-				"number": 21226,
-				"runId": 52085679780,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
+				"number": 1702,
+				"runId": 52306923486,
+				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
+				"workflow": "React Compiler (Rust)",
 				"status": "completed successfully",
-				"branch": "main"
+				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
 			},
 			{
-				"number": 6059,
-				"runId": 52082138085,
-				"title": "(Shared) Label Core Team PRs",
-				"workflow": "(Shared) Label Core Team PRs",
-				"status": "failed at startup"
+				"number": 9444,
+				"runId": 52306923460,
+				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
+				"workflow": "(Compiler) TypeScript",
+				"status": "completed successfully",
+				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
 			},
 			{
 				"number": 9440,
-				"runId": 52082137101,
-				"title": "[compiler] Propagate reactive control through maybe-throw splits",
-				"workflow": "(Compiler) TypeScript",
-				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-reactive-control-maybe-throw"
-			},
-			{
-				"number": 1698,
-				"runId": 52082137094,
-				"title": "[compiler] Propagate reactive control through maybe-throw splits",
-				"workflow": "React Compiler (Rust)",
-				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-reactive-control-maybe-throw"
-			},
-			{
-				"number": 9436,
-				"runId": 52082137044,
-				"title": "[compiler] Propagate reactive control through maybe-throw splits",
+				"runId": 52306923128,
+				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
 				"workflow": "(Compiler) Playground",
-				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-reactive-control-maybe-throw"
+				"status": "failed",
+				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
 			},
 			{
-				"number": 24966,
-				"runId": 52082136968,
-				"title": "[compiler] Propagate reactive control through maybe-throw splits",
+				"number": 9443,
+				"runId": 52302253435,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
+			},
+			{
+				"number": 9439,
+				"runId": 52302253392,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
+			},
+			{
+				"number": 24997,
+				"runId": 52302253356,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
 				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
+			},
+			{
+				"number": 1701,
+				"runId": 52302253274,
+				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
+			},
+			{
+				"number": 10635,
+				"runId": 52302036202,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 18640,
+				"runId": 52302031033,
+				"title": "[Flight] Reject null-prototype objects in encodeReply with temporary references",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "TIMMLOPK:fix-encode-reply-null-prototype"
+			},
+			{
+				"number": 24996,
+				"runId": 52302030965,
+				"title": "[Flight] Reject null-prototype objects in encodeReply with temporary references",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "TIMMLOPK:fix-encode-reply-null-prototype"
+			},
+			{
+				"number": 15001,
+				"runId": 52302030919,
+				"title": "[Flight] Reject null-prototype objects in encodeReply with temporary references",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "TIMMLOPK:fix-encode-reply-null-prototype"
+			},
+			{
+				"number": 23911,
+				"runId": 52301798431,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-reactive-control-maybe-throw"
+				"branch": "main"
 			}
 		],
-		"/react/react/actions/runs/52101147862": [
+		"/react/react/actions/runs/52306923526": [
 			{
-				"runId": 52101147862,
-				"number": 2704,
-				"title": "[DOM] Add shapeImageThreshold and missing CSS properties to isUnitlessNumber",
-				"workflow": "(Shared) Cleanup Merged Branch Caches",
+				"runId": 52306923526,
+				"number": 24998,
+				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
+				"workflow": "(Shared) Lint",
 				"status": "completed successfully",
-				"branch": "ShakilUrRehman21:fix/unitless-css-properties"
+				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -854,5 +845,5 @@
 		]
 	},
 	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/52101147862"
+	"runPage": "/react/react/actions/runs/52306923526"
 }
