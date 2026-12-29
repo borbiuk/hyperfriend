@@ -9,12 +9,94 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/52306923526": "run.html",
+		"/react/react/actions/runs/52526705016": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
+			{
+				"number": 38996,
+				"title": "[Perf Tracks] Mark changed Promise props as removed and added",
+				"author": "arthur-mountain",
+				"state": "open"
+			},
+			{
+				"number": 38995,
+				"title": "[Compiler] Reproduce missed memoization across an intervening hook",
+				"author": "Dhanushkumarreddy0204",
+				"state": "open"
+			},
+			{
+				"number": 38994,
+				"title": "Fix compiler static method 38880",
+				"author": "Dhanushkumarreddy0204",
+				"state": "open"
+			},
+			{
+				"number": 38993,
+				"title": "[DevTools] Don't throw when previewing a null-prototype iterable",
+				"author": "intertermux-code",
+				"state": "open"
+			},
+			{
+				"number": 38992,
+				"title": "[DevTools] Handle iterables without a constructor in formatDataForPreview",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38990,
+				"title": "[DevTools] Preserve symbols and non-finite numbers in serializeToString",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38988,
+				"title": "[compiler] Don't outline functions that reference enclosing-function locals",
+				"author": "himself65",
+				"state": "open"
+			},
+			{
+				"number": 38987,
+				"title": "[ci] Avoid ETXTBSY in the playground's compiler install",
+				"author": "EmileBrunelle",
+				"state": "open"
+			},
+			{
+				"number": 38986,
+				"title": "[DOM] Avoid warning when preconnect omits crossOrigin",
+				"author": "m-negahi",
+				"state": "open"
+			},
+			{
+				"number": 38985,
+				"title": "[compiler] Preserve hoisted Jest mock factories",
+				"author": "RIYA1001",
+				"state": "open"
+			},
+			{
+				"number": 38984,
+				"title": "Bump node-forge from 1.4.3 to 1.5.0",
+				"author": "dependabot[bot]",
+				"state": "open",
+				"labels": [
+					"dependencies",
+					"javascript"
+				]
+			},
+			{
+				"number": 38983,
+				"title": "[Fizz] Cache component stack frames in production",
+				"author": "ammarsufyan",
+				"state": "open"
+			},
+			{
+				"number": 38982,
+				"title": "[compiler] Fix invalid output when JSX outlining hits a hyphenated prop",
+				"author": "carlosrobert0",
+				"state": "open"
+			},
 			{
 				"number": 38980,
 				"title": "[compiler] Resolve function declaration names in the parent scope",
@@ -86,84 +168,6 @@
 				"title": "[DOM] Keep input tracker in sync after form reset",
 				"author": "gwizxs",
 				"state": "open"
-			},
-			{
-				"number": 38962,
-				"title": "Fix optional chaining crash inside try catch",
-				"author": "Hashim1999164",
-				"state": "open"
-			},
-			{
-				"number": 38961,
-				"title": "[DevTools] Avoid repeatedly copying sibling lists when rebuilding profiler commits",
-				"author": "gibkim",
-				"state": "open"
-			},
-			{
-				"number": 38960,
-				"title": "[compiler] Propagate reactive control through maybe-throw splits",
-				"author": "zhoubiao188",
-				"state": "open"
-			},
-			{
-				"number": 38959,
-				"title": "[compiler] Stop ESLint suppression ranges at matching eslint-enable",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 38958,
-				"title": "[DevTools] Truncate long string previews and handle iterables without size",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 38956,
-				"title": "[Flight] Close the stream when a detached typed array fails to serialize",
-				"author": "jipeng6036-del",
-				"state": "open"
-			},
-			{
-				"number": 38955,
-				"title": "[Flight] Resolve a relative sourceMappingURL against the module URL in the Node loaders",
-				"author": "Dev-next-gen",
-				"state": "open"
-			},
-			{
-				"number": 38953,
-				"title": "[eslint-plugin-react-hooks] Allow use() in try/finally without catch",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 38952,
-				"title": "[react-refresh] Handle cycles in custom hook signatures",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 38949,
-				"title": "[compiler] Re-evaluate stateful RegExp literals on every render",
-				"author": "zhoubiao188",
-				"state": "open"
-			},
-			{
-				"number": 38948,
-				"title": "Revert \"worktree script improvements\"",
-				"author": "asyrafmsyafiq95-beep",
-				"state": "open"
-			},
-			{
-				"number": 38947,
-				"title": "[DOM] Handle selectionchange from text controls and preserve selection direction",
-				"author": "ppzzxx",
-				"state": "draft"
-			},
-			{
-				"number": 38946,
-				"title": "fix(devtools): use Object.prototype.hasOwnProperty.call in hydrate()",
-				"author": "Roxen-AS",
-				"state": "open"
 			}
 		],
 		"/react/react/pull/9713": [
@@ -201,9 +205,27 @@
 		],
 		"/react/react/issues": [
 			{
+				"number": 38991,
+				"title": "[DevTools] formatDataForPreview throws on iterables with a null prototype",
+				"author": "shuhuNB515"
+			},
+			{
+				"number": 38989,
+				"title": "[DevTools] Copy value to clipboard drops symbols and turns NaN/Infinity into null",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 38981,
+				"title": "Bug: [Fizz] reading componentStack is about 35 times slower in production than in development",
+				"author": "ceolinwill",
+				"state": "open"
+			},
+			{
 				"number": 38979,
 				"title": "[Compiler Bug]:",
 				"author": "oriSomething",
+				"state": "open",
 				"labels": [
 					"Status: Unconfirmed",
 					"Type: Bug"
@@ -340,28 +362,6 @@
 				"title": "[Flight] Cancelled renderToReadableStream never cleans up its taint queue: memory leak, quadratic with experimental_taintUniqueValue",
 				"author": "paktos-ltd",
 				"state": "open"
-			},
-			{
-				"number": 38880,
-				"title": "[Compiler Bug]: React Compiler fails to memoize static calls with mixed dependencies",
-				"author": "janschaible",
-				"labels": [
-					"Status: Unconfirmed",
-					"Type: Bug"
-				]
-			},
-			{
-				"number": 38872,
-				"title": "Bug: React.lazy ignores already-fulfilled tracked thenable status in lazyInitializer",
-				"author": "m-elagamy",
-				"labels": [
-					"Status: Unconfirmed"
-				]
-			},
-			{
-				"number": 38869,
-				"title": "Include a LICENSE file and copyright attribution in the client-only npm package",
-				"author": "thomaschall"
 			}
 		],
 		"/react/react/issues/10": [
@@ -392,9 +392,81 @@
 				"category": "Feedback"
 			},
 			{
-				"number": 103966,
-				"title": "NuktaQR: open-source dynamic QR codes and hosted pages built on Next.js 15 and React 19",
-				"author": "princenzmw",
+				"number": 103996,
+				"title": "Qs",
+				"author": "qse502",
+				"category": "App Router"
+			},
+			{
+				"number": 103992,
+				"title": "Add a codemod to migrate the deprecated priority prop to preload in next/image",
+				"author": "zhyd1997",
+				"category": "Ideas"
+			},
+			{
+				"number": 103994,
+				"title": "Vercel AI SDK usage tracking in Next.js with PostgreSQL — one model call across duplicate requests",
+				"author": "NexusFox88",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103985,
+				"title": "Docs: list community translations (Arabic version available)",
+				"author": "moamen-ui",
+				"category": "Ideas"
+			},
+			{
+				"number": 10640,
+				"title": "Companies / Sites using Next.js",
+				"author": "timneutkens",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103990,
+				"title": "A practical SEO checklist for Next.js sites: rendering, metadata, and internal links",
+				"author": "searchenginesignals",
+				"category": "Show and tell"
+			},
+			{
+				"number": 79932,
+				"title": "How does Next.js 15 DevTools detect page loading state, and how can I implement a similar loading indicator in my app?",
+				"author": "rajatnai49",
+				"category": "Help"
+			},
+			{
+				"number": 74144,
+				"title": "ISG with app router",
+				"author": "Mairkur",
+				"category": "Help"
+			},
+			{
+				"number": 73328,
+				"title": "How can I dynamically fetch cron job configurations from an external API and either update the vercel.json file or replace it dynamically based on the API data?",
+				"author": "ksrikhi",
+				"category": "Help"
+			},
+			{
+				"number": 101481,
+				"title": "Bundled @vercel/og is patched but still labeled 1.0.1, so scanners flag GHSA-wx4j-mvgx-mqwp on fixed Next releases",
+				"author": "amoreno-sonatype",
+				"category": "Ideas"
+			},
+			{
+				"number": 82785,
+				"title": "Randomly Connection Closed behind NGINX reverse proxy",
+				"author": "IgorZanellaDev",
+				"category": "Help"
+			},
+			{
+				"number": 87723,
+				"title": "React Streaming hides JSON-LD from AI Crawlers (GPTBot, etc) - Proposed Solutions?",
+				"author": "Niqp",
+				"category": "Help"
+			},
+			{
+				"number": 101605,
+				"title": "Per-user cost metering for a Claude agent in Next.js (price snapshots, plan caps)",
+				"author": "agentwrightapp",
 				"category": "Show and tell"
 			},
 			{
@@ -404,10 +476,34 @@
 				"category": "Show and tell"
 			},
 			{
+				"number": 103966,
+				"title": "NuktaQR: open-source dynamic QR codes and hosted pages built on Next.js 15 and React 19",
+				"author": "princenzmw",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103970,
+				"title": "I built an interactive US States Map Quiz with Next.js and SVG",
+				"author": "lomakinigor96-alt",
+				"category": "Show and tell"
+			},
+			{
+				"number": 100787,
+				"title": "Upgrading from Next.js 15 to 16: what's blocking you?",
+				"author": "icyJoseph",
+				"category": "Feedback"
+			},
+			{
 				"number": 103964,
 				"title": "Five coding agents fixed a page in my Next.js app that was 49 px too wide on a phone",
 				"author": "mustafaautomation",
 				"category": "Show and tell"
+			},
+			{
+				"number": 99462,
+				"title": "Release-matched native notices and original marker-package source",
+				"author": "lgagamel",
+				"category": "Help"
 			},
 			{
 				"number": 103957,
@@ -422,21 +518,9 @@
 				"category": "App Router"
 			},
 			{
-				"number": 101605,
-				"title": "Per-user cost metering for a Claude agent in Next.js (price snapshots, plan caps)",
-				"author": "agentwrightapp",
-				"category": "Show and tell"
-			},
-			{
 				"number": 103948,
 				"title": "Existing licence/notice record for SWC GNU 15.5.31",
 				"author": "SamuelGodfrey1993",
-				"category": "Help"
-			},
-			{
-				"number": 79932,
-				"title": "How does Next.js 15 DevTools detect page loading state, and how can I implement a similar loading indicator in my app?",
-				"author": "rajatnai49",
 				"category": "Help"
 			},
 			{
@@ -456,90 +540,6 @@
 				"title": "how to batch import files",
 				"author": "FanetheDivine",
 				"category": "Help"
-			},
-			{
-				"number": 91638,
-				"title": "Please provide working example how to use turbopack module types",
-				"author": "megastels",
-				"category": "Show and tell"
-			},
-			{
-				"number": 87723,
-				"title": "React Streaming hides JSON-LD from AI Crawlers (GPTBot, etc) - Proposed Solutions?",
-				"author": "Niqp",
-				"category": "Help"
-			},
-			{
-				"number": 68064,
-				"title": "Styles are not loaded when using standalone",
-				"author": "kamolovd",
-				"category": "App Router"
-			},
-			{
-				"number": 10640,
-				"title": "Companies / Sites using Next.js",
-				"author": "timneutkens",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103633,
-				"title": "When does a Next.js architecture stop scaling well?",
-				"author": "FATEMEH-Z-HASHEMI",
-				"category": "Help"
-			},
-			{
-				"number": 85382,
-				"title": "Add support for robots.txt Content-Signals",
-				"author": "lajawi",
-				"category": "Ideas"
-			},
-			{
-				"number": 84400,
-				"title": "Application crashes while navigating. (Error: Connection closed)",
-				"author": "Nayeem-XTREME",
-				"category": "Help"
-			},
-			{
-				"number": 103796,
-				"title": "Public type for the generated App Router route templates",
-				"author": "alipajand",
-				"category": "Ideas"
-			},
-			{
-				"number": 103906,
-				"title": "How Should We Design Caching Strategies for Production-Scale Next.js Applications?",
-				"author": "tapsina",
-				"category": "Help"
-			},
-			{
-				"number": 76266,
-				"title": "Does nextjs's rewrites support proxy sse interface",
-				"author": "liuzhaoxu1996",
-				"category": "Help"
-			},
-			{
-				"number": 82637,
-				"title": "Why does my Next.js app show a hydration error when using dynamic data?",
-				"author": "Prbarmo",
-				"category": "Help"
-			},
-			{
-				"number": 79347,
-				"title": "PrismaAdapter implementation on turborepo shared config",
-				"author": "RoggersOgao",
-				"category": "Help"
-			},
-			{
-				"number": 102244,
-				"title": "Internal Panic occured",
-				"author": "aslammmahetar",
-				"category": "Turbopack Error Report"
-			},
-			{
-				"number": 102551,
-				"title": "Turbopack Error: Failed to write app endpoint /_not-found/page",
-				"author": "thatmaxplayle",
-				"category": "Turbopack Error Report"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -552,211 +552,206 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 23912,
-				"runId": 52312004699,
+				"number": 10658,
+				"runId": 52528857659,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 23935,
+				"runId": 52527331813,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 21255,
-				"runId": 52311661983,
+				"number": 21278,
+				"runId": 52527040109,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 25000,
-				"runId": 52310308052,
-				"title": "[compiler] Resolve function declaration names in the parent scope",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
-			},
-			{
-				"number": 9446,
-				"runId": 52310307922,
-				"title": "[compiler] Resolve function declaration names in the parent scope",
-				"workflow": "(Compiler) TypeScript",
-				"status": "requires action with the application",
-				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
-			},
-			{
-				"number": 9442,
-				"runId": 52310307812,
-				"title": "[compiler] Resolve function declaration names in the parent scope",
-				"workflow": "(Compiler) Playground",
-				"status": "requires action with the application",
-				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
-			},
-			{
-				"number": 1704,
-				"runId": 52310307650,
-				"title": "[compiler] Resolve function declaration names in the parent scope",
-				"workflow": "React Compiler (Rust)",
-				"status": "requires action with the application",
-				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
-			},
-			{
-				"number": 1423,
-				"runId": 52309789862,
-				"title": "(Compiler) Discord Notify",
-				"workflow": "(Compiler) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 1703,
-				"runId": 52309788233,
-				"title": "[compiler] Resolve function declaration names in the parent scope",
-				"workflow": "React Compiler (Rust)",
-				"status": "requires action with the application",
-				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
-			},
-			{
-				"number": 9441,
-				"runId": 52309788100,
-				"title": "[compiler] Resolve function declaration names in the parent scope",
-				"workflow": "(Compiler) Playground",
-				"status": "requires action with the application",
-				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
-			},
-			{
-				"number": 9445,
-				"runId": 52309788089,
-				"title": "[compiler] Resolve function declaration names in the parent scope",
-				"workflow": "(Compiler) TypeScript",
-				"status": "requires action with the application",
-				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
-			},
-			{
-				"number": 24999,
-				"runId": 52309787938,
-				"title": "[compiler] Resolve function declaration names in the parent scope",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "ammarsufyan:fix/compiler-shadowed-function-declaration"
-			},
-			{
-				"number": 6073,
-				"runId": 52309787756,
-				"title": "(Shared) Label Core Team PRs",
-				"workflow": "(Shared) Label Core Team PRs",
-				"status": "failed at startup"
-			},
-			{
-				"number": 24998,
-				"runId": 52306923526,
-				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
-				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
-			},
-			{
-				"number": 1702,
-				"runId": 52306923486,
-				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
-				"workflow": "React Compiler (Rust)",
-				"status": "completed successfully",
-				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
-			},
-			{
-				"number": 9444,
-				"runId": 52306923460,
-				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
-				"workflow": "(Compiler) TypeScript",
-				"status": "completed successfully",
-				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
-			},
-			{
-				"number": 9440,
-				"runId": 52306923128,
-				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
-				"workflow": "(Compiler) Playground",
-				"status": "failed",
-				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
-			},
-			{
-				"number": 9443,
-				"runId": 52302253435,
-				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
-				"workflow": "(Compiler) TypeScript",
-				"status": "requires action with the application",
-				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
-			},
-			{
-				"number": 9439,
-				"runId": 52302253392,
-				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
-				"workflow": "(Compiler) Playground",
-				"status": "requires action with the application",
-				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
-			},
-			{
-				"number": 24997,
-				"runId": 52302253356,
-				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
-				"workflow": "(Shared) Lint",
-				"status": "requires action with the application",
-				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
-			},
-			{
-				"number": 1701,
-				"runId": 52302253274,
-				"title": "[compiler] Don't constant-propagate loads of module-local bindings",
-				"workflow": "React Compiler (Rust)",
-				"status": "requires action with the application",
-				"branch": "dibyx:fix/compiler-module-local-const-prop-v2"
-			},
-			{
-				"number": 10635,
-				"runId": 52302036202,
+				"number": 10657,
+				"runId": 52526709851,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 18640,
-				"runId": 52302031033,
-				"title": "[Flight] Reject null-prototype objects in encodeReply with temporary references",
-				"workflow": "(Runtime) Build and Test",
-				"status": "requires action with the application",
-				"branch": "TIMMLOPK:fix-encode-reply-null-prototype"
+				"number": 25020,
+				"runId": 52526705016,
+				"title": "[Perf Tracks] Mark changed Promise props as removed and added",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "arthur-mountain:fix-perf-track-promise-marker"
 			},
 			{
-				"number": 24996,
-				"runId": 52302030965,
-				"title": "[Flight] Reject null-prototype objects in encodeReply with temporary references",
+				"number": 15011,
+				"runId": 52526704890,
+				"title": "[Perf Tracks] Mark changed Promise props as removed and added",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "completed successfully",
+				"branch": "arthur-mountain:fix-perf-track-promise-marker"
+			},
+			{
+				"number": 18650,
+				"runId": 52526704800,
+				"title": "[Perf Tracks] Mark changed Promise props as removed and added",
+				"workflow": "(Runtime) Build and Test",
+				"status": "failed",
+				"branch": "arthur-mountain:fix-perf-track-promise-marker"
+			},
+			{
+				"number": 6086,
+				"runId": 52526703426,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 3796,
+				"runId": 52526701450,
+				"title": "(Runtime) Discord Notify",
+				"workflow": "(Runtime) Discord Notify",
+				"status": "failed at startup"
+			},
+			{
+				"number": 19,
+				"runId": 52522934508,
+				"title": "Running Copilot Code Review",
+				"workflow": "Copilot",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 9456,
+				"runId": 52522911075,
+				"title": "[Compiler] Reproduce missed memoization across an intervening hook",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "Dhanushkumarreddy0204:test-compiler-static-method-38880"
+			},
+			{
+				"number": 25019,
+				"runId": 52522910991,
+				"title": "[Compiler] Reproduce missed memoization across an intervening hook",
 				"workflow": "(Shared) Lint",
 				"status": "requires action with the application",
-				"branch": "TIMMLOPK:fix-encode-reply-null-prototype"
+				"branch": "Dhanushkumarreddy0204:test-compiler-static-method-38880"
 			},
 			{
-				"number": 15001,
-				"runId": 52302030919,
-				"title": "[Flight] Reject null-prototype objects in encodeReply with temporary references",
-				"workflow": "(Runtime) ESLint Plugin E2E",
+				"number": 1714,
+				"runId": 52522910955,
+				"title": "[Compiler] Reproduce missed memoization across an intervening hook",
+				"workflow": "React Compiler (Rust)",
 				"status": "requires action with the application",
-				"branch": "TIMMLOPK:fix-encode-reply-null-prototype"
+				"branch": "Dhanushkumarreddy0204:test-compiler-static-method-38880"
 			},
 			{
-				"number": 23911,
-				"runId": 52301798431,
+				"number": 9454,
+				"runId": 52522910794,
+				"title": "[Compiler] Reproduce missed memoization across an intervening hook",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "Dhanushkumarreddy0204:test-compiler-static-method-38880"
+			},
+			{
+				"number": 6085,
+				"runId": 52522905848,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 1429,
+				"runId": 52522903873,
+				"title": "(Compiler) Discord Notify",
+				"workflow": "(Compiler) Discord Notify",
+				"status": "failed at startup"
+			},
+			{
+				"number": 9455,
+				"runId": 52522085922,
+				"title": "Fix compiler static method 38880",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "Dhanushkumarreddy0204:fix-compiler-static-method-38880"
+			},
+			{
+				"number": 1713,
+				"runId": 52522085862,
+				"title": "Fix compiler static method 38880",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "Dhanushkumarreddy0204:fix-compiler-static-method-38880"
+			},
+			{
+				"number": 25018,
+				"runId": 52522085824,
+				"title": "Fix compiler static method 38880",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "Dhanushkumarreddy0204:fix-compiler-static-method-38880"
+			},
+			{
+				"number": 9453,
+				"runId": 52522085690,
+				"title": "Fix compiler static method 38880",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "Dhanushkumarreddy0204:fix-compiler-static-method-38880"
+			},
+			{
+				"number": 1428,
+				"runId": 52522082711,
+				"title": "(Compiler) Discord Notify",
+				"workflow": "(Compiler) Discord Notify",
+				"status": "failed at startup"
+			},
+			{
+				"number": 6084,
+				"runId": 52522080285,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 23934,
+				"runId": 52518033005,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
+			},
+			{
+				"number": 21277,
+				"runId": 52517568372,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 2564,
+				"runId": 52515940683,
+				"title": "(Shared) Cleanup Stale Branch Caches",
+				"workflow": "(Shared) Cleanup Stale Branch Caches",
+				"status": "completed successfully",
+				"branch": "main"
 			}
 		],
-		"/react/react/actions/runs/52306923526": [
+		"/react/react/actions/runs/52526705016": [
 			{
-				"runId": 52306923526,
-				"number": 24998,
-				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
+				"runId": 52526705016,
+				"number": 25020,
+				"title": "[Perf Tracks] Mark changed Promise props as removed and added",
 				"workflow": "(Shared) Lint",
 				"status": "completed successfully",
-				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
+				"branch": "arthur-mountain:fix-perf-track-promise-marker"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -803,10 +798,6 @@
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": [
 			{
-				"number": 37676,
-				"title": "Bug: createFastHash errors in FIPS environments"
-			},
-			{
 				"number": 30580,
 				"title": "[React 19] Controlled `<select>` component is subject to automatic form reset"
 			},
@@ -821,6 +812,10 @@
 			{
 				"number": 31695,
 				"title": "[React 19] Controlled checkboxes are reset by form submission and form.reset()"
+			},
+			{
+				"number": 37676,
+				"title": "Bug: createFastHash errors in FIPS environments"
 			},
 			{
 				"number": 15344,
@@ -845,5 +840,5 @@
 		]
 	},
 	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/52306923526"
+	"runPage": "/react/react/actions/runs/52526705016"
 }
