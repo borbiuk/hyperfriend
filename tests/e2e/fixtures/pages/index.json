@@ -9,176 +9,160 @@
 		"/vercel/next.js/discussions": "discussion-list.html",
 		"/vercel/next.js/discussions/10640": "discussion.html",
 		"/react/react/actions": "run-list.html",
-		"/react/react/actions/runs/52966234984": "run.html",
+		"/react/react/actions/runs/53254886490": "run.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": "search-pulls.html",
 		"/search?q=repo%3Areact%2Freact+useActionState&type=issues": "search-issues.html"
 	},
 	"items": {
 		"/react/react/pulls": [
 			{
-				"number": 39063,
-				"title": "[DOM] Match number inputs by their implicit spinbutton role in test selectors",
+				"number": 39122,
+				"title": "[eslint-plugin-react-hooks] Ignore qualified names in TypeScript type queries",
+				"author": "Manu577228",
+				"state": "open"
+			},
+			{
+				"number": 39121,
+				"title": "Exercise argument escaping with the current invalid-child error in ReactError tests",
+				"author": "Rosheed124",
+				"state": "open"
+			},
+			{
+				"number": 39120,
+				"title": "[React] Add useGlobalState and useGlobalSelector hooks for shared client state",
+				"author": "sarath263",
+				"state": "open"
+			},
+			{
+				"number": 39117,
+				"title": "[DOM] Match images without alt attributes by their implicit role",
 				"author": "zhoubiao188",
 				"state": "open"
 			},
 			{
-				"number": 39062,
-				"title": "Bump js-yaml from 3.14.1 to 3.15.3",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 39061,
-				"title": "[DevTools] Avoid matching longer StyleX class names by prefix",
-				"author": "paslin",
+				"number": 39116,
+				"title": "[Fizz] Keep false data-* and aria-* values on custom elements",
+				"author": "DagaVedant",
 				"state": "open"
 			},
 			{
-				"number": 39060,
+				"number": 39115,
+				"title": "[DOM] Don't leave \"null\" or \"undefined\" attributes on custom elements",
+				"author": "DagaVedant",
+				"state": "open"
+			},
+			{
+				"number": 39112,
+				"title": "[DevTools] Prevent overlapping Profiler flamegraph bars",
+				"author": "AryanPatel03",
+				"state": "open"
+			},
+			{
+				"number": 39111,
+				"title": "[DevTools] Validate persisted open-in-editor URL is a string",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39109,
+				"title": "[shared] Guard missing inner types in getComponentNameFromType",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39107,
+				"title": "[DevTools] Handle class instances without a constructor in formatDataForPreview",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39105,
+				"title": "[DevTools] Handle null rect entries in areEqualRects",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39103,
+				"title": "[react-refresh] Treat absent memo compare as equivalent to null",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39101,
+				"title": "[react-refresh] Guard missing renderers map in injectIntoGlobalHook",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39099,
+				"title": "[DevTools] Guard WeakMap cache for non-object types in getDisplayName",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39097,
+				"title": "[shared] Guard non-string prototype constructor names in addValueToProperties",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39095,
+				"title": "[shared] Guard non-string function names in addObjectDiffToProperties",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39093,
+				"title": "[shared] Treat Symbol array elements as complex in getArrayKind",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39091,
+				"title": "[shared] Guard non-string function names in describeValueForErrorMessage",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39089,
+				"title": "[DevTools] Handle thenables without a constructor in formatDataForPreview",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39087,
+				"title": "[DevTools] Fall back to Iterator name for opaque iterators without toStringTag",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39085,
+				"title": "[DevTools] Use DataView.byteLength in formatDataForPreview",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39083,
+				"title": "[DevTools] Initialize timeoutID before invoking the module loader",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39081,
+				"title": "Revert 37845 sebbie/flight transport protocol/19.3.x",
+				"author": "hazemzomahassan",
+				"state": "open"
+			},
+			{
+				"number": 39080,
 				"title": "[DevTools] Don't cache fallback name in getDisplayName",
 				"author": "durgaprasad-mr",
 				"state": "open"
 			},
 			{
-				"number": 39059,
+				"number": 39079,
 				"title": "[compiler] Don't bail out on type-only imports of blocklisted modules",
 				"author": "durgaprasad-mr",
-				"state": "open"
-			},
-			{
-				"number": 39058,
-				"title": "[compiler] Treat crypto.getRandomValues as impure during render",
-				"author": "durgaprasad-mr",
-				"state": "open"
-			},
-			{
-				"number": 39057,
-				"title": "[compiler] Recognize eslint-disable-line and bare eslint-disable suppressions",
-				"author": "durgaprasad-mr",
-				"state": "open"
-			},
-			{
-				"number": 39056,
-				"title": "[eslint-plugin-react-hooks] Avoid reporting use() under a try outside the component",
-				"author": "kardoonIN",
-				"state": "open"
-			},
-			{
-				"number": 39055,
-				"title": "[DevTools] Use Object.prototype.hasOwnProperty.call in installHook",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39053,
-				"title": "[DevTools] Guard non-string function names in formatDataForPreview",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39051,
-				"title": "[DevTools] Guard non-string error.stack in extractLocationFromOwnerStack",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39049,
-				"title": "[DevTools] Use Object.is when comparing stateful hook values",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39047,
-				"title": "[DevTools] Guard toString in dehydrate for thenables without a prototype",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39045,
-				"title": "[DevTools] Preserve BigInt suffixes in typed array previews",
-				"author": "kr1shhna",
-				"state": "open"
-			},
-			{
-				"number": 39044,
-				"title": "Revert \"[19.3.x][Flight] Improve transport protocol\"",
-				"author": "hazemzomahassan",
-				"state": "open"
-			},
-			{
-				"number": 39043,
-				"title": "[DevTools] Bound hooks traversal by the shorter hooks tree",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39041,
-				"title": "[DevTools] Clean up performance marks when measured callbacks throw",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39039,
-				"title": "Bump ua-parser-js from 0.7.22 to 0.7.42 in /fixtures/legacy-jsx-runtimes/react-15",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 39038,
-				"title": "Bump ua-parser-js from 0.7.22 to 0.7.42 in /fixtures/legacy-jsx-runtimes/react-14",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 39037,
-				"title": "[DevTools] Handle ArrayBuffer views without a constructor",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39035,
-				"title": "[DevTools] Scale Suspense rects in printOperationsArray",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39033,
-				"title": "[DevTools] Restore Error.prepareStackTrace in a finally block in formatOwnerStack",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39030,
-				"title": "[Fizz] Guard null didWarnAboutInvalidThrottle in stable DEV builds",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39028,
-				"title": "Bump ua-parser-js from 0.7.28 to 0.7.42 in /fixtures/concurrent/time-slicing",
-				"author": "dependabot[bot]",
-				"state": "open",
-				"labels": [
-					"dependencies",
-					"javascript"
-				]
-			},
-			{
-				"number": 39027,
-				"title": "[DevTools] Preserve symbols and non-finite numbers in serializeToString",
-				"author": "bragee7",
 				"state": "open"
 			}
 		],
@@ -217,6 +201,119 @@
 		],
 		"/react/react/issues": [
 			{
+				"number": 39118,
+				"title": "Bug: development build times every component even where nothing can read the timings (jsdom tests)",
+				"author": "kcsujeet"
+			},
+			{
+				"number": 39114,
+				"title": "Bug: server rendering drops aria-* and data-* false values on custom elements",
+				"author": "DagaVedant",
+				"state": "open"
+			},
+			{
+				"number": 39113,
+				"title": "Bug: custom elements get \"null\" or \"undefined\" as attribute values on the client",
+				"author": "DagaVedant",
+				"state": "open"
+			},
+			{
+				"number": 39110,
+				"title": "[DevTools] getOpenInEditorURL returns non-string values from localStorage",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39108,
+				"title": "[shared] getComponentNameFromType throws on malformed forwardRef and consumer types",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39106,
+				"title": "[DevTools] formatDataForPreview throws on class instances without a constructor",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39104,
+				"title": "[DevTools] areEqualRects throws when a rects array contains null entries",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39102,
+				"title": "[Fast Refresh] Absent memo compare is treated differently from compare: null",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39100,
+				"title": "[Fast Refresh] injectIntoGlobalHook throws when the existing hook has no renderers map",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39098,
+				"title": "[DevTools] getDisplayName throws when called with a primitive or null type",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39096,
+				"title": "[shared] addValueToProperties uses non-string prototype constructor names as descriptions",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39094,
+				"title": "[shared] addObjectDiffToProperties throws when a function has a Symbol name",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39092,
+				"title": "[shared] Performance track properties stringify Symbol array elements as null",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39090,
+				"title": "[shared] describeValueForErrorMessage throws on functions with a Symbol displayName",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39088,
+				"title": "[DevTools] formatDataForPreview throws on thenables with no constructor",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39086,
+				"title": "[DevTools] Inspecting an opaque iterator without Symbol.toStringTag produces undefined names",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39084,
+				"title": "[DevTools] DataView preview shows underlying ArrayBuffer size instead of view byteLength",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39082,
+				"title": "[DevTools] loadModule() throws ReferenceError when the loader settles synchronously",
+				"author": "shuhuNB515",
+				"state": "open"
+			},
+			{
+				"number": 39073,
+				"title": "Bug: Hydration mismatch diff prints undefined or wrong value for object prop keys requiring JSON escaping",
+				"author": "nakanoh",
+				"state": "open"
+			},
+			{
 				"number": 39054,
 				"title": "[DevTools] installHook() throws when target has no own hasOwnProperty",
 				"author": "shuhuNB515",
@@ -251,114 +348,6 @@
 				"title": "[DevTools] getChangedHooksIndices throws when the next hooks tree is shorter",
 				"author": "shuhuNB515",
 				"state": "open"
-			},
-			{
-				"number": 39040,
-				"title": "[DevTools] Performance marks leak when a measured callback throws",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39036,
-				"title": "[DevTools] Inspecting ArrayBuffer views without a constructor throws",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39034,
-				"title": "[DevTools] printOperationsArray logs Suspense rects 1000x larger than actual values",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39032,
-				"title": "Bug: packaging fixtures still load removed UMD bundles, so fixtures/packaging cannot pass",
-				"author": "ydhtma"
-			},
-			{
-				"number": 39031,
-				"title": "[DevTools] formatOwnerStack leaks Error.prepareStackTrace when reading error.stack throws",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39029,
-				"title": "[Fizz] Invalid unstable_throttle crashes stable DEV builds in validateSuspenseThrottle",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39019,
-				"title": "Bug: [Fizz] Stream never closes when a SuspenseList row over 500 bytes is next to a sibling that throws",
-				"author": "schiller-manuel",
-				"state": "open"
-			},
-			{
-				"number": 39018,
-				"title": "Bug: [Fizz] Aborting never settles the render when completed content over 500 bytes has a suspended fallback",
-				"author": "schiller-manuel",
-				"state": "open"
-			},
-			{
-				"number": 39013,
-				"title": "[DevTools] getStyleXData() never sorts resolvedStyles keys",
-				"author": "shuhuNB515"
-			},
-			{
-				"number": 39011,
-				"title": "[DevTools] Editing BigInt or Symbol values throws in smartStringify",
-				"author": "shuhuNB515",
-				"state": "open"
-			},
-			{
-				"number": 39009,
-				"title": "[DevTools] parseStackTraceFromString drops the async flag for unnamed async frames",
-				"author": "shuhuNB515"
-			},
-			{
-				"number": 39007,
-				"title": "Bug: a <style href precedence> from a render that never commits makes a later <link rel=\"stylesheet\"> with the same href disappear (and the reverse blanks the tree)",
-				"author": "Vladimir-Pirotskiy",
-				"state": "open"
-			},
-			{
-				"number": 39002,
-				"title": "everyone",
-				"author": "aenzoalan-png"
-			},
-			{
-				"number": 39001,
-				"title": "Bug: Portaling a <form> inside another <form> leaks outer useFormStatus() into the portal or wipes trailing outer siblings to idle",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 39000,
-				"title": "Bug: Hoisted <script async src> passes 'link' instead of 'script' to setInitialProperties, crashing with void-element error on children/dangerouslySetInnerHTML",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 38999,
-				"title": "[Flight] serializeAsyncIterable sets streamTask.status = COMPLETED before outlineModel, making catch(x) dead and hanging streams even after abort()",
-				"author": "Tortleya",
-				"state": "open"
-			},
-			{
-				"number": 38991,
-				"title": "[DevTools] formatDataForPreview throws on iterables with a null prototype",
-				"author": "shuhuNB515"
-			},
-			{
-				"number": 38989,
-				"title": "[DevTools] Copy value to clipboard drops symbols and turns NaN/Infinity into null",
-				"author": "shuhuNB515"
-			},
-			{
-				"number": 38981,
-				"title": "Bug: [Fizz] reading componentStack is about 35 times slower in production than in development",
-				"author": "ceolinwill",
-				"state": "open"
 			}
 		],
 		"/react/react/issues/10": [
@@ -389,21 +378,57 @@
 				"category": "Feedback"
 			},
 			{
-				"number": 104038,
-				"title": "How much memory next build needs with 8, 4, 2 and 1 workers (and two worktrees building at once)",
-				"author": "Ibrahem-al",
-				"category": "Show and tell"
-			},
-			{
-				"number": 80386,
-				"title": "Using express-static-gzip in a route handler",
-				"author": "MocicaRazvan",
+				"number": 79519,
+				"title": "Always do hard navigation to particular route segments to always re-render server components?",
+				"author": "dmitryzan",
 				"category": "Help"
 			},
 			{
-				"number": 80843,
-				"title": "How to record a heap profile in turborepo based architecture?",
-				"author": "alamenai",
+				"number": 104091,
+				"title": "Finding the source line behind a rendered element in an App Router site (five testers wanted)",
+				"author": "Vhailors",
+				"category": "Show and tell"
+			},
+			{
+				"number": 104023,
+				"title": "Freemail’s Next.js redesign: showing a custom email address before setup",
+				"author": "mbraun22",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103957,
+				"title": "Running 0-Import Formal Wasm64 Compliance & PDF/UA-1 Verifiers Under Strict Next.js CSP (Zero Server Round-Trips)",
+				"author": "neuramance",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103948,
+				"title": "Existing licence/notice record for SWC GNU 15.5.31",
+				"author": "SamuelGodfrey1993",
+				"category": "Help"
+			},
+			{
+				"number": 103966,
+				"title": "NuktaQR: open-source dynamic QR codes and hosted pages built on Next.js 15 and React 19",
+				"author": "princenzmw",
+				"category": "Show and tell"
+			},
+			{
+				"number": 103990,
+				"title": "A practical SEO checklist for Next.js sites: rendering, metadata, and internal links",
+				"author": "searchenginesignals",
+				"category": "Show and tell"
+			},
+			{
+				"number": 83466,
+				"title": "PPR causes unwanted ISR behavior on Vercel",
+				"author": "chungweileong94",
+				"category": "Help"
+			},
+			{
+				"number": 27805,
+				"title": "How to load a video file even its page has not been loaded by client?",
+				"author": "ynsmrsk",
 				"category": "Help"
 			},
 			{
@@ -413,52 +438,40 @@
 				"category": "Help"
 			},
 			{
-				"number": 79798,
-				"title": "RSC requests not cached for initially loaded route in App Router",
-				"author": "Xevrrer",
-				"category": "Help"
-			},
-			{
-				"number": 80920,
-				"title": "Cache revalidation fails if files have Unix epoch timestamp (Jan 1 1970)",
-				"author": "cpboyd",
-				"category": "Help"
-			},
-			{
-				"number": 81492,
-				"title": "Routing through Azure app service IIS",
-				"author": "9676-307031",
-				"category": "Help"
-			},
-			{
-				"number": 83466,
-				"title": "PPR causes unwanted ISR behavior on Vercel",
-				"author": "chungweileong94",
-				"category": "Help"
-			},
-			{
-				"number": 82442,
-				"title": "GTM sequence. Several of my GTM events are not in the sequence I would expect.",
-				"author": "Mayank-merkle",
-				"category": "Help"
-			},
-			{
-				"number": 82455,
-				"title": "Getting 302s on client side navigation causing full page redirects and failure to find the pages",
-				"author": "patricktruong-cb",
-				"category": "Help"
-			},
-			{
-				"number": 102543,
-				"title": "Vibe Security Guard: 20ms Pre-Launch Security Linter for AI-Generated Next.js / Full-Stack Apps (Zero-Dep MIT)",
-				"author": "Tomsabay",
+				"number": 104075,
+				"title": "Testing table spacing across CSS Modules in the App Router without matching generated class names",
+				"author": "sqa2022",
 				"category": "Show and tell"
 			},
 			{
-				"number": 19643,
-				"title": "How to include module only during the build of a static export?",
-				"author": "jamesss2005",
+				"number": 88272,
+				"title": "Caching Q&A, Not Covered by Docs",
+				"author": "magnusriga",
 				"category": "Help"
+			},
+			{
+				"number": 103964,
+				"title": "Five coding agents fixed a page in my Next.js app that was 49 px too wide on a phone",
+				"author": "mustafaautomation",
+				"category": "Show and tell"
+			},
+			{
+				"number": 104038,
+				"title": "How much memory next build needs with 8, 4, 2 and 1 workers (and two worktrees building at once)",
+				"author": "Ibrahem-al",
+				"category": "Show and tell"
+			},
+			{
+				"number": 100080,
+				"title": "NOS: edit an HTML page by clicking its text, then share it as one link (feedback wanted on the edit cue)",
+				"author": "nosworkspace",
+				"category": "Show and tell"
+			},
+			{
+				"number": 100794,
+				"title": "Learned to code? Practise spotting mistakes without hints (Next.js app)",
+				"author": "Anas127",
+				"category": "Show and tell"
 			},
 			{
 				"number": 104044,
@@ -467,28 +480,34 @@
 				"category": "Ideas"
 			},
 			{
-				"number": 70466,
-				"title": "Static export + next-intl catch remaining routes.",
-				"author": "josippapez",
+				"number": 76001,
+				"title": "How to dynamically generate sitemap.xml and sitemmap-image.xml files simultaneously during packaging",
+				"author": "philochy",
 				"category": "Help"
 			},
 			{
-				"number": 61668,
-				"title": "Dynamic Router with Static Export (App Router)",
-				"author": "karunasit",
-				"category": "App Router"
-			},
-			{
-				"number": 104042,
-				"title": "What are the limitations of Vercel's free Hobby plan for full-stack applications?",
-				"author": "kalmmeii2q3",
+				"number": 78455,
+				"title": "How to set a shared title template for app routers?",
+				"author": "bbhxwl",
 				"category": "Help"
 			},
 			{
-				"number": 10640,
-				"title": "Companies / Sites using Next.js",
-				"author": "timneutkens",
+				"number": 32834,
+				"title": "Why is loading=\"lazy\" used?",
+				"author": "nextjsen",
 				"category": "Show and tell"
+			},
+			{
+				"number": 95678,
+				"title": "CSP SRI (hashes) and nonce for ISR pages and custom <Script> tags in <head> of root layout.",
+				"author": "campbellgoe",
+				"category": "Help"
+			},
+			{
+				"number": 95772,
+				"title": "Turbopack: no Trusted Types policy for chunk loading (require-trusted-types-for 'script'; no nextjs#bundler equivalent)",
+				"author": "aaditmshah-commversion",
+				"category": "Ideas"
 			},
 			{
 				"number": 104041,
@@ -503,40 +522,10 @@
 				"category": "Help"
 			},
 			{
-				"number": 73328,
-				"title": "How can I dynamically fetch cron job configurations from an external API and either update the vercel.json file or replace it dynamically based on the API data?",
-				"author": "ksrikhi",
+				"number": 104042,
+				"title": "What are the limitations of Vercel's free Hobby plan for full-stack applications?",
+				"author": "kalmmeii2q3",
 				"category": "Help"
-			},
-			{
-				"number": 59409,
-				"title": "How can I complete metadata and page rendering on a page with just one request?",
-				"author": "huglemon",
-				"category": "Help"
-			},
-			{
-				"number": 99462,
-				"title": "Release-matched native notices and original marker-package source",
-				"author": "lgagamel",
-				"category": "Help"
-			},
-			{
-				"number": 103964,
-				"title": "Five coding agents fixed a page in my Next.js app that was 49 px too wide on a phone",
-				"author": "mustafaautomation",
-				"category": "Show and tell"
-			},
-			{
-				"number": 104025,
-				"title": "An App Router demo where a tab draft survives a new build",
-				"author": "veniameen",
-				"category": "Show and tell"
-			},
-			{
-				"number": 103994,
-				"title": "Vercel AI SDK usage tracking in Next.js with PostgreSQL — one model call across duplicate requests",
-				"author": "NexusFox88",
-				"category": "Show and tell"
 			}
 		],
 		"/vercel/next.js/discussions/10640": [
@@ -549,205 +538,405 @@
 		],
 		"/react/react/actions": [
 			{
-				"number": 23983,
-				"runId": 52970241079,
+				"number": 24030,
+				"runId": 53295526754,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 21326,
-				"runId": 52970000294,
+				"number": 21373,
+				"runId": 53295218580,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 10743,
-				"runId": 52966764679,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "failed"
-			},
-			{
-				"number": 10742,
-				"runId": 52966240421,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 3814,
-				"runId": 52966236525,
-				"title": "(Runtime) Discord Notify",
-				"workflow": "(Runtime) Discord Notify",
-				"status": "failed at startup"
-			},
-			{
-				"number": 18708,
-				"runId": 52966234984,
-				"title": "[DOM] Match number inputs by their implicit spinbutton role in test selectors",
-				"workflow": "(Runtime) Build and Test",
-				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-dom-number-input-role"
-			},
-			{
-				"number": 15069,
-				"runId": 52966234847,
-				"title": "[DOM] Match number inputs by their implicit spinbutton role in test selectors",
-				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-dom-number-input-role"
-			},
-			{
-				"number": 25086,
-				"runId": 52966234777,
-				"title": "[DOM] Match number inputs by their implicit spinbutton role in test selectors",
-				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-dom-number-input-role"
-			},
-			{
-				"number": 6131,
-				"runId": 52966234665,
-				"title": "(Shared) Label Core Team PRs",
-				"workflow": "(Shared) Label Core Team PRs",
-				"status": "failed at startup"
-			},
-			{
-				"number": 23982,
-				"runId": 52962461231,
-				"title": "(Runtime) Fuzz tests",
-				"workflow": "(Runtime) Fuzz tests",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 21325,
-				"runId": 52962073469,
-				"title": "(Shared) Manage stale issues and PRs",
-				"workflow": "(Shared) Manage stale issues and PRs",
-				"status": "completed successfully",
-				"branch": "main"
-			},
-			{
-				"number": 2572,
-				"runId": 52960695952,
+				"number": 2580,
+				"runId": 53294299349,
 				"title": "(Shared) Cleanup Stale Branch Caches",
 				"workflow": "(Shared) Cleanup Stale Branch Caches",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 10741,
-				"runId": 52958912066,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "completed successfully"
-			},
-			{
-				"number": 1217,
-				"runId": 52956940870,
-				"title": "npm_and_yarn in /. for minimatch - Update #1841532943",
-				"workflow": "Dependabot Updates",
-				"status": "failed",
-				"branch": "main"
-			},
-			{
-				"number": 1216,
-				"runId": 52956407678,
-				"title": "npm_and_yarn in /. for glob - Update #1841523687",
-				"workflow": "Dependabot Updates",
-				"status": "failed",
-				"branch": "main"
-			},
-			{
-				"number": 23981,
-				"runId": 52953576381,
+				"number": 24029,
+				"runId": 53288675823,
 				"title": "(Runtime) Fuzz tests",
 				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 21324,
-				"runId": 52953354991,
+				"number": 21372,
+				"runId": 53288528915,
 				"title": "(Shared) Manage stale issues and PRs",
 				"workflow": "(Shared) Manage stale issues and PRs",
 				"status": "completed successfully",
 				"branch": "main"
 			},
 			{
-				"number": 10740,
-				"runId": 52952446493,
-				"title": "(Runtime) Sizebot Comment",
-				"workflow": "(Runtime) Sizebot Comment",
-				"status": "failed"
-			},
-			{
-				"number": 10739,
-				"runId": 52951660463,
+				"number": 10828,
+				"runId": 53286187800,
 				"title": "(Runtime) Sizebot Comment",
 				"workflow": "(Runtime) Sizebot Comment",
 				"status": "completed successfully"
 			},
 			{
-				"number": 18707,
-				"runId": 52951655733,
-				"title": "Bump js-yaml from 3.14.1 to 3.15.3",
+				"number": 18758,
+				"runId": 53286184273,
+				"title": "Exercise argument escaping with the current invalid-child error in ReactError tests",
 				"workflow": "(Runtime) Build and Test",
-				"status": "completed successfully",
-				"branch": "dependabot/npm_and_yarn/js-yaml-3.15.3"
+				"status": "requires action with the application",
+				"branch": "Rosheed124:contrib/serialized-error-argument"
 			},
 			{
-				"number": 25085,
-				"runId": 52951655675,
-				"title": "Bump js-yaml from 3.14.1 to 3.15.3",
-				"workflow": "(Shared) Lint",
-				"status": "completed successfully",
-				"branch": "dependabot/npm_and_yarn/js-yaml-3.15.3"
-			},
-			{
-				"number": 15068,
-				"runId": 52951655589,
-				"title": "Bump js-yaml from 3.14.1 to 3.15.3",
+				"number": 15119,
+				"runId": 53286184244,
+				"title": "Exercise argument escaping with the current invalid-child error in ReactError tests",
 				"workflow": "(Runtime) ESLint Plugin E2E",
-				"status": "failed",
-				"branch": "dependabot/npm_and_yarn/js-yaml-3.15.3"
+				"status": "requires action with the application",
+				"branch": "Rosheed124:contrib/serialized-error-argument"
 			},
 			{
-				"number": 3813,
-				"runId": 52951654625,
+				"number": 25146,
+				"runId": 53286184220,
+				"title": "Exercise argument escaping with the current invalid-child error in ReactError tests",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "Rosheed124:contrib/serialized-error-argument"
+			},
+			{
+				"number": 10827,
+				"runId": 53282820903,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 15118,
+				"runId": 53282817254,
+				"title": "[Fizz] Settle abort when only a completed boundary's fallback is still pending",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "KallebyX:fix-fizz-abort-completed-fallback"
+			},
+			{
+				"number": 18757,
+				"runId": 53282817219,
+				"title": "[Fizz] Settle abort when only a completed boundary's fallback is still pending",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "KallebyX:fix-fizz-abort-completed-fallback"
+			},
+			{
+				"number": 25145,
+				"runId": 53282817159,
+				"title": "[Fizz] Settle abort when only a completed boundary's fallback is still pending",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "KallebyX:fix-fizz-abort-completed-fallback"
+			},
+			{
+				"number": 24028,
+				"runId": 53282508244,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 21371,
+				"runId": 53282345662,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 10826,
+				"runId": 53281366913,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 15117,
+				"runId": 53281363575,
+				"title": "[Fizz] Settle abort when only a completed boundary's fallback is still pending",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "KallebyX:fix-fizz-abort-completed-fallback"
+			},
+			{
+				"number": 18756,
+				"runId": 53281363551,
+				"title": "[Fizz] Settle abort when only a completed boundary's fallback is still pending",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "KallebyX:fix-fizz-abort-completed-fallback"
+			},
+			{
+				"number": 25144,
+				"runId": 53281363530,
+				"title": "[Fizz] Settle abort when only a completed boundary's fallback is still pending",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "KallebyX:fix-fizz-abort-completed-fallback"
+			},
+			{
+				"number": 24027,
+				"runId": 53276356582,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 21370,
+				"runId": 53276173256,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 25143,
+				"runId": 53272319796,
+				"title": "[compiler] Treat crypto.getRandomValues as impure during render",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "durgaprasad-mr:fix/compiler-crypto-getrandomvalues-impure-v2"
+			},
+			{
+				"number": 9475,
+				"runId": 53272319475,
+				"title": "[compiler] Treat crypto.getRandomValues as impure during render",
+				"workflow": "(Compiler) TypeScript",
+				"status": "requires action with the application",
+				"branch": "durgaprasad-mr:fix/compiler-crypto-getrandomvalues-impure-v2"
+			},
+			{
+				"number": 1733,
+				"runId": 53272319472,
+				"title": "[compiler] Treat crypto.getRandomValues as impure during render",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "durgaprasad-mr:fix/compiler-crypto-getrandomvalues-impure-v2"
+			},
+			{
+				"number": 9473,
+				"runId": 53272319430,
+				"title": "[compiler] Treat crypto.getRandomValues as impure during render",
+				"workflow": "(Compiler) Playground",
+				"status": "requires action with the application",
+				"branch": "durgaprasad-mr:fix/compiler-crypto-getrandomvalues-impure-v2"
+			}
+		],
+		"/react/react/actions?page=3": [
+			{
+				"number": 1251,
+				"runId": 53256408103,
+				"title": "npm_and_yarn in /fixtures/concurrent/time-slicing for node-forge - Update #1848025600",
+				"workflow": "Dependabot Updates",
+				"status": "failed",
+				"branch": "main"
+			},
+			{
+				"number": 1250,
+				"runId": 53256406856,
+				"title": "npm_and_yarn in /fixtures/dom for node-forge - Update #1848025595",
+				"workflow": "Dependabot Updates",
+				"status": "failed",
+				"branch": "main"
+			},
+			{
+				"number": 1249,
+				"runId": 53255790180,
+				"title": "npm_and_yarn in /fixtures/concurrent/time-slicing for node-forge - Update #1848021751",
+				"workflow": "Dependabot Updates",
+				"status": "failed",
+				"branch": "main"
+			},
+			{
+				"number": 3840,
+				"runId": 53255448614,
 				"title": "(Runtime) Discord Notify",
 				"workflow": "(Runtime) Discord Notify",
 				"status": "failed at startup"
 			},
 			{
-				"number": 6130,
-				"runId": 52951652998,
+				"number": 10824,
+				"runId": 53255275398,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 3839,
+				"runId": 53255272940,
+				"title": "(Runtime) Discord Notify",
+				"workflow": "(Runtime) Discord Notify",
+				"status": "failed at startup"
+			},
+			{
+				"number": 25139,
+				"runId": 53255272269,
+				"title": "Exercise argument escaping with the current invalid-child error in ReactError tests",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "Rosheed124:contrib/serialized-error-argument"
+			},
+			{
+				"number": 18754,
+				"runId": 53255272226,
+				"title": "Exercise argument escaping with the current invalid-child error in ReactError tests",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "Rosheed124:contrib/serialized-error-argument"
+			},
+			{
+				"number": 15115,
+				"runId": 53255272125,
+				"title": "Exercise argument escaping with the current invalid-child error in ReactError tests",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "Rosheed124:contrib/serialized-error-argument"
+			},
+			{
+				"number": 6170,
+				"runId": 53255272018,
 				"title": "(Shared) Label Core Team PRs",
 				"workflow": "(Shared) Label Core Team PRs",
 				"status": "failed at startup"
 			},
 			{
-				"number": 1215,
-				"runId": 52951518157,
-				"title": "npm_and_yarn in /. for js-yaml - Update #1841409956",
-				"workflow": "Dependabot Updates",
+				"number": 9472,
+				"runId": 53254886490,
+				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
+				"workflow": "(Compiler) TypeScript",
+				"status": "completed successfully",
+				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
+			},
+			{
+				"number": 9470,
+				"runId": 53254886441,
+				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
+				"workflow": "(Compiler) Playground",
+				"status": "completed successfully",
+				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
+			},
+			{
+				"number": 1730,
+				"runId": 53254886437,
+				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
+				"workflow": "React Compiler (Rust)",
+				"status": "completed successfully",
+				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
+			},
+			{
+				"number": 25138,
+				"runId": 53254886261,
+				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
+				"workflow": "(Shared) Lint",
+				"status": "completed successfully",
+				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
+			},
+			{
+				"number": 24023,
+				"runId": 53252192419,
+				"title": "(Runtime) Fuzz tests",
+				"workflow": "(Runtime) Fuzz tests",
 				"status": "completed successfully",
 				"branch": "main"
+			},
+			{
+				"number": 10823,
+				"runId": 53252187475,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 25137,
+				"runId": 53252184068,
+				"title": "[React] Add useGlobalState and useGlobalSelector hooks for shared client state",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "sarath263:main"
+			},
+			{
+				"number": 15114,
+				"runId": 53252184062,
+				"title": "[React] Add useGlobalState and useGlobalSelector hooks for shared client state",
+				"workflow": "(Runtime) ESLint Plugin E2E",
+				"status": "requires action with the application",
+				"branch": "sarath263:main"
+			},
+			{
+				"number": 18753,
+				"runId": 53252184060,
+				"title": "[React] Add useGlobalState and useGlobalSelector hooks for shared client state",
+				"workflow": "(Runtime) Build and Test",
+				"status": "requires action with the application",
+				"branch": "sarath263:main"
+			},
+			{
+				"number": 6169,
+				"runId": 53252182094,
+				"title": "(Shared) Label Core Team PRs",
+				"workflow": "(Shared) Label Core Team PRs",
+				"status": "failed at startup"
+			},
+			{
+				"number": 3838,
+				"runId": 53252181238,
+				"title": "(Runtime) Discord Notify",
+				"workflow": "(Runtime) Discord Notify",
+				"status": "failed at startup"
+			},
+			{
+				"number": 21366,
+				"runId": 53252029273,
+				"title": "(Shared) Manage stale issues and PRs",
+				"workflow": "(Shared) Manage stale issues and PRs",
+				"status": "completed successfully",
+				"branch": "main"
+			},
+			{
+				"number": 10822,
+				"runId": 53250170341,
+				"title": "(Runtime) Sizebot Comment",
+				"workflow": "(Runtime) Sizebot Comment",
+				"status": "completed successfully"
+			},
+			{
+				"number": 1729,
+				"runId": 53250167509,
+				"title": "[React] Add useGlobalState and useGlobalSelector hooks for shared client state",
+				"workflow": "React Compiler (Rust)",
+				"status": "requires action with the application",
+				"branch": "sarath263:main"
+			},
+			{
+				"number": 25136,
+				"runId": 53250167496,
+				"title": "[React] Add useGlobalState and useGlobalSelector hooks for shared client state",
+				"workflow": "(Shared) Lint",
+				"status": "requires action with the application",
+				"branch": "sarath263:main"
 			}
 		],
-		"/react/react/actions/runs/52966234984": [
+		"/react/react/actions/runs/53254886490": [
 			{
-				"runId": 52966234984,
-				"number": 18708,
-				"title": "[DOM] Match number inputs by their implicit spinbutton role in test selectors",
-				"workflow": "(Runtime) Build and Test",
+				"runId": 53254886490,
+				"number": 9472,
+				"title": "[compiler] Fix false missing dependency for hoisted memo locals",
+				"workflow": "(Compiler) TypeScript",
 				"status": "completed successfully",
-				"branch": "zhoubiao188:fix-dom-number-input-role"
+				"branch": "arthur-mountain:fix-compiler-hoisted-memo-deps"
 			}
 		],
 		"/search?q=repo%3Areact%2Freact+useActionState&type=pullrequests": [
@@ -835,6 +1024,6 @@
 			}
 		]
 	},
-	"runListPage": "/react/react/actions",
-	"runPage": "/react/react/actions/runs/52966234984"
+	"runListPage": "/react/react/actions?page=3",
+	"runPage": "/react/react/actions/runs/53254886490"
 }
